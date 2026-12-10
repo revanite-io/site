@@ -13,6 +13,8 @@ const solution = [
   ['Signed and verified.', "Publications are signature-checked against trust roots you own. Nothing gets in on someone else's word."],
   ['Immutable history.', 'Published versions never change. Withdrawn versions are tombstoned, not deleted, so you can always say exactly what was in force and when.'],
   ['Built on OCI.', 'Content is stored as standard OCI artifacts, so your existing registry tools for mirroring, replication, retention and scanning already work with it.'],
+  // Enterprise accounts and private namespaces (registry ADRs 0061, 0065, 0069, 0073). Not multi-tenancy: v1 is single-tenant (ADR-0012).
+  ['Shared across teams, walled where it matters.', 'Give each organization or business unit its own namespaces on one deployment. Public namespaces are readable by every team; private ones are invisible to anyone outside them, and only their members can publish there.'],
 ];
 
 const airGap = [
