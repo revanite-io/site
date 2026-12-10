@@ -5,6 +5,7 @@ import { Icon } from 'astro-icon/components';
 import Layout from '../layouts/Layout.astro';
 import EntryList from '../components/EntryList.astro';
 import { getGuides, getPosts, isReleased } from '../lib/content';
+import { PURSER } from '../lib/product';
 
 // The Advent banner comes down at 05:00 UTC on January 2, a week after the series ends (release rule).
 const adventBanner = !isReleased(new Date('2027-01-02'));
@@ -185,6 +186,13 @@ const jsonLd = [
           ))
         }
       </ol>
+      <p class="mt-6 text-sm text-[var(--color-muted)]">
+        Need the registry inside your own network?
+        <a href="/purser" class="inline-flex items-center gap-1 font-medium text-[var(--color-accent)] hover:text-[var(--color-accent-hover)]">
+          {PURSER} by Revanite, now in early access
+          <Icon name="lucide:arrow-right" class="h-3.5 w-3.5" />
+        </a>
+      </p>
 
       <h3 class="mt-14 text-xs font-semibold uppercase tracking-widest text-[var(--color-subtle)]">Also from our team</h3>
       <ul class="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-3">

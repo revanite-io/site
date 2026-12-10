@@ -1,11 +1,13 @@
 ---
 import { Icon } from 'astro-icon/components';
 import Wordmark from './Wordmark.astro';
+import { PURSER } from '../lib/product';
 
 const nav = [
   { href: '/blog', label: 'Blog' },
   { href: '/guides', label: 'Guides' },
   { href: '/topics', label: 'Topics' },
+  { href: '/purser', label: PURSER },
 ];
 
 const path = Astro.url.pathname;
