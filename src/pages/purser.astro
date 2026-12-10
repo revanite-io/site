@@ -3,9 +3,8 @@ import { Icon } from 'astro-icon/components';
 import Layout from '../layouts/Layout.astro';
 import { PURSER } from '../lib/product';
 
-// Early-access form, built in HubSpot (fields: name, work email, organization, deployment environment,
-// identity provider, what you'd store first). Same portal as the Meridian site's contact form.
-const hubspot = { portalId: '243073831', region: 'na2', formId: '' /* TODO: Purser early-access form GUID */ };
+// Early-access form (HubSpot legacy form, email only). css: '' drops HubSpot's styling; the page styles it below.
+const hubspot = { portalId: '243073831', region: 'na2', formId: 'e656c297-6ae2-4a65-9319-dfbbd1d31cef', css: '' };
 
 const solution = [
   ['One registry for every Gemara artifact.', 'Control catalogs, threat and risk catalogs, guidance, policies, evaluation logs and the rest of the Gemara model, all in one place.'],
@@ -287,8 +286,7 @@ const lede = 'mt-6 max-w-2xl text-pretty text-lg leading-relaxed text-[var(--col
           environment and what you need from a GRC registry.
         </p>
       </div>
-      <!-- Light card in both themes: HubSpot's default field styling assumes a light surface. -->
-      <div class="rounded-2xl border border-[var(--color-line)] bg-white p-6 text-stone-900 shadow-sm md:p-8">
+      <div class="rounded-2xl border border-[var(--color-line)] bg-[var(--color-surface)] p-6 shadow-sm md:p-8">
         <div id="hubspot-form">
           <noscript>The early-access form needs JavaScript.</noscript>
         </div>
@@ -298,11 +296,55 @@ const lede = 'mt-6 max-w-2xl text-pretty text-lg leading-relaxed text-[var(--col
 
   <!-- HubSpot loads only on this page, so no other page contacts a third party. -->
   <script is:inline define:vars={{ hubspot }}>
-    if (hubspot.formId) {
-      const loader = document.createElement('script');
-      loader.src = `https://js-${hubspot.region}.hsforms.net/forms/embed/v2.js`;
-      loader.onload = () => window.hbspt.forms.create({ ...hubspot, target: '#hubspot-form' });
-      document.head.append(loader);
-    }
+    const loader = document.createElement('script');
+    loader.src = `https://js-${hubspot.region}.hsforms.net/forms/embed/v2.js`;
+    loader.onload = () => window.hbspt.forms.create({ ...hubspot, target: '#hubspot-form' });
+    document.head.append(loader);
   </script>
 </Layout>
+
+<!-- HubSpot builds the form's markup at runtime, so these rules can't be utility classes. -->
+<style is:global>
+  #hubspot-form .hs-form-field label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-size: 0.875rem;
+    font-weight: 600;
+  }
+  #hubspot-form .hs-input {
+    width: 100%;
+    border: 1px solid var(--color-line-strong);
+    border-radius: 0.5rem;
+    background: var(--color-bg);
+    color: var(--color-fg);
+    padding: 0.625rem 0.75rem;
+  }
+  #hubspot-form .hs-input:focus {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 1px;
+  }
+  #hubspot-form .hs-error-msgs {
+    margin-top: 0.375rem;
+    font-size: 0.875rem;
+    color: #dc2626;
+  }
+  #hubspot-form .hs-submit {
+    margin-top: 1.25rem;
+  }
+  #hubspot-form .hs-button {
+    cursor: pointer;
+    border-radius: 0.5rem;
+    background: var(--color-accent);
+    color: var(--color-accent-fg);
+    padding: 0.625rem 1.25rem;
+    font-weight: 600;
+  }
+  #hubspot-form .hs-button:hover {
+    background: var(--color-accent-hover);
+  }
+  #hubspot-form .legal-consent-container,
+  #hubspot-form .submitted-message {
+    font-size: 0.875rem;
+    color: var(--color-muted);
+  }
+</style>
