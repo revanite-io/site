@@ -34,6 +34,7 @@ const access = [
 const headless = [
   ['grcli,', 'the command-line client, for publishing and fetching artifacts.'],
   ['The Gemara SDKs', 'for building your own integrations.'],
+  ['Your own CI,', 'calling the API from any pipeline to publish and fetch content as part of your builds.'],
   ['Revanite Shakedown,', 'if you want a ready-made product on top.'],
 ];
 
@@ -198,7 +199,7 @@ const lede = 'mt-6 max-w-2xl text-pretty text-lg leading-relaxed text-[var(--col
         Everything goes through {PURSER}'s versioned HTTP API, for reading, publishing and administering content. Connect
         the tools you already use:
       </p>
-      <ul class="mt-10 grid gap-4 md:grid-cols-3">
+      <ul class="mt-10 grid gap-4 sm:grid-cols-2">
         {
           headless.map(([title, body]) => (
             <li class="rounded-xl border border-[var(--color-line)] p-5 text-[var(--color-muted)]">
