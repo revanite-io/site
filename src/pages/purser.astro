@@ -3,7 +3,7 @@ import { Icon } from 'astro-icon/components';
 import Layout from '../layouts/Layout.astro';
 import { PURSER } from '../lib/product';
 
-// Early-access form (HubSpot legacy form, email only). css: '' drops HubSpot's styling; the page styles it below.
+// Early-access form (HubSpot legacy form, email only). css: '' drops HubSpot's styling; the script below adds ours.
 const hubspot = { portalId: '243073831', region: 'na2', formId: 'e656c297-6ae2-4a65-9319-dfbbd1d31cef', css: '' };
 
 const solution = [
@@ -296,55 +296,46 @@ const lede = 'mt-6 max-w-2xl text-pretty text-lg leading-relaxed text-[var(--col
 
   <!-- HubSpot loads only on this page, so no other page contacts a third party. -->
   <script is:inline define:vars={{ hubspot }}>
+    // HubSpot draws the form in a same-origin iframe the page's CSS can't reach, so we write the site's
+    // current token values into a style element inside it, and rewrite them when the theme toggles.
+    const css = () => {
+      const t = getComputedStyle(document.documentElement);
+      const v = (name) => t.getPropertyValue(`--color-${name}`);
+      const font = `@font-face { font-family: 'Inter Variable'; font-weight: 100 900; src: url('${location.origin}/fonts/inter-variable-latin.woff2') format('woff2'); }`;
+      // !important on every rule: HubSpot injects the theme set in its form editor with more specific selectors.
+      return font + `
+        body { margin: 0; background: transparent; color: ${v('fg')}; font: 16px/1.5 'Inter Variable', system-ui, sans-serif; }
+        fieldset { max-width: none; border: 0; margin: 0; padding: 0; }
+        ul { list-style: none; margin: 0; padding: 0; }
+        .hs-form * { font-family: 'Inter Variable', system-ui, sans-serif; }
+        label { display: block; margin-bottom: 0.5rem; color: ${v('fg')}; font-size: 0.875rem; font-weight: 600; }
+        .hs-form-required { color: ${v('accent')}; margin-left: 0.125rem; }
+        .hs-input { box-sizing: border-box; width: 100%; font: inherit; color: ${v('fg')}; background: ${v('bg')};
+          border: 1px solid ${v('line-strong')}; border-radius: 0.5rem; padding: 0.625rem 0.75rem; }
+        .hs-input:focus { outline: 2px solid ${v('accent')}; outline-offset: 1px; }
+        .hs-error-msgs { margin-top: 0.375rem; font-size: 0.875rem; color: #ef4444; }
+        .hs-submit { margin-top: 1.25rem; }
+        .hs-button { cursor: pointer; font: inherit; font-weight: 600; color: ${v('accent-fg')}; background: ${v('accent')};
+          border: 0; border-radius: 0.5rem; padding: 0.625rem 1.25rem; }
+        .hs-button:hover { background: ${v('accent-hover')}; }
+        .legal-consent-container, .submitted-message { font-size: 0.875rem; color: ${v('muted')}; }`.replace(/;/g, ' !important;');
+    };
     const loader = document.createElement('script');
     loader.src = `https://js-${hubspot.region}.hsforms.net/forms/embed/v2.js`;
-    loader.onload = () => window.hbspt.forms.create({ ...hubspot, target: '#hubspot-form' });
+    loader.onload = () =>
+      window.hbspt.forms.create({
+        ...hubspot,
+        target: '#hubspot-form',
+        onFormReady: (form) => {
+          const doc = (form[0] ?? form).ownerDocument;
+          const style = doc.head.appendChild(doc.createElement('style'));
+          style.textContent = css();
+          new MutationObserver(() => (style.textContent = css())).observe(document.documentElement, {
+            attributeFilter: ['data-theme'],
+          });
+        },
+      });
     document.head.append(loader);
   </script>
 </Layout>
 
-<!-- HubSpot builds the form's markup at runtime, so these rules can't be utility classes. -->
-<style is:global>
-  #hubspot-form .hs-form-field label {
-    display: block;
-    margin-bottom: 0.5rem;
-    font-size: 0.875rem;
-    font-weight: 600;
-  }
-  #hubspot-form .hs-input {
-    width: 100%;
-    border: 1px solid var(--color-line-strong);
-    border-radius: 0.5rem;
-    background: var(--color-bg);
-    color: var(--color-fg);
-    padding: 0.625rem 0.75rem;
-  }
-  #hubspot-form .hs-input:focus {
-    outline: 2px solid var(--color-accent);
-    outline-offset: 1px;
-  }
-  #hubspot-form .hs-error-msgs {
-    margin-top: 0.375rem;
-    font-size: 0.875rem;
-    color: #dc2626;
-  }
-  #hubspot-form .hs-submit {
-    margin-top: 1.25rem;
-  }
-  #hubspot-form .hs-button {
-    cursor: pointer;
-    border-radius: 0.5rem;
-    background: var(--color-accent);
-    color: var(--color-accent-fg);
-    padding: 0.625rem 1.25rem;
-    font-weight: 600;
-  }
-  #hubspot-form .hs-button:hover {
-    background: var(--color-accent-hover);
-  }
-  #hubspot-form .legal-consent-container,
-  #hubspot-form .submitted-message {
-    font-size: 0.875rem;
-    color: var(--color-muted);
-  }
-</style>
