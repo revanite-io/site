@@ -10,5 +10,5 @@ pairs:
   - [Lost evidence, "Every record is searchable, machine-readable and in an open specification"]
   - [Exposed secrets, "A record holds only the component, its version, the finding, the decision and its basis"]
   - [Drained energy, Time spent on intake and finding response is reviewed every week against a limit]
-correct: Each control answers one threat. The VEX control is the strictest. An upstream project’s VEX statement is applied automatically when there is one, and without one the finding counts as a failure, so nobody can wave a finding through, and nobody spends December writing VEX statements.
+correct: Every threat has a control to answer it. The VEX control is the strictest. An upstream project’s VEX statement is applied automatically when there is one, and without one the finding counts as a failure, so nobody can wave a finding through, and nobody spends December writing VEX statements.
 hint: Not a pair. Which threat would that control stop?

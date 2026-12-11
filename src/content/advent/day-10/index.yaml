@@ -50,8 +50,8 @@ story: |
         version: 1.0.0
     applicability-groups:
       - id: digital-toys
-        title: Toys with Digital Elements
-        description: Any toy that carries software built or assembled at the North Pole.
+        title: Any process building or assembling toys with Digital Elements
+        description: Every SD team process that builds or assembles the software a toy carries.
   groups:
     - id: intake
       title: Intake
@@ -194,6 +194,7 @@ story: |
       threats:
         - reference-id: sd-threats
           entries:
+            - reference-id: NP-THR-02
             - reference-id: NP-THR-07
   ```
 
@@ -203,11 +204,11 @@ story: |
 
   "Every one of these passes or fails on its own," she says. "If a requirement asks for two things, the log can only say it failed, not which half."
 
-  Pell pulls Tuesday's Control Catalog from the pile and reads NP-VULN-01.01 aloud. He gets to the second MUST and stops.
+  Pell pulls Tuesday's Control Catalog from the pile and reads NP-VULN-01.01 aloud. 
+  
+  He gets to the second MUST and crinkles his entire face, "This requirement has a funny smell to it."
 
   {% include "requirement-idioms-sort.yaml" %}
-
-  The elves split NP-VULN-01.01 in two. The lookup keeps its ID, and recording what it finds becomes NP-VULN-01.03. The gate stays NP-VULN-01.02, so every log that already names it still points the right way.
 
   Then the policy. Amka reads the adherence section aloud, and stops at the vulnerability scan. "Evaluation mode: Automated."
 
