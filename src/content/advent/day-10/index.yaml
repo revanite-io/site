@@ -214,25 +214,27 @@ story: |
 
   {% include "requirement-idioms-sort.yaml" %}
 
-  Pell crosses out the second half of NP-VULN-01.01 and writes it as a requirement of its own, so a log can fail the recording without failing the lookup.
+  Pell crosses out the second half of NP-VULN-01.01 and writes it underneath as NP-VULN-01.03, so a log can fail the recording without failing the lookup.
 
-  Then the policy. Amka reads the adherence section aloud, and stops at the vulnerability scan. "Evaluation mode: Automated."
+  Then the policy. Amka reads it from the top, and most of it goes quickly. The maturity model comes out and Wednesday's Guidance Catalog goes in. The new Control Catalog is imported beside Tuesday's.
 
-  "Tuesday's assessment plan says I do the lookup by hand," Oda says. "One of them is wrong, and it's not the plan."
+  The gate takes no time at all. It has said the same thing since Sunday: a toy with a known vulnerability stays back until it's patched, or until a VEX statement shows the toy isn't affected. Oda adds one clause, that anything on CISA's Known Exploited Vulnerabilities list gets patched first. Amka writes down the risk the gate has been answering all week, a toy shipping with a vulnerability that can be exploited in it, and the policy lists it as mitigated.
 
-  Next is the gate. It still promises to stop every known exploitable vulnerability, and Oda shakes her head.
+  She stops at the adherence section. "This is the part we never finished."
 
-  "Nobody publishes a list of what can be exploited in a toy. CISA publishes a list of what has been exploited, somewhere. We could gate on that one."
+  The policy imports two Control Catalogs with sixteen requirements between them, and it says how exactly one of them gets checked. That's Tuesday's assessment plan for the lookup, and it still reads *By hand, until the elves automate it.*
 
-  On Monday her scan quietly used the KEV list in place of the law, and Pell called her on it. He hasn't changed his mind. "Then we're shipping toys that might be exploitable. That's the one thing the CRA asks us not to do. The list we need is the toy's own: every known vulnerability in it, and a VEX statement for each one we say can't be reached."
+  "Monday was for finding out what a scan is," Pell says. "We found out. Five elves aren't looking up every component of every toy by hand."
 
-  "And who writes those?"
+  You tell them an assessment plan is where a policy says so. Each plan names one requirement, how often it gets checked, and whether the check is `Manual` or `Automated`. The mode describes the check, not the work being checked.
 
-  "Upstream, when they have. Us, when they haven't, with a reason and a second elf's signature. That's your control."
+  {% include "assessment-plans-sort.yaml" %}
 
-  Oda thinks about it. "Then KEV doesn't decide what ships. It decides what we patch first."
+  Two requirements in the new catalog lean on the policy for a number. NP-RESP-01.01 wants a response "within the time the policy sets," and NP-TIME-01.01 wants a review "against the limit the policy sets." The policy has never set either one.
 
-  Amka adds the risk to Friday's Risk Catalog, under Regulatory Compliance: a toy ships with a vulnerability that can be exploited in it. It's rated High, and the catalog's appetite for regulatory risk is Low. "And it's the law," she says. "Nobody here can accept that one, not even Sandabütz. The policy has to mitigate it."
+  "One day for a response," Amka says. "And no elf on this team spends more than an hour a day on any of it."
+
+  A Gemara policy can attach a `constraint` to a catalog it imports, so the numbers go there, each pointing at the requirement it completes.
 
   {% include "policy-pass-fill-in-the-blank.yaml" %}
 
@@ -263,7 +265,7 @@ story: |
         version: 1.0.0
       - id: north-pole-controls
         title: North Pole Control Catalog
-        version: 1.0.0
+        version: 1.1.0
       - id: sd-process-controls
         title: SD Process Control Catalog
         version: 1.0.0
@@ -304,6 +306,13 @@ story: |
       - reference-id: north-pole-risks
       - reference-id: north-pole-controls
       - reference-id: sd-process-controls
+        constraints:
+          - id: response-time
+            target-id: NP-RESP-01.01
+            text: A finding’s response is due within one day.
+          - id: process-time-limit
+            target-id: NP-TIME-01.01
+            text: No SD team elf spends more than one hour a day on intake and finding response together.
   implementation-plan:
     notification-process: Sandabütz and the SD team read the policy together over Saturday breakfast, and a copy hangs above the Distribution desk until Christmas Eve.
     evaluation-timeline:
@@ -336,7 +345,7 @@ story: |
     evaluation-methods:
       - id: vulnerability-scan
         type: Intent
-        mode: Manual
+        mode: Automated
         required: true
         description: Look up every component of the toy’s software in a public vulnerability database before the toy enters Distribution.
     assessment-plans:
@@ -344,11 +353,146 @@ story: |
         requirement-id: NP-VULN-01.01
         frequency: Every toy, before it enters Distribution
         evaluation-methods:
-          - id: manual-lookup
+          - id: scanner-lookup
+            type: Intent
+            mode: Automated
+            required: true
+            description: A scanner looks up every component in the toy’s software bill of materials.
+      - id: findings-recorded
+        requirement-id: NP-VULN-01.03
+        frequency: Every toy, before it enters Distribution
+        evaluation-methods:
+          - id: findings-in-log
+            type: Intent
+            mode: Automated
+            required: true
+            description: Every vulnerability the scanner reports appears in the toy’s Evaluation Log.
+      - id: patched-or-vex
+        requirement-id: NP-VULN-01.02
+        frequency: Every toy, before it enters Distribution
+        evaluation-methods:
+          - id: findings-answered
+            type: Intent
+            mode: Automated
+            required: true
+            description: Every finding in the toy’s Evaluation Log is patched or has a VEX statement.
+      - id: sbom-recorded
+        requirement-id: NP-INV-01.01
+        frequency: Every toy, before it enters Distribution
+        evaluation-methods:
+          - id: sbom-in-store
+            type: Intent
+            mode: Automated
+            required: true
+            description: The toy’s software bill of materials is in the record store.
+      - id: intake-decision
+        requirement-id: NP-INTAKE-01.01
+        frequency: Every toy, before it enters Distribution
+        evaluation-methods:
+          - id: decision-per-component
+            type: Intent
+            mode: Automated
+            required: true
+            description: Every component in the bill of materials has a recorded intake decision.
+      - id: intake-speed
+        requirement-id: NP-INTAKE-02.01
+        frequency: Every day
+        evaluation-methods:
+          - id: decision-dates
+            type: Intent
+            mode: Automated
+            required: true
+            description: Each intake decision is dated within one day of its request.
+      - id: finding-response-time
+        requirement-id: NP-RESP-01.01
+        frequency: Every day
+        evaluation-methods:
+          - id: response-dates
+            type: Intent
+            mode: Automated
+            required: true
+            description: Each finding has a response dated within the time this policy sets.
+      - id: upstream-vex
+        requirement-id: NP-RESP-02.01
+        frequency: Every scan
+        evaluation-methods:
+          - id: upstream-vex-attached
+            type: Intent
+            mode: Automated
+            required: true
+            description: Every upstream VEX statement for a finding is attached to it.
+      - id: vex-reason
+        requirement-id: NP-RESP-02.02
+        frequency: Every VEX statement the SD team writes
+        evaluation-methods:
+          - id: second-elf-reads
             type: Intent
             mode: Manual
             required: true
-            description: By hand, until the elves automate it.
+            description: The second elf reads the reason and checks it against the toy.
+      - id: vex-sign-off
+        requirement-id: NP-RESP-02.03
+        frequency: Every toy, before it enters Distribution
+        evaluation-methods:
+          - id: two-signatures
+            type: Intent
+            mode: Automated
+            required: true
+            description: Each VEX statement the SD team wrote carries two different elves’ signatures.
+      - id: no-vex-fails
+        requirement-id: NP-RESP-02.04
+        frequency: Every scan
+        evaluation-methods:
+          - id: unanswered-findings
+            type: Intent
+            mode: Automated
+            required: true
+            description: A finding with no VEX statement is logged as Failed.
+      - id: records-searchable
+        requirement-id: NP-REC-01.01
+        frequency: Every day
+        evaluation-methods:
+          - id: records-found
+            type: Intent
+            mode: Automated
+            required: true
+            description: Every record written that day can be found in the record store.
+      - id: records-machine-readable
+        requirement-id: NP-REC-01.02
+        frequency: Every record, when it’s stored
+        evaluation-methods:
+          - id: record-parses
+            type: Intent
+            mode: Automated
+            required: true
+            description: The record parses.
+      - id: records-open-spec
+        requirement-id: NP-REC-01.03
+        frequency: Every record, when it’s stored
+        evaluation-methods:
+          - id: record-validates
+            type: Intent
+            mode: Automated
+            required: true
+            description: The record passes the Gemara schema for its type.
+      - id: records-minimal
+        requirement-id: NP-REC-02.01
+        frequency: Every record, when it’s stored
+        evaluation-methods:
+          - id: record-fields
+            type: Intent
+            mode: Automated
+            required: true
+            description: The record has no fields beyond the ones the control lists.
+      - id: process-time-review
+        requirement-id: NP-TIME-01.01
+        frequency: Every week
+        evaluation-methods:
+          - id: weekly-review
+            type: Intent
+            mode: Manual
+            required: true
+            description: Amka adds up each SD team elf’s process time for each day of the week and compares it with the limit this policy sets.
     enforcement-methods:
       - id: patch-before-distribution
         type: Gate
@@ -404,16 +548,26 @@ story: |
 
   </details>
 
-  Pell reads the gate twice. "KEV tells us what's been exploited somewhere. Whether something can be exploited in our toys is our question to answer, one toy at a time."
+  While Amka saves the policy, Oda turns her laptop around. She has been in the font library's source since Tuesday, and she's done.
 
-  He counts on his fingers what makes the answer cheaper: upstream VEX statements they already take, reachability analysis to see whether the toy ever runs the broken code, and exploit prediction scores (EPSS) to pick which findings to look at first. None of them answers the question for the elves. Each one makes the next VEX statement quicker to write and easier to check.
+  <aside class="elf-note">
 
-  {% include "known-exploited-true-false.yaml" %}
+  **VEX statement: Talking Bear 3.2.0**
 
-  Amka caps her pen. "Policy's locked. Tomorrow we work out what runs it."
+  **Vulnerability:** the one Pell logged on Monday, in the font library\
+  **Status:** Not affected\
+  **Why:** The broken code reads a font format the bear's screen never loads. The bear carries a single built-in font, in another format.
 
-  On your way out you pass the talking bear, still on its shelf by the door. Its vulnerability isn't on KEV, but under the new policy that doesn't matter. It stays until the font library is patched, or until a VEX statement, signed by two elves, shows its screen never touches the broken code.
+  Written by Oda. Checked by: ________
 
-  Oda hasn't moved it. She's back in the font library's source, working out which it will be.
+  </aside>
 
-  "I'm close," she says, without looking up. Nobody tells her to stop.
+  Pell reads the reason, then opens the font library's source and reads that too. It takes him a quarter of an hour. Then he signs on the line.
+
+  "NP-RESP-02.02 and .03," he says. "First ones."
+
+  Amka counts down the assessment plans. Fourteen say Automated, two say Manual.
+
+  "Policy's locked," she says, and caps her pen. "And fourteen of these are waiting on something that can run them. Nothing in this building can."
+
+  On your way out you pass the talking bear, still on its shelf by the door, with a signed VEX statement tucked under one arm. Tomorrow it gets scanned again, and this time it won't take time away from any elf.

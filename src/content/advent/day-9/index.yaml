@@ -163,6 +163,8 @@ story: |
 
   "Now that we've done that," Amka says, leading the team on, "we need to figure out which specific actions are outside the scope of our evaluation tools. The things that our team does for the workshops."
 
+  You tell them why the split matters. The guidance says what the audit on Christmas Eve has to cover, and no single tool covers all of it. Vulnerability scanners bring their own controls. Open source ones like OSV-Scanner, Grype and Trivy, and commercial ones like Snyk and Black Duck, each decide for themselves what counts as a finding. None of them reads a Gemara Control Catalog yet, so the team works with what exists. Tuesday's catalog says every toy gets scanned and what happens to a finding, the scanner's built-in rules cover the scan itself, and the elves write controls only for the work no scanner does.
+
   On your advice, the team captures these elements into a Capability Catalog.
 
   {% include "capability-catalog-fill-in-the-blank.yaml" %}

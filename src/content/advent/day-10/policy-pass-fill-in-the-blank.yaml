@@ -1,25 +1,60 @@
-# The policy's final pass, as the elves print it: it swaps the maturity model for Day 9's Guidance Catalog,
-# imports Day 10's Control Catalog, says the scan is done by hand to match Day 8's assessment plan, keeps the CRA's
-# gate (every known vulnerability, unless a VEX statement clears it), uses CISA's Known Exploited Vulnerabilities (KEV)
-# list only to order the patching, and mitigates the exploitable-vulnerability risk, which nobody may accept.
-# The full policy follows in the story as YAML; it passes `cue vet -d '#Policy'` against Gemara main but not the
-# published v1.6.0 (the v1.7 contacts/stakeholders shape), so that block has no vet= tag.
+# An excerpt of the policy's final pass: Day 9's Guidance Catalog replaces the maturity model, constraints on the
+# imported process catalog set the two numbers its requirements leave to the policy, the scan goes back to
+# Automated now that Monday's hand lookup is over, and every requirement gets an assessment plan (14 Automated,
+# 2 Manual). The full policy follows in the story as YAML; it passes `cue vet -d '#Policy'` against Gemara main
+# (checked 2026-12-10, at 266eeb5) but not the published v1.6.0 (the v1.7 contacts/stakeholders shape), so that
+# block has no vet= tag.
 type: fill-in-the-blank
-layout: note
+layout: code
 text: |
-  **Policy for Toys with Software Built or Assembled at the North Pole**
-
-  Guidance: the EU Cyber Resilience Act and the {North Pole Guidance for December}\
-  Controls: the North Pole Control Catalog and the {SD Process Control Catalog}
-
-  1. Look up every component of the toy’s software in a public vulnerability database before the toy enters Distribution. For now, this is done {by hand}.
-  2. Before the toy goes out, patch every known vulnerability in it, unless a VEX statement shows the toy isn’t affected. Patch the ones on CISA’s {Known Exploited Vulnerabilities} list first.
-  3. An upstream VEX statement is applied automatically. One the SD team writes says why the toy isn’t affected and is signed off by a second elf. This gate {mitigates} the risk of shipping a toy with an exploitable vulnerability.
-  4. The gate holds until the last delivery on Christmas Eve.
+  title: Policy for Toys with Software Built or Assembled at the North Pole
+  # ... metadata, contacts, stakeholders and scope ...
+  imports:
+    guidance:
+      - reference-id: eu-cra
+      - reference-id: {north-pole-guidance}
+    catalogs:
+      - reference-id: north-pole-risks
+      - reference-id: north-pole-controls
+      - reference-id: sd-process-controls
+        {constraints}:
+          - id: response-time
+            target-id: {NP-RESP-01.01}
+            text: A finding’s response is due within one day.
+          # ... process-time-limit gives NP-TIME-01.01 one hour a day for each SD team elf ...
+  # ... implementation-plan and risks ...
+  adherence:
+    evaluation-methods:
+      - id: vulnerability-scan
+        type: Intent
+        mode: {Automated}
+        required: true
+        description: Look up every component of the toy’s software in a public vulnerability database before the toy enters Distribution.
+    assessment-plans:
+      - id: scan-before-distribution
+        requirement-id: NP-VULN-01.01
+        {frequency}: Every toy, before it enters Distribution
+        evaluation-methods:
+          - id: scanner-lookup
+            type: Intent
+            mode: Automated
+            required: true
+            description: A scanner looks up every component in the toy’s software bill of materials.
+      # ... thirteen more Automated plans, one for each requirement a script can check ...
+      - id: vex-reason
+        requirement-id: NP-RESP-02.02
+        frequency: Every VEX statement the SD team writes
+        evaluation-methods:
+          - id: second-elf-reads
+            type: Intent
+            mode: {Manual}
+            required: true
+            description: The second elf reads the reason and checks it against the toy.
+      # ... and one more Manual plan, Amka’s weekly review of process time ...
+    # ... the gate and non-compliance are unchanged ...
 decoys:
-  CNCF maturity model: The maturity model was the elves’ guidance until yesterday. The Guidance Catalog they scoped for the next 16 days replaces it.
-  automatically: Tuesday’s assessment plan says the lookup is done by hand. The policy and the plan have to tell the same story.
-  accepts: The risk is above the Low appetite for regulatory compliance, and the CRA asks for no known exploitable vulnerabilities. Nobody at the North Pole can accept it away, so the gate has to mitigate it.
-  Known Exploitable Vulnerabilities: No such list exists. CISA’s list is of vulnerabilities known to be exploited, which is narrower than what the CRA asks for.
-correct: The Guidance Catalog, the Control Catalogs and the Policy now lock in together. The scan says how it’s really done, and the gate asks what the CRA asks. KEV doesn’t decide what ships, only what gets patched first, and every VEX statement that lets a toy through has a reason and two elves behind it.
-hint: Some words are in the wrong blanks. The policy names the catalogs the elves wrote this week, the scan has to match the assessment plan, and a risk the law forbids can’t be accepted, only mitigated.
+  cncf-agmm: The maturity model was the elves’ guidance until yesterday. The Guidance Catalog they scoped for the days before Christmas replaces it.
+  exclusions: An exclusion leaves a requirement out. The elves are keeping this one, and saying how long it allows.
+  NP-RESP-01: That’s the whole control. A constraint completes one requirement, so it names the requirement.
+correct: The policy now says how every requirement gets checked, and sets the two numbers the Control Catalog left to it. Fourteen plans say Automated. That’s a promise about tomorrow, because something has to run them.
+hint: Some words are in the wrong blanks. The hand lookup was Monday’s experiment, a constraint names one requirement, and only a check that needs an elf’s judgment stays Manual.

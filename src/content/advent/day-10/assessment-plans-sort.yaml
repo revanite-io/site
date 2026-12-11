@@ -1,0 +1,16 @@
+# Evaluation mode belongs to the check, not to the work being checked: an elf signs a VEX statement by hand, but
+# a script can count the signatures. The Manual pile matches the two Manual assessment plans in the story's policy.
+type: sort
+prompt: Every requirement needs an assessment plan. Which checks can a script run, and which need an elf?
+bins:
+  Automated:
+    - Every component is looked up in a public vulnerability database
+    - A software bill of materials is recorded for the toy
+    - Every intake decision is recorded within one day of the request
+    - A VEX statement the SD team writes is signed off by a second elf
+    - Every record follows an open specification
+  Manual:
+    - A VEX statement the SD team writes says why the toy is not affected
+    - Process time is reviewed every week against the limit
+correct: The mode describes the check, not the work. An elf signs a VEX statement by hand, but a script can count two signatures. Only two checks need an elf’s judgment, whether a reason is a good one and whether the week’s process time was worth it.
+hint: The ones that went back were in the wrong pile. Don’t ask who does the work. Ask whether a script could tell that it was done.
