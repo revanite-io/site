@@ -6,7 +6,7 @@ bins:
   Ready:
     - Every new component MUST have a recorded adopt or reject decision, with its basis, before it is used in a toy.
     - A VEX statement the SD team writes MUST be signed off by a second elf.
-    - Every record MUST be machine-readable.
+    - Every record MUST follow an open, machine-readable specification.
   Two in one:
     - Every component MUST be looked up in a public vulnerability database, and every vulnerability found MUST be recorded.
     - Every finding MUST be triaged within two days and MUST be fixed within ten.

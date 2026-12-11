@@ -8,7 +8,7 @@ bins:
     - A software bill of materials is recorded for the toy
     - Every intake decision is recorded within one day of the request
     - A VEX statement the SD team writes is signed off by a second elf
-    - Every record follows an open specification
+    - Every record follows an open, machine-readable specification
   Manual:
     - A VEX statement the SD team writes says why the toy is not affected
     - Process time is reviewed every week against the limit

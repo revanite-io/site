@@ -1,7 +1,7 @@
-# The 16 requirements behind Day 10's assessment plans (main d043ab8), split by what the plan checks: its target.
+# The 14 requirements behind Day 10's assessment plans (main d043ab8), split by what the plan checks: its target.
 # The split follows each plan's frequency in Day 10's policy:
-# - "Every toy, before it enters Distribution" and "Every scan" check a toy (8 plans).
-# - "Every day" and "Every record, when it's stored" check the team's record keeping (6 plans).
+# - "Every toy, before it enters Distribution" and "Every scan" check a toy (7 plans).
+# - "Every day" and "Every record, when it's stored" check the team's record keeping (5 plans).
 # - The elf pile is exactly the two `mode: Manual` plans.
 # An Evaluation Log has one target, so the first two piles become the two plugins.
 type: sort
@@ -15,13 +15,11 @@ bins:
     - "NP-INTAKE-01.01: every component in the toy has a recorded intake decision"
     - "NP-RESP-02.01: upstream VEX statements are applied"
     - "NP-RESP-02.03: the team’s VEX statements carry a second elf’s signature"
-    - "NP-RESP-02.04: a finding with no VEX statement is recorded as Failed"
   The team’s record keeping:
     - "NP-INTAKE-02.01: intake decisions are recorded within a day"
     - "NP-RESP-01.01: every finding gets a response on time"
     - "NP-REC-01.01: every record is in a searchable store"
-    - "NP-REC-01.02: every record is machine-readable"
-    - "NP-REC-01.03: every record follows an open specification"
+    - "NP-REC-01.02: every record follows an open, machine-readable specification"
     - "NP-REC-02.01: records hold only what the control lists"
   Stays with an elf:
     - "NP-RESP-02.02: the team’s VEX statements say why the toy isn’t affected"

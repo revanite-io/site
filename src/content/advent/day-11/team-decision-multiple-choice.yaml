@@ -1,6 +1,6 @@
 # Options render in file order, so the answer is not first.
 type: multiple-choice
-question: What should the SD team do about its fourteen automated checks?
+question: What should the SD team do about its twelve automated checks?
 options:
   - text: Nothing new. Run Trivy and Grype on every toy before Distribution.
     hint: That covers the lookup, and applies any VEX file it’s given. But the scanners accept a VEX file whether or not a second elf signed it, they know nothing about intake decisions or the record store, and neither output is written against a requirement. An elf would be translating two reports by hand for every toy.
@@ -9,5 +9,5 @@ options:
   - text: Two small Privateer plugins, one that runs both scanners on a toy and one that checks the team’s record store.
     answer: true
   - text: One Privateer plugin that writes a single Evaluation Log for everything.
-    hint: An Evaluation Log has one target. Eight of the checks ask about one toy as it heads for Distribution, and six ask about the record store every day. One log can’t be about both.
+    hint: An Evaluation Log has one target. Seven of the checks ask about one toy as it heads for Distribution, and five ask about the record store every day. One log can’t be about both.
 correct: Each plugin reads its Control Catalogs and writes a Gemara Evaluation Log for its own target, a toy or the record store. The scanners keep doing the scanning, and the two Manual checks stay with elves, as the policy says.

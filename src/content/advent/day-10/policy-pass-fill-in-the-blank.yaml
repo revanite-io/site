@@ -56,5 +56,5 @@ decoys:
   cncf-agmm: The maturity model was the elves’ guidance until yesterday. The Guidance Catalog they scoped for the days before Christmas replaces it.
   exclusions: An exclusion leaves a requirement out. The elves are keeping this one, and saying how long it allows.
   NP-RESP-01: That’s the whole control. A constraint completes one requirement, so it names the requirement.
-correct: The policy now says how every requirement gets checked, and sets the two numbers the Control Catalog left to it. Fourteen plans say Automated. That’s a promise about tomorrow, because something has to run them.
+correct: The policy now says how every requirement gets checked, and sets the two numbers the Control Catalog left to it. Twelve plans say Automated. That’s a promise about tomorrow, because something has to run them.
 hint: Some words are in the wrong blanks. The hand lookup was Monday’s experiment, a constraint names one requirement, and only a check that needs an elf’s judgment stays Manual.

@@ -123,7 +123,7 @@ story: |
       group: response
       assessment-requirements:
         - id: NP-RESP-02.01
-          text: When the upstream project publishes a VEX statement for a finding, it MUST be applied automatically.
+          text: When the upstream project publishes a VEX statement for a finding, it MUST be applied.
           applicability:
             - digital-toys
         - id: NP-RESP-02.02
@@ -132,10 +132,6 @@ story: |
             - digital-toys
         - id: NP-RESP-02.03
           text: A VEX statement the SD team writes MUST be signed off by a second elf before the gate accepts it.
-          applicability:
-            - digital-toys
-        - id: NP-RESP-02.04
-          text: A finding with no VEX statement MUST be recorded as Failed.
           applicability:
             - digital-toys
       guidelines:
@@ -156,11 +152,7 @@ story: |
           applicability:
             - digital-toys
         - id: NP-REC-01.02
-          text: Every record MUST be machine-readable.
-          applicability:
-            - digital-toys
-        - id: NP-REC-01.03
-          text: Every record MUST follow an open specification.
+          text: Every record MUST follow an open, machine-readable specification.
           applicability:
             - digital-toys
       guidelines:
@@ -204,7 +196,7 @@ story: |
 
   </details>
 
-  Oda runs a finger down the printout and stops at her own control. Four requirements, each one short, each with a single MUST.
+  Oda runs a finger down the printout and stops at her own control. Three requirements, each one short, each with a single MUST.
 
   "Every one of these passes or fails on its own," she says. "If a requirement asks for two things, the log can only say it failed, not which half."
 
@@ -222,7 +214,7 @@ story: |
 
   She stops at the adherence section. "This is the part we never finished."
 
-  The policy imports two Control Catalogs with sixteen requirements between them, and it says how exactly one of them gets checked. That's Tuesday's assessment plan for the lookup, and it still reads *By hand, until the elves automate it.*
+  The policy imports two Control Catalogs with fourteen requirements between them, and it says how exactly one of them gets checked. That's Tuesday's assessment plan for the lookup, and it still reads *By hand, until the elves automate it.*
 
   "Monday was for finding out what a scan is," Pell says. "We found out. Five elves aren't looking up every component of every toy by hand."
 
@@ -439,15 +431,6 @@ story: |
             mode: Automated
             required: true
             description: Each VEX statement the SD team wrote carries two different elves’ signatures.
-      - id: no-vex-fails
-        requirement-id: NP-RESP-02.04
-        frequency: Every scan
-        evaluation-methods:
-          - id: unanswered-findings
-            type: Intent
-            mode: Automated
-            required: true
-            description: A finding with no VEX statement is logged as Failed.
       - id: records-searchable
         requirement-id: NP-REC-01.01
         frequency: Every day
@@ -457,17 +440,8 @@ story: |
             mode: Automated
             required: true
             description: Every record written that day can be found in the record store.
-      - id: records-machine-readable
-        requirement-id: NP-REC-01.02
-        frequency: Every record, when it’s stored
-        evaluation-methods:
-          - id: record-parses
-            type: Intent
-            mode: Automated
-            required: true
-            description: The record parses.
       - id: records-open-spec
-        requirement-id: NP-REC-01.03
+        requirement-id: NP-REC-01.02
         frequency: Every record, when it’s stored
         evaluation-methods:
           - id: record-validates
@@ -566,8 +540,8 @@ story: |
 
   "NP-RESP-02.02 and .03," he says. "First ones."
 
-  Amka counts down the assessment plans. Fourteen say Automated, two say Manual.
+  Amka counts down the assessment plans. Twelve say Automated, two say Manual.
 
-  "Policy's locked," she says, and caps her pen. "And fourteen of these are waiting on something that can run them. Nothing in this building can."
+  "Policy's locked," she says, and caps her pen. "And twelve of these are waiting on something that can run them. Nothing in this building can."
 
   On your way out you pass the talking bear, still on its shelf by the door, with a signed VEX statement tucked under one arm. Tomorrow it gets scanned again, and this time it won't take time away from any elf.
