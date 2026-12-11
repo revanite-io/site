@@ -37,12 +37,13 @@ text: |
 
   - NP-RESP-01.01 Every finding MUST have a recorded response within the time the policy sets.
 
-  **NP-RESP-02 No custom VEX statements**\
+  **NP-RESP-02 VEX statements are checked**\
   Addresses Threat(s): {Rubber-stamp VEX} · Follows Guidance: NPG-04
 
   - NP-RESP-02.01 When the upstream project publishes a VEX statement for a finding, it MUST be applied automatically.
-  - NP-RESP-02.02 The SD team {MUST NOT} write its own VEX statements.
-  - NP-RESP-02.03 A finding with no upstream VEX statement MUST be recorded as {Failed}.
+  - NP-RESP-02.02 A VEX statement the SD team writes MUST state why the toy is not affected.
+  - NP-RESP-02.03 A VEX statement the SD team writes {MUST} be signed off by a second elf before the gate accepts it.
+  - NP-RESP-02.04 A finding with no VEX statement MUST be recorded as {Failed}.
 
   ---
 
@@ -71,7 +72,7 @@ text: |
 
   - NP-TIME-01.01 Time spent on intake and finding response MUST be reviewed every week against the limit the policy sets.
 decoys:
-  SHOULD NOT: SHOULD NOT leaves room to write one anyway. Oda wants no exceptions, so it’s MUST NOT.
-  Needs Review: That leaves the finding open, for someone to wave through later. Without an upstream VEX statement, the finding fails.
+  SHOULD: SHOULD leaves room to skip the second elf on a busy day. Oda wants no exceptions, so it’s MUST.
+  Needs Review: That leaves the finding open, for someone to wave through later. Without a VEX statement, the finding fails until the toy is patched.
 correct: The chain is whole. Guidance says what matters, capabilities say what the SD team does, threats say how that could go wrong, and each control answers a threat. Most also point back at the guidance they serve. Two answer threats the December guidance never covered, and Gemara allows that.
 hint: Some words are in the wrong blanks. Each control answers a threat from the Threat Catalog, and a requirement with no exceptions uses the strongest keyword.

@@ -1,11 +1,11 @@
 # Assessment requirement idioms: one MUST each, checkable by an evaluator, and the outcome rather than the tool.
-# The first "two in one" term is Day 8's NP-VULN-01.01 as released; the story splits it after this exercise.
+# The first "two in one" term is Day 8's NP-VULN-01.01 as released; the story splits it right after this exercise.
 type: sort
 prompt: Which of these requirements are ready for the catalog, and what's wrong with the rest?
 bins:
   Ready:
     - Every new component MUST have a recorded adopt or reject decision, with its basis, before it is used in a toy.
-    - The SD team MUST NOT write its own VEX statements.
+    - A VEX statement the SD team writes MUST be signed off by a second elf.
     - Every record MUST be machine-readable.
   Two in one:
     - Every component MUST be looked up in a public vulnerability database, and every vulnerability found MUST be recorded.

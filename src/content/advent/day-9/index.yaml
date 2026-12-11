@@ -179,11 +179,11 @@ story: |
 
   Oda has been quiet all morning. She reads down the list, stops at the rubber-stamp VEX threat, and taps it twice.
 
-  "This one's mine," she says. "No custom VEX statements. If the upstream project published one, we apply it automatically. If not, the finding fails. Nobody here gets to wave anything through."
+  "This one's mine," she says. "If the upstream project published a VEX statement, we apply it automatically. If we write one, it says why the toy isn't affected, and a second elf signs it. No VEX statement, the finding fails. Nobody here gets to wave anything through alone."
 
-  Pell raises an eyebrow. "That's stricter than anything I asked for yesterday."
+  Pell raises an eyebrow. "On Monday you were worried about writing a thousand of them."
 
-  "It's also less work," Oda says. "I'm not spending December writing a thousand VEX statements."
+  "Upstream covers most of them," Oda says. "The rest deserve a second pair of eyes."
 
   Pell opens his mouth, closes it again, then nods.
 

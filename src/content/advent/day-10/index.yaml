@@ -118,8 +118,8 @@ story: |
           entries:
             - reference-id: NP-THR-03
     - id: NP-RESP-02
-      title: No custom VEX statements
-      objective: A finding is set aside only on the upstream project's word.
+      title: VEX statements are checked
+      objective: A finding is set aside only on a VEX statement that says why and that a second elf has checked.
       group: response
       assessment-requirements:
         - id: NP-RESP-02.01
@@ -127,11 +127,15 @@ story: |
           applicability:
             - digital-toys
         - id: NP-RESP-02.02
-          text: The SD team MUST NOT write its own VEX statements.
+          text: A VEX statement the SD team writes MUST state why the toy is not affected.
           applicability:
             - digital-toys
         - id: NP-RESP-02.03
-          text: A finding with no upstream VEX statement MUST be recorded as Failed.
+          text: A VEX statement the SD team writes MUST be signed off by a second elf before the gate accepts it.
+          applicability:
+            - digital-toys
+        - id: NP-RESP-02.04
+          text: A finding with no VEX statement MUST be recorded as Failed.
           applicability:
             - digital-toys
       guidelines:
@@ -200,15 +204,17 @@ story: |
 
   </details>
 
-  Oda runs a finger down the printout and stops at her own control. Three requirements, each one short, each with a single MUST.
+  Oda runs a finger down the printout and stops at her own control. Four requirements, each one short, each with a single MUST.
 
   "Every one of these passes or fails on its own," she says. "If a requirement asks for two things, the log can only say it failed, not which half."
 
-  Pell pulls Tuesday's Control Catalog from the pile and reads NP-VULN-01.01 aloud. 
-  
+  Pell pulls Tuesday's Control Catalog from the pile and reads NP-VULN-01.01 aloud.
+
   He gets to the second MUST and crinkles his entire face, "This requirement has a funny smell to it."
 
   {% include "requirement-idioms-sort.yaml" %}
+
+  Pell crosses out the second half of NP-VULN-01.01 and writes it as a requirement of its own, so a log can fail the recording without failing the lookup.
 
   Then the policy. Amka reads the adherence section aloud, and stops at the vulnerability scan. "Evaluation mode: Automated."
 
@@ -216,13 +222,17 @@ story: |
 
   Next is the gate. It still promises to stop every known exploitable vulnerability, and Oda shakes her head.
 
-  "Nobody publishes a list of what can be exploited in a toy, and yesterday we agreed we won't write our own VEX statements. CISA publishes a list of what has been exploited, somewhere. We can check that one."
+  "Nobody publishes a list of what can be exploited in a toy. CISA publishes a list of what has been exploited, somewhere. We could gate on that one."
 
-  On Monday her scan quietly used the KEV list in place of the law, and Pell called her on it. He hasn't changed his mind. "Then we're shipping toys that might be exploitable. That's the one thing the CRA asks us not to do."
+  On Monday her scan quietly used the KEV list in place of the law, and Pell called her on it. He hasn't changed his mind. "Then we're shipping toys that might be exploitable. That's the one thing the CRA asks us not to do. The list we need is the toy's own: every known vulnerability in it, and a VEX statement for each one we say can't be reached."
 
-  "So we don't touch the control," Oda says. "NP-VULN-01.02 stays the way the CRA wants it. The policy gates on KEV, and everything else goes down as a risk we accepted, with our reasons. Anyone who reads the policy can see where we fall short, and why."
+  "And who writes those?"
 
-  Amka adds the risk to Friday's Risk Catalog, under Regulatory Compliance. It's rated High, and the catalog's appetite for regulatory risk is Low, so accepting it isn't the SD team's call. "Sandabütz signs this one," she says.
+  "Upstream, when they have. Us, when they haven't, with a reason and a second elf's signature. That's your control."
+
+  Oda thinks about it. "Then KEV doesn't decide what ships. It decides what we patch first."
+
+  Amka adds the risk to Friday's Risk Catalog, under Regulatory Compliance: a toy ships with a vulnerability that can be exploited in it. It's rated High, and the catalog's appetite for regulatory risk is Low. "And it's the law," she says. "Nobody here can accept that one, not even Sandabütz. The policy has to mitigate it."
 
   {% include "policy-pass-fill-in-the-blank.yaml" %}
 
@@ -303,7 +313,7 @@ story: |
     enforcement-timeline:
       start: 2026-12-05T00:00:00Z
       end: 2026-12-25T00:00:00Z
-      notes: Hold back any toy with a vulnerability on the KEV list until it’s fixed. Ends with the last delivery on Christmas Eve, since nothing enters Distribution after that.
+      notes: Hold back any toy with a known vulnerability until it’s patched or a VEX statement shows it isn’t affected, patching the ones on the KEV list first. Ends with the last delivery on Christmas Eve, since nothing enters Distribution after that.
   risks:
     mitigated:
       - id: santa-confidence
@@ -318,12 +328,10 @@ story: |
         risk:
           reference-id: north-pole-risks
           entry-id: slow-compliance
-    accepted:
-      - id: unlisted-vulnerabilities
+      - id: exploitable-vulnerabilities
         risk:
           reference-id: north-pole-risks
           entry-id: exploitable-shipped
-        justification: The gate blocks only vulnerabilities on CISA’s KEV list. No public list says which vulnerabilities can be exploited in a toy, and the SD team writes no VEX statements of its own, so a toy can ship with a known vulnerability that NP-VULN-01.02 would hold back. Each one is recorded with the toy, so it can be patched later. Accepted in writing by Sandabütz, because the risk is above the Low appetite for regulatory compliance.
   adherence:
     evaluation-methods:
       - id: vulnerability-scan
@@ -346,7 +354,7 @@ story: |
         type: Gate
         mode: Manual
         required: true
-        description: Before the toy goes out, patch every vulnerability in it that is on CISA’s Known Exploited Vulnerabilities list, unless an upstream VEX statement shows the toy isn’t affected.
+        description: Before the toy goes out, patch every known vulnerability in it, unless a VEX statement shows the toy isn’t affected. Patch the ones on CISA’s Known Exploited Vulnerabilities list first.
     non-compliance: A toy that fails this gate stays off the sleigh until it’s patched.
   ```
 
@@ -389,23 +397,23 @@ story: |
       severity: High
     - id: exploitable-shipped
       title: A toy ships with a known vulnerability that can be exploited in it
-      description: The gate only blocks what’s on the KEV list, so a toy can leave with a known vulnerability that’s exploitable in it but not yet exploited anywhere. The CRA asks for none.
+      description: A known vulnerability that can be exploited in a toy gets past the gate, through a missed lookup or a VEX statement that’s wrong. The CRA asks for none.
       group: regulatory-compliance
       severity: High
   ```
 
   </details>
 
-  Pell reads the justification twice. "KEV tells us what's been exploited. Whether something can be exploited in our toys is a harder question, and the answer changes every day."
+  Pell reads the gate twice. "KEV tells us what's been exploited somewhere. Whether something can be exploited in our toys is our question to answer, one toy at a time."
 
-  He counts on his fingers what could narrow it later: exploit prediction scores (EPSS), reachability analysis to see whether the toy ever runs the broken code, and a search for public exploit code. Upstream VEX statements they already take. Each one makes the gap smaller. None of them closes it, so the gap stays written down, with Sandabütz's name on it.
+  He counts on his fingers what makes the answer cheaper: upstream VEX statements they already take, reachability analysis to see whether the toy ever runs the broken code, and exploit prediction scores (EPSS) to pick which findings to look at first. None of them answers the question for the elves. Each one makes the next VEX statement quicker to write and easier to check.
 
   {% include "known-exploited-true-false.yaml" %}
 
   Amka caps her pen. "Policy's locked. Tomorrow we work out what runs it."
 
-  On your way out you pass the talking bear, still on its shelf by the door. Under the new policy its vulnerability isn't on KEV, so the gate would let it go. Its evaluation would still say Failed against NP-VULN-01.02, and the release would point at the risk Sandabütz accepted.
+  On your way out you pass the talking bear, still on its shelf by the door. Its vulnerability isn't on KEV, but under the new policy that doesn't matter. It stays until the font library is patched, or until a VEX statement, signed by two elves, shows its screen never touches the broken code.
 
-  Oda hasn't moved it. She's back in the font library's source.
+  Oda hasn't moved it. She's back in the font library's source, working out which it will be.
 
   "I'm close," she says, without looking up. Nobody tells her to stop.
