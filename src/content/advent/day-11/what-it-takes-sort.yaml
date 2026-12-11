@@ -1,31 +1,32 @@
-# The 16 requirements behind Day 10's assessment plans (main d043ab8). The first two piles become the two plugins.
-# Two items could fit either plugin pile; each goes where its Day 10 plan points:
-# - NP-RESP-02.01 and NP-RESP-02.04 read VEX statements, but their plans run "Every scan", so they sit with the scanner.
-# - NP-RESP-02.03 runs per toy, but its plan checks signatures on a statement the elves wrote, so it sits with the records.
-# The elf pile is exactly the two `mode: Manual` plans.
+# The 16 requirements behind Day 10's assessment plans (main d043ab8), split by what the plan checks: its target.
+# The split follows each plan's frequency in Day 10's policy:
+# - "Every toy, before it enters Distribution" and "Every scan" check a toy (8 plans).
+# - "Every day" and "Every record, when it's stored" check the team's record keeping (6 plans).
+# - The elf pile is exactly the two `mode: Manual` plans.
+# An Evaluation Log has one target, so the first two piles become the two plugins.
 type: sort
-prompt: Go down the policy one plan at a time. What does it take to check each requirement?
+prompt: Go down the policy one plan at a time. What does each one check?
 bins:
-  Scanner plus the policy’s rules:
+  One toy, on its way to Distribution:
     - "NP-VULN-01.01: every component is looked up in a vulnerability database"
     - "NP-VULN-01.02: every finding is patched or has a VEX statement"
     - "NP-VULN-01.03: every finding is recorded"
     - "NP-INV-01.01: the toy’s software bill of materials is recorded"
+    - "NP-INTAKE-01.01: every component in the toy has a recorded intake decision"
     - "NP-RESP-02.01: upstream VEX statements are applied"
+    - "NP-RESP-02.03: the team’s VEX statements carry a second elf’s signature"
     - "NP-RESP-02.04: a finding with no VEX statement is recorded as Failed"
-  The team’s own records:
-    - "NP-INTAKE-01.01: every new component has a recorded intake decision"
+  The team’s record keeping:
     - "NP-INTAKE-02.01: intake decisions are recorded within a day"
     - "NP-RESP-01.01: every finding gets a response on time"
-    - "NP-RESP-02.03: the team’s VEX statements carry a second elf’s signature"
     - "NP-REC-01.01: every record is in a searchable store"
     - "NP-REC-01.02: every record is machine-readable"
     - "NP-REC-01.03: every record follows an open specification"
     - "NP-REC-02.01: records hold only what the control lists"
-  An elf’s judgment:
+  Stays with an elf:
     - "NP-RESP-02.02: the team’s VEX statements say why the toy isn’t affected"
     - "NP-TIME-01.01: process time is reviewed every week"
 correct: |
-  The first pile runs on every scan, so it becomes one plugin: it calls the scanner, then applies the policy’s rules (patch or VEX, KEV first). The second pile reads what the elves wrote down, so it becomes the other plugin. The last two are the policy’s two `Manual` plans: a script can count signatures, but only an elf can judge whether a reason is a good one, or whether a week’s time was well spent.
+  An Evaluation Log has one target. The first pile asks its questions about a single toy, so it becomes one plugin that writes a log for each toy. The second pile asks about the record store, whichever toys are in it, so it becomes the other plugin, with the record store as its target. The last two are the policy’s two `Manual` plans: a script can count signatures, but only an elf can judge whether a reason is a good one, or whether a week’s time was well spent.
 hint: |
-  The ones that went back were in the wrong pile. Look at each requirement’s assessment plan in the policy. If it runs on every scan, it goes with the scanner, even when it reads a VEX statement. If it checks something the elves wrote down, it goes with the records. Only the `Manual` plans need an elf.
+  The ones that went back were in the wrong pile. Look at how often each requirement’s assessment plan runs. Once per toy or per scan, and it’s checking a toy, even when it reads a record to do it. Every day or every time a record is stored, and it’s checking the team’s record keeping. Only the `Manual` plans stay with an elf.

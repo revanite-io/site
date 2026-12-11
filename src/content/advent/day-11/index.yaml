@@ -1,8 +1,24 @@
-# Approved plan (Eddie, 2026-12-11, REV-1489): evaluation only. The team ends by deciding to write two custom
-# Privateer plugins. The build-or-buy sort and record-store prose moved to src/content/advent/_parked/build-or-buy/.
-# The gate is Day 10's as on main: patch or VEX, KEV first, no risk acceptance. The talking bear stays unresolved.
+# Plan (Eddie, 2026-12-11, REV-1489): evaluation only. The team ends by deciding to write two custom Privateer
+# plugins. The build-or-buy sort and record-store prose moved to src/content/advent/_parked/build-or-buy/.
+# The gate is Day 10's as on main: patch or VEX, KEV first, no risk acceptance.
+#
+# Realism pass (2026-12-11), rulings by Eddie the same day:
+# - Off the shelf first (Day 2's advice: Privateer "for any scans that they can't get off the shelf"). The team
+#   runs two scanners Day 9 already named, Trivy and Grype, and every finding from either one must be answered.
+#   Checked against their docs: both take an OpenVEX file with --vex; Trivy's `--vex repo` pulls upstream VEX
+#   (its docs say this may change); Grype's output marks KEV entries. Not confirmed: whether OSV-Scanner takes
+#   VEX input, so the day makes no claim about it.
+# - The plugins are thin. They don't scan; they turn scanner output and the team's records into a result per
+#   requirement, and add the rules no scanner has (a team VEX statement counts only with two signatures; KEV first).
+# - Two plugins because an Evaluation Log has one `target` (#Log in gemara's collections.cue): a toy, or the
+#   team's record store. The sort splits by target, which is also how Day 10's plan frequencies split.
+# - Tools automate checks, not triage. Oda's three days went on writing a VEX statement, which no tool here does.
+# - The bear passes by the policy and could be waved through by hand; the team keeps it as the plugins' first test.
+# - Gemara detail available for the prose: an assessment plan lists `evaluation-methods`, each with `required`
+#   and an optional `executor`, so "both scanners, both required" can be written into the policy; an assessment
+#   log can cite its `plan`. Adding the second method revises Day 10's locked policy, so Amka only pencils it in.
 title: "December 11: Choosing Evaluation Tools"
-description: "The SD team works out what it takes to check every requirement, and decides which evaluation tools to write."
+description: "The SD team finds out what its scanners already do, what they can't, and which two evaluation tools are worth writing."
 date: 2026-12-11
 draft: true
 authors: [eddie]
@@ -12,26 +28,30 @@ image: /images/advent-of-gemara-og-v2.png
 story: |
   [PROSE: Friday morning. An elf walks you down to the SD building. Amka has the locked policy pinned up, with its sixteen assessment plans: fourteen say Automated, two say Manual, and nothing in the building runs any of them yet.]
 
-  [PROSE: The weekly time check (NP-TIME-01.01) has come in, and it failed. Oda spent Tuesday to Thursday on the bear's VEX statement, well over the one-hour-a-day limit the policy set yesterday. Nobody blames her; the point is that the checks can't keep being done by hand. Amka might say something like "the policy just caught us breaking it."]
+  [PROSE: Amka has done the first weekly time review (NP-TIME-01.01). Oda spent most of Tuesday to Thursday on the bear's VEX statement, far over an hour a day. The limit was only set yesterday, so Amka writes the number down as the first measurement, not as a breach. Nobody blames Oda.]
 
-  [PROSE: Pell runs plain OSV-Scanner on the talking bear. This is the scan Day 10's last line promised, and it takes no elf's time. It comes back in seconds with the font library finding, but the output is a list of packages and vulnerabilities, not results against NP-VULN-01.01 or NP-VULN-01.02. Nobody can tell from it whether the bear passes the gate.]
+  [PROSE: Pell says tools will fix that. Oda corrects him: no evaluation tool would have written her VEX statement. Her time went on working out whether the bear is affected, and a tool only checks that the work was done. What would have saved her three days is a patched font library, or a VEX statement from the font library's own maintainers. What tools can take off the elves is the checking itself: Pell's lookup on Monday was one toy, by hand, and fourteen plans times every toy is more than five elves have.]
 
-  [PROSE: The team lines up the evaluation tools they have or could use, and what each one would hand back.]
+  [PROSE: So, off the shelf first, as you advised on day two. Oda types her VEX statement up as an OpenVEX file. Pell runs Trivy and Grype on the bear's software bill of materials. Each takes seconds and no elf's time, and each finds the font library vulnerability. Given Oda's file (`--vex`), each leaves the finding out. Trivy can also fetch VEX statements that upstream projects publish, and Grype marks anything on the KEV list.]
+
+  [PROSE: Two problems. Neither output mentions NP-VULN-01.01 or any other requirement, so nobody can read off whether the bear passes. And both scanners took Oda's file without asking who checked it: they would have accepted one with no reason and no second signature. The policy wouldn't.]
 
   {% include "tool-output-match-pairs.yaml" %}
 
-  [PROSE: Oda's point, in her words: the scanner is the easy part; it's the team's own rules it doesn't know. Amka suggests going down the policy one assessment plan at a time and asking what it would take to check each one.]
+  [PROSE: Oda's point, in her words: the scanners are the easy part, and they already do more than we thought; it's our own rules they don't know. Amka wants to keep both scanners, since they draw on different databases and one may see what the other misses. The rule is not "both scanners come back clean" but "every finding from either one is patched or has a VEX statement." She pencils a second required evaluation method onto the scan's assessment plan for the next policy revision, each method naming its scanner as executor. Pell notes the cost out loud: two scanners can mean more findings to answer.]
+
+  [PROSE: Amka suggests going down the policy one assessment plan at a time and asking what each one checks. You remind them an Evaluation Log has one target. Some plans check a toy, each time one heads for Distribution; others check the team's own record keeping, every day or every time a record is stored.]
 
   {% include "what-it-takes-sort.yaml" %}
 
-  [PROSE: Two piles turn into two tools: one that wraps the scanner with the policy's rules (patch or VEX, KEV first), and one that checks the team's own records. The two Manual checks stay with elves. Pell sketches which catalog each one reads.]
+  [PROSE: Two targets, so two logs, so two tools. Neither one scans anything itself. The toy plugin runs both scanners, reads the toy's records, and writes a result for each requirement. The process plugin reads the record store. The two Manual checks stay with elves. Pell sketches which catalog each plugin reads.]
 
   {% include "plugin-catalogs-fill-in-the-blank.yaml" %}
 
-  [PROSE: The team weighs its options out loud before committing.]
+  [PROSE: The team weighs its options out loud before committing. Amka asks the question a workshop with thirteen days left has to ask: is writing anything worth it? Pell's answer: each plugin is small because the scanners and `cue vet` do the heavy work, and the alternative is an elf translating scanner output by hand for every toy.]
 
   {% include "team-decision-multiple-choice.yaml" %}
 
-  [PROSE: Decision made: two custom Privateer plugins. Building starts tomorrow.]
+  [PROSE: Decision made: two small Privateer plugins, around tools that already exist. Building starts tomorrow, and the time spent building gets counted too.]
 
-  [PROSE: On the way out, the talking bear is still on its shelf by the door. The scanner has found its finding again, and Oda's signed VEX statement is still under its arm, but nothing can yet say whether it clears the gate.]
+  [PROSE: On the way out, the talking bear is still on its shelf by the door, Oda's signed VEX statement under its arm. By the policy it passes: one finding, one VEX statement with a reason and two signatures. Amka could wave it through at the Distribution desk today. She leaves it where it is. It's the first toy the new plugins have to get right, and everyone in the room already knows the answer.]

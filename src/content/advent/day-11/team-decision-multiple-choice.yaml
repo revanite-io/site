@@ -1,12 +1,13 @@
+# Options render in file order, so the answer is not first.
 type: multiple-choice
-question: What should the SD team build to run its fourteen automated checks?
+question: What should the SD team do about its fourteen automated checks?
 options:
-  - text: Nothing new. Run OSV-Scanner on every toy before Distribution.
-    hint: That covers the lookup in NP-VULN-01.01, and nothing else. The scanner knows nothing about VEX statements, the KEV-first rule or the team’s records, and its output isn’t written against any requirement.
-  - text: One Privateer plugin that checks everything.
-    hint: The scan checks one toy, every time a toy heads for Distribution. The process checks look at the team’s own records, each day or as each record is stored. A Gemara Evaluation Log has one target, so one plugin would mix two targets on two schedules.
-  - text: Two custom Privateer plugins, one wrapping OSV-Scanner with the policy’s rules and one checking the team’s records.
+  - text: Nothing new. Run Trivy and Grype on every toy before Distribution.
+    hint: That covers the lookup, and applies any VEX file it’s given. But the scanners accept a VEX file whether or not a second elf signed it, they know nothing about intake decisions or the record store, and neither output is written against a requirement. An elf would be translating two reports by hand for every toy.
+  - text: Write their own scanner, one that reads the Control Catalog from the start.
+    hint: The lookup is the part that’s already solved, by tools with whole teams keeping their vulnerability data current. Five elves with thirteen days shouldn’t rebuild it. Write only what can’t be had off the shelf.
+  - text: Two small Privateer plugins, one that runs both scanners on a toy and one that checks the team’s record store.
     answer: true
-  - text: Keep checking by hand, and be more careful with the time.
-    hint: The weekly time check already failed this week. Fourteen of the policy’s plans say Automated, and five elves can’t do them all by hand inside an hour a day.
-correct: Each plugin reads its Control Catalog and writes a Gemara Evaluation Log for its own target, the toy or the team’s records. The two Manual checks stay with elves, as the policy says.
+  - text: One Privateer plugin that writes a single Evaluation Log for everything.
+    hint: An Evaluation Log has one target. Eight of the checks ask about one toy as it heads for Distribution, and six ask about the record store every day. One log can’t be about both.
+correct: Each plugin reads its Control Catalogs and writes a Gemara Evaluation Log for its own target, a toy or the record store. The scanners keep doing the scanning, and the two Manual checks stay with elves, as the policy says.

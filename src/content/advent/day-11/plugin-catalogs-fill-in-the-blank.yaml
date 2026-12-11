@@ -1,13 +1,15 @@
-# Each plugin evaluates controls from a Control Catalog; the policy picks the catalogs and supplies the numbers
-# (imports.catalogs[].constraints on NP-RESP-01.01 in Day 10's policy). Privateer plugins can load more than one catalog.
+# Teaches: a log has one target; a plugin evaluates controls from Control Catalogs; the policy picks the catalogs
+# and supplies the numbers (imports.catalogs[].constraints on NP-RESP-01.01 in Day 10's policy).
+# Privateer plugins can load more than one catalog. All of north-pole-controls (NP-VULN, NP-INV) is per toy.
 type: fill-in-the-blank
 text: |
-  The vulnerability plugin checks every requirement in {north-pole-controls}, plus the two VEX checks that run on every scan.
-  The process plugin checks the team’s records against {sd-process-controls}.
+  Each Evaluation Log has one {target}: a toy for the toy plugin, the record store for the process plugin.
+  The toy plugin reads two Control Catalogs: all of {north-pole-controls}, and the per-toy requirements in {sd-process-controls}.
   Neither catalog says how fast a finding needs a response. That number is a {constraint} in the policy, on NP-RESP-01.01.
 decoys:
+  scope: A policy has a scope, everything it applies to. A log is narrower and names the one thing that was checked.
   sd-toy-software-policy: The policy picks which catalogs apply and supplies their numbers, but the controls themselves live in a Control Catalog.
   north-pole-guidance: Guidance sets the goals. Nothing checks a toy against it directly; the controls written from it are what get checked.
   exclusion: An exclusion leaves a requirement out of the policy. This one is in, and the policy gives it a number.
-correct: Each plugin reads a Control Catalog and reports a result for each requirement in it. The policy chooses the catalogs and fills in the numbers they leave open, like the one-day response time.
-hint: Some words are in the wrong blanks. Which catalog holds the controls on the toy’s software, and which holds the ones on the team’s own process?
+correct: Each plugin reads Control Catalogs and writes a log about one target, with a result for each requirement it checked. The policy chooses the catalogs and fills in the numbers they leave open, like the one-day response time.
+hint: Some words are in the wrong blanks. Tuesday’s catalog is all about the toy’s software. Thursday’s is about the team’s own process, and only some of it is checked toy by toy.
