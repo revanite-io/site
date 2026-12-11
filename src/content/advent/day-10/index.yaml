@@ -354,11 +354,11 @@ story: |
         requirement-id: NP-VULN-01.03
         frequency: Every toy, before it enters Distribution
         evaluation-methods:
-          - id: findings-in-log
+          - id: findings-in-store
             type: Intent
             mode: Automated
             required: true
-            description: Every vulnerability the scanner reports appears in the toy’s Evaluation Log.
+            description: Every vulnerability the scanner reports for the toy is in the record store.
       - id: patched-or-vex
         requirement-id: NP-VULN-01.02
         frequency: Every toy, before it enters Distribution
