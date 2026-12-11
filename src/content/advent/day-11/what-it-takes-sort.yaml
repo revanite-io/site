@@ -1,11 +1,11 @@
-# The 14 requirements behind Day 10's assessment plans (main d043ab8), split by what the plan checks: its target.
-# The split follows each plan's frequency in Day 10's policy:
+# The 14 requirements in Day 10's two Control Catalogs, split by what each one asks about: its target.
+# Day 11 doesn't count or teach assessment plans; the split still matches each plan's frequency in Day 10's policy:
 # - "Every toy, before it enters Distribution" and "Every scan" check a toy (7 plans).
 # - "Every day" and "Every record, when it's stored" check the team's record keeping (5 plans).
 # - The elf pile is exactly the two `mode: Manual` plans.
 # An Evaluation Log has one target, so the first two piles become the two plugins.
 type: sort
-prompt: Go down the policy one plan at a time. What does each one check?
+prompt: Go down the policy one requirement at a time. What does each one check?
 bins:
   One toy, on its way to Distribution:
     - "NP-VULN-01.01: every component is looked up in a vulnerability database"
@@ -25,6 +25,6 @@ bins:
     - "NP-RESP-02.02: the team’s VEX statements say why the toy isn’t affected"
     - "NP-TIME-01.01: process time is reviewed every week"
 correct: |
-  An Evaluation Log has one target. The first pile asks its questions about a single toy, so it becomes one plugin that writes a log for each toy. The second pile asks about the record store, whichever toys are in it, so it becomes the other plugin, with the record store as its target. The last two are the policy’s two `Manual` plans: a script can count signatures, but only an elf can judge whether a reason is a good one, or whether a week’s time was well spent.
+  An Evaluation Log has one target. The first pile asks its questions about a single toy, so it becomes one plugin that writes a log for each toy. The second pile asks about the record store, whichever toys are in it, so it becomes the other plugin, with the record store as its target. The last two are the policy’s two `Manual` checks: a script can count signatures, but only an elf can judge whether a reason is a good one, or whether a week’s time was well spent.
 hint: |
-  The ones that went back were in the wrong pile. Look at how often each requirement’s assessment plan runs. Once per toy or per scan, and it’s checking a toy, even when it reads a record to do it. Every day or every time a record is stored, and it’s checking the team’s record keeping. Only the `Manual` plans stay with an elf.
+  The ones that went back were in the wrong pile. Ask what each requirement is about. A single toy on its way to Distribution, even when checking it means reading a record? Or the record store, whichever toys are in it? Only a check that needs an elf’s judgment stays with an elf.

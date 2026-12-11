@@ -1,6 +1,6 @@
 # Options render in file order, so the answer is not first.
 type: multiple-choice
-question: What should the SD team do about its twelve automated checks?
+question: What should the SD team do about the checks its policy says are Automated?
 options:
   - text: Nothing new. Run Trivy and Grype on every toy before Distribution.
     hint: That covers the lookup, and applies any VEX file it’s given. But the scanners accept a VEX file whether or not a second elf signed it, they know nothing about intake decisions or the record store, and neither output is written against a requirement. An elf would be translating two reports by hand for every toy.
