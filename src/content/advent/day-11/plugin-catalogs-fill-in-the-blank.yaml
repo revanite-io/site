@@ -1,15 +1,19 @@
-# Teaches: a log has one target; a plugin evaluates controls from Control Catalogs; the policy picks the catalogs
-# and supplies the numbers (imports.catalogs[].constraints on NP-RESP-01.01 in Day 10's policy).
-# Privateer plugins can load more than one catalog. All of north-pole-controls (NP-VULN, NP-INV) is per toy.
+# Teaches: a log has one target; a plugin evaluates controls from Control Catalogs; the scanners' reports are
+# evidence on each result (#AssessmentLog.evidence in gemara's evaluationlog.cue: raw data at the evaluation layer);
+# the policy supplies the numbers (imports.catalogs[].constraints on NP-RESP-01.01 in Day 10's policy).
+# Privateer plugins can load more than one catalog. All of north-pole-controls (NP-VULN, NP-INV) is per toy;
+# the process plugin reads only sd-process-controls.
 type: fill-in-the-blank
 text: |
   Each Evaluation Log has one {target}: a toy for the toy plugin, the record store for the process plugin.
-  The toy plugin reads two Control Catalogs: all of {north-pole-controls}, and the per-toy requirements in {sd-process-controls}.
-  Neither catalog says how fast a finding needs a response. That number is a {constraint} in the policy, on NP-RESP-01.01.
+  The toy plugin reads all of {north-pole-controls}, and the per-toy requirements in {sd-process-controls}.
+  Each of its results carries the scanner reports as {evidence}, so a reader can trace it back to what Trivy and Grype found.
+  Neither catalog says how fast a finding needs a response. The process plugin takes that number from a {constraint} in the policy.
 decoys:
   scope: A policy has a scope, everything it applies to. A log is narrower and names the one thing that was checked.
   sd-toy-software-policy: The policy picks which catalogs apply and supplies their numbers, but the controls themselves live in a Control Catalog.
   north-pole-guidance: Guidance sets the goals. Nothing checks a toy against it directly; the controls written from it are what get checked.
+  recommendation: A recommendation says how to fix a failed result. The scanner reports back up every result, passed or failed.
   exclusion: An exclusion leaves a requirement out of the policy. This one is in, and the policy gives it a number.
-correct: Each plugin reads Control Catalogs and writes a log about one target, with a result for each requirement it checked. The policy chooses the catalogs and fills in the numbers they leave open, like the one-day response time.
-hint: Some words are in the wrong blanks. Tuesday’s catalog is all about the toy’s software. Thursday’s is about the team’s own process, and only some of it is checked toy by toy.
+correct: Each plugin reads Control Catalogs and writes a log about one target, with a result for each requirement it checked. The scanners’ reports are the evidence behind the toy plugin’s results, and the policy fills in the numbers the catalogs leave open, like the one-day response time.
+hint: Some words are in the wrong blanks. Tuesday’s catalog is all about the toy’s software. Thursday’s is about the team’s own process, and only some of it is checked toy by toy. And a scanner report doesn’t judge the requirement; it backs up the result.

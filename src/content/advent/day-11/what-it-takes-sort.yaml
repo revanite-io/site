@@ -8,23 +8,23 @@ type: sort
 prompt: Go down the policy one requirement at a time. What does each one check?
 bins:
   One toy, on its way to Distribution:
-    - "NP-VULN-01.01: every component is looked up in a vulnerability database"
-    - "NP-VULN-01.02: every finding is patched or has a VEX statement"
-    - "NP-VULN-01.03: every finding is recorded"
-    - "NP-INV-01.01: the toy’s software bill of materials is recorded"
-    - "NP-INTAKE-01.01: every component in the toy has a recorded intake decision"
-    - "NP-RESP-02.01: upstream VEX statements are applied"
-    - "NP-RESP-02.03: the team’s VEX statements carry a second elf’s signature"
+    - "every component is looked up in a vulnerability database"
+    - "every finding is patched or has a VEX statement"
+    - "every finding is recorded"
+    - "the toy’s software bill of materials is recorded"
+    - "every component in the toy has a recorded intake decision"
+    - "upstream VEX statements are applied"
+    - "the team’s VEX statements carry a second elf’s signature"
   The team’s record keeping:
-    - "NP-INTAKE-02.01: intake decisions are recorded within a day"
-    - "NP-RESP-01.01: every finding gets a response on time"
-    - "NP-REC-01.01: every record is in a searchable store"
-    - "NP-REC-01.02: every record follows an open, machine-readable specification"
-    - "NP-REC-02.01: records hold only what the control lists"
+    - "intake decisions are recorded within a day"
+    - "every finding gets a response on time"
+    - "every record is in a searchable store"
+    - "every record follows an open, machine-readable specification"
+    - "records hold only what the control lists"
   Stays with an elf:
-    - "NP-RESP-02.02: the team’s VEX statements say why the toy isn’t affected"
-    - "NP-TIME-01.01: process time is reviewed every week"
+    - "the team’s VEX statements say why the toy isn’t affected"
+    - "process time is reviewed every week"
 correct: |
-  An Evaluation Log has one target. The first pile asks its questions about a single toy, so it becomes one plugin that writes a log for each toy. The second pile asks about the record store, whichever toys are in it, so it becomes the other plugin, with the record store as its target. The last two are the policy’s two `Manual` checks: a script can count signatures, but only an elf can judge whether a reason is a good one, or whether a week’s time was well spent.
+  An Evaluation Log has one target. The first pile asks its questions about a single toy, so it becomes one plugin that writes a log for each toy. The second pile asks about the record store as a whole, so it becomes the other plugin, with the record store as its target. The last two are the policy’s two `Manual` checks: a script can count signatures, but only an elf can judge whether a reason is a good one, or whether a week’s time was well spent.
 hint: |
-  The ones that went back were in the wrong pile. Ask what each requirement is about. A single toy on its way to Distribution, even when checking it means reading a record? Or the record store, whichever toys are in it? Only a check that needs an elf’s judgment stays with an elf.
+  For each one, ask what you’d have to look at to check it. If it’s one toy, it goes in the first pile, even when you check it by reading that toy’s records. If it’s the record store as a whole, it goes in the second. Only a check that needs an elf’s judgment stays with an elf.
