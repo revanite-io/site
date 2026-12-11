@@ -34,23 +34,23 @@ story: |
 
   The policy says how every requirement gets checked. Only two of the checks need an elf's judgment; a script could run all the rest. 
   
-  "Nothing in the building runs any of the automated checks yet," Amka frowns, "But the twins are working on it."
+  "Nothing in the building runs any of the automated checks yet," Amka frowns, "but the twins are working on it."
 
   She walks you over to Pell and Oda who, as far as you can tell, are definitely _not_ twins.
 
-  "If we counted the past week on our assessments," Amka continues speaking while standing over the seated _twins_, "We would fail that requirement a dozen times over."
+  "If the past week counted against our hour-a-day limit," Amka continues speaking while standing over the seated _twins_, "we would have failed it a dozen times over."
 
-  Oda turns up and pushes back slightly, apparently more comfortable with you than she had been on earlier days. "We wouldn't have made any of this progress if I didn't do it manually first to smoke test the policy."
+  Oda looks up and pushes back slightly, apparently more comfortable with you than she had been on earlier days. "We wouldn't have made any of this progress if I didn't do it manually first to smoke test the policy."
 
-  "Nobody blames you," Pell says, "And the tools will fix it right away."
+  "Nobody blames you," Pell says, "and the tools will fix it right away."
 
   "Except for the custom VEX statement," Oda corrects him.
 
   "The tools will fix that," Pell counters.
 
-  "No evaluation tool would have written my VEX statement." Oda retorts, "My time went into working out whether the bear is affected. What would have saved me time is if the font library was patched, or if a VEX statement was made by the font library's maintainers."
+  "No evaluation tool would have written my VEX statement," Oda retorts. "My time went into working out whether the bear is affected. What would have saved me time is if the font library was patched, or if a VEX statement was made by the font library's maintainers."
   
-  "I'll take care of it," Pell says, "Give me a few minutes and I'll show you."
+  "I'll take care of it," Pell says. "Give me a few minutes and I'll show you."
 
   {% include "scanners-choice.yaml" %}
 
@@ -59,7 +59,7 @@ story: |
 
   "Checking is what the tools take off of us," Pell says while he types. "Every check on that wall is cheap for a script and slow for an elf, and every toy needs all of them before it goes to Distribution."
 
-  You remind him of your advice from day two: start with what you can get off the shelf, and only write what you can't.
+  You remind him of your advice from your first afternoon with the team: start with what you can get off the shelf, and only write what you can't.
 
   Pell nods and installs two of the scanners you named on Wednesday, Trivy and Grype. He points each one at the talking bear's software bill of materials. Each finishes in seconds, and each finds the font library vulnerability.
 
@@ -108,7 +108,7 @@ story: |
 
   You tell them this is the gap Privateer was made for. A Privateer plugin reads Control Catalogs, runs its checks against one target, and writes a Gemara Evaluation Log with a result for each requirement.
 
-  "It's cool that you can make your own scanner," Oda says dismissively, "But we don't have time to recreate the wheel here."
+  "It's cool that you can make your own scanner," Oda says dismissively, "but we don't have time to reinvent the wheel here."
 
   "It wouldn't be a scanner," Pell thinks aloud. "Trivy and Grype already decide what a vulnerable package looks like. We'd only be deciding what a passing toy looks like."
 
@@ -122,9 +122,9 @@ story: |
 
   Amka studies the sketch for a long moment before she speaks.
 
-  "We have thirteen days left," she says. "Is writing anything worth it?"
+  "We have fourteen days left," she says. "Is writing anything worth it?"
 
-  "Each plugin is small," Pell answers. "The scanners and `cue vet` do the heavy work. If we don't write them, one of us translates scanner output by hand for every toy."
+  "Each plugin is small," Pell answers. "The scanners do the heavy work, and `cue vet` already checks every record against its schema. If we don't write them, one of us translates scanner output by hand for every toy."
 
   Oda says nothing, but she looks at the clock.
 
