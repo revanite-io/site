@@ -1,6 +1,6 @@
 # An excerpt of the policy's final pass: Day 9's Guidance Catalog replaces the maturity model, constraints on the
 # imported process catalog set the two numbers its requirements leave to the policy, the scan goes back to
-# Automated now that Monday's hand lookup is over, and every requirement gets an assessment plan (14 Automated,
+# Automated now that Monday's hand lookup is over, and every requirement gets an assessment plan (12 Automated,
 # 2 Manual). The full policy follows in the story as YAML; it passes `cue vet -d '#Policy'` against Gemara main
 # (checked 2026-12-10, at 266eeb5) but not the published v1.6.0 (the v1.7 contacts/stakeholders shape), so that
 # block has no vet= tag.
@@ -40,7 +40,7 @@ text: |
             mode: Automated
             required: true
             description: A scanner looks up every component in the toy’s software bill of materials.
-      # ... thirteen more Automated plans, one for each requirement a script can check ...
+      # ... eleven more Automated plans, one for each requirement a script can check ...
       - id: vex-reason
         requirement-id: NP-RESP-02.02
         frequency: Every VEX statement the SD team writes
