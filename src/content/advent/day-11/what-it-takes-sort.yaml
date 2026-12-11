@@ -1,0 +1,31 @@
+# The 16 requirements behind Day 10's assessment plans (main d043ab8). The first two piles become the two plugins.
+# Two items could fit either plugin pile; each goes where its Day 10 plan points:
+# - NP-RESP-02.01 and NP-RESP-02.04 read VEX statements, but their plans run "Every scan", so they sit with the scanner.
+# - NP-RESP-02.03 runs per toy, but its plan checks signatures on a statement the elves wrote, so it sits with the records.
+# The elf pile is exactly the two `mode: Manual` plans.
+type: sort
+prompt: Go down the policy one plan at a time. What does it take to check each requirement?
+bins:
+  Scanner plus the policy’s rules:
+    - "NP-VULN-01.01: every component is looked up in a vulnerability database"
+    - "NP-VULN-01.02: every finding is patched or has a VEX statement"
+    - "NP-VULN-01.03: every finding is recorded"
+    - "NP-INV-01.01: the toy’s software bill of materials is recorded"
+    - "NP-RESP-02.01: upstream VEX statements are applied"
+    - "NP-RESP-02.04: a finding with no VEX statement is recorded as Failed"
+  The team’s own records:
+    - "NP-INTAKE-01.01: every new component has a recorded intake decision"
+    - "NP-INTAKE-02.01: intake decisions are recorded within a day"
+    - "NP-RESP-01.01: every finding gets a response on time"
+    - "NP-RESP-02.03: the team’s VEX statements carry a second elf’s signature"
+    - "NP-REC-01.01: every record is in a searchable store"
+    - "NP-REC-01.02: every record is machine-readable"
+    - "NP-REC-01.03: every record follows an open specification"
+    - "NP-REC-02.01: records hold only what the control lists"
+  An elf’s judgment:
+    - "NP-RESP-02.02: the team’s VEX statements say why the toy isn’t affected"
+    - "NP-TIME-01.01: process time is reviewed every week"
+correct: |
+  The first pile runs on every scan, so it becomes one plugin: it calls the scanner, then applies the policy’s rules (patch or VEX, KEV first). The second pile reads what the elves wrote down, so it becomes the other plugin. The last two are the policy’s two `Manual` plans: a script can count signatures, but only an elf can judge whether a reason is a good one, or whether a week’s time was well spent.
+hint: |
+  The ones that went back were in the wrong pile. Look at each requirement’s assessment plan in the policy. If it runs on every scan, it goes with the scanner, even when it reads a VEX statement. If it checks something the elves wrote down, it goes with the records. Only the `Manual` plans need an elf.

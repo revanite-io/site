@@ -1,0 +1,10 @@
+# Teaches: only a tool that reads the Control Catalog can report results requirement by requirement.
+type: match-pairs
+prompt: Match each evaluation tool to what it hands back.
+pairs:
+  - [OSV-Scanner, "A list of vulnerable packages, in the scanner’s own format"]
+  - [A malware scanner, "A report of suspicious files, in its own format"]
+  - [A checklist done by hand, "Ticks on paper, in whatever words the elf who wrote it chose"]
+  - [A Privateer plugin, "A Gemara Evaluation Log, with a result for each requirement in the Control Catalog"]
+correct: Only the Privateer plugin reads the Control Catalog, so only its results line up with NP-VULN-01.01, NP-VULN-01.02 and the rest. Everything else needs an elf to translate it before the gate or an auditor can use it.
+hint: Not a pair. Which of these tools has ever seen the elves’ Control Catalog?

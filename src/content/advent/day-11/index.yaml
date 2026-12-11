@@ -1,8 +1,8 @@
-# Moved from Day 10 unchanged; the rest of Day 11 (tooling) is still to write.
-# Planned (Eddie, 2026-12-11): the weekly Manual check for NP-TIME-01.01 comes back Failed, because Oda spent
-# Tuesday to Thursday on the bear's VEX statement, over the one-hour-a-day limit for each SD team elf (Day 10's policy).
-title: "December 11: Build or Buy"
-description: "The SD team weighs which tools to build and which to buy."
+# Approved plan (Eddie, 2026-12-11, REV-1489): evaluation only. The team ends by deciding to write two custom
+# Privateer plugins. The build-or-buy sort and record-store prose moved to src/content/advent/_parked/build-or-buy/.
+# The gate is Day 10's as on main: patch or VEX, KEV first, no risk acceptance. The talking bear stays unresolved.
+title: "December 11: Choosing Evaluation Tools"
+description: "The SD team works out what it takes to check every requirement, and decides which evaluation tools to write."
 date: 2026-12-11
 draft: true
 authors: [eddie]
@@ -10,18 +10,28 @@ tags: [gemara]
 image: /images/advent-of-gemara-og-v2.png
 
 story: |
-  With the policy locked, Amka turns the whiteboard around. "Now, what runs it? Something has to scan the toys, something has to stop them, and something has to keep the records."
+  [PROSE: Friday morning. An elf walks you down to the SD building. Amka has the locked policy pinned up, with its sixteen assessment plans: fourteen say Automated, two say Manual, and nothing in the building runs any of them yet.]
 
-  {% include "build-or-buy-sort.yaml" %}
+  [PROSE: The weekly time check (NP-TIME-01.01) has come in, and it failed. Oda spent Tuesday to Thursday on the bear's VEX statement, well over the one-hour-a-day limit the policy set yesterday. Nobody blames her; the point is that the checks can't keep being done by hand. Amka might say something like "the policy just caught us breaking it."]
 
-  The scanners and the gate are easy. Plenty of good ones exist, for when the lookup stops being done by hand. The record store is the real choice. It has to stay private, be searchable, and read Gemara without a translator.
+  [PROSE: Pell runs plain OSV-Scanner on the talking bear. This is the scan Day 10's last line promised, and it takes no elf's time. It comes back in seconds with the font library finding, but the output is a list of packages and vulnerabilities, not results against NP-VULN-01.01 or NP-VULN-01.02. Nobody can tell from it whether the bear passes the gate.]
 
-  "We could build it," Pell says. "A bucket, a search index, the Gemara schemas."
+  [PROSE: The team lines up the evaluation tools they have or could use, and what each one would hand back.]
 
-  "Or buy one," Oda says. "Revanite sells a store built around Gemara."
+  {% include "tool-output-match-pairs.yaml" %}
 
-  "If we buy it, can we get every record back out, in the open format?" Pell asks.
+  [PROSE: Oda's point, in her words: the scanner is the easy part; it's the team's own rules it doesn't know. Amka suggests going down the policy one assessment plan at a time and asking what it would take to check each one.]
 
-  "That's the first thing we'd ask," Oda says.
+  {% include "what-it-takes-sort.yaml" %}
 
-  Amka writes both on the whiteboard and draws a box around them. "Not today. We have a workshop to ship."
+  [PROSE: Two piles turn into two tools: one that wraps the scanner with the policy's rules (patch or VEX, KEV first), and one that checks the team's own records. The two Manual checks stay with elves. Pell sketches which catalog each one reads.]
+
+  {% include "plugin-catalogs-fill-in-the-blank.yaml" %}
+
+  [PROSE: The team weighs its options out loud before committing.]
+
+  {% include "team-decision-multiple-choice.yaml" %}
+
+  [PROSE: Decision made: two custom Privateer plugins. Building starts tomorrow.]
+
+  [PROSE: On the way out, the talking bear is still on its shelf by the door. The scanner has found its finding again, and Oda's signed VEX statement is still under its arm, but nothing can yet say whether it clears the gate.]

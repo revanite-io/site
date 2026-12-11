@@ -1,0 +1,13 @@
+# Each plugin evaluates controls from a Control Catalog; the policy picks the catalogs and supplies the numbers
+# (imports.catalogs[].constraints on NP-RESP-01.01 in Day 10's policy). Privateer plugins can load more than one catalog.
+type: fill-in-the-blank
+text: |
+  The vulnerability plugin checks every requirement in {north-pole-controls}, plus the two VEX checks that run on every scan.
+  The process plugin checks the team’s records against {sd-process-controls}.
+  Neither catalog says how fast a finding needs a response. That number is a {constraint} in the policy, on NP-RESP-01.01.
+decoys:
+  sd-toy-software-policy: The policy picks which catalogs apply and supplies their numbers, but the controls themselves live in a Control Catalog.
+  north-pole-guidance: Guidance sets the goals. Nothing checks a toy against it directly; the controls written from it are what get checked.
+  exclusion: An exclusion leaves a requirement out of the policy. This one is in, and the policy gives it a number.
+correct: Each plugin reads a Control Catalog and reports a result for each requirement in it. The policy chooses the catalogs and fills in the numbers they leave open, like the one-day response time.
+hint: Some words are in the wrong blanks. Which catalog holds the controls on the toy’s software, and which holds the ones on the team’s own process?
