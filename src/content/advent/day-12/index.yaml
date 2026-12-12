@@ -10,9 +10,9 @@
 # should say so the way log-result-multiple-choice.yaml does.
 #
 # The overnight run, as the exercises assume it:
-# - Talking bear: eight results. The seven per-toy requirements from Day 11's sort: six Passed, and NP-RESP-02.01
-#   Not Applicable (the font library's maintainers published no VEX statement, as Oda said on Day 11). The
-#   eighth is NP-RESP-02.02, the VEX reason. Day 11 left that check with an elf; the plugin reports it as
+# - Talking bear: eight results (Eddie, 2026-12-12: no Not Applicable on the bear). The seven per-toy
+#   requirements from Day 11's sort all Passed; NP-RESP-02.01 passes because the font library's maintainers
+#   published no VEX statement, so there is none to apply. The eighth is NP-RESP-02.02, the VEX reason. Day 11 left that check with an elf; the plugin reports it as
 #   Needs Review instead of leaving it out, so the log covers every requirement asked of a toy. Top line: Needs Review.
 # - Robot dog (Day 4's toy): a finding with no patch and no VEX statement. NP-VULN-01.02 Failed at step 2 of 4;
 #   NP-RESP-02.03 Not Applicable, because the team wrote no VEX statement for it.
@@ -56,7 +56,7 @@ story: |
 
   {% include "halted-steps-multiple-choice.yaml" %}
 
-  [PROSE: Back to the bear. Sandabütz reads down its results: six Passed, one Not Applicable, one Needs Review. He has one line to show Santa, and asks what it says.]
+  [PROSE: Back to the bear. Sandabütz reads down its results: seven Passed and one Needs Review. He has one line to show Santa, and asks what it says.]
 
   {% include "log-result-multiple-choice.yaml" %}
 
