@@ -27,7 +27,7 @@
 title: "December 12: The First Machine-Written Log"
 description: "Pell builds the team's first Privateer plugin overnight, and over breakfast you take it apart to see how it writes an Evaluation Log."
 date: 2026-12-12
-draft: true
+draft: false
 authors: [eddie]
 tags: [gemara]
 image: /images/advent-of-gemara-og-v2.png
