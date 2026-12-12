@@ -1,30 +1,19 @@
-# The 14 requirements in Day 10's two Control Catalogs, split by what each one asks about: its target.
+# Six of the 14 requirements in Day 10's two Control Catalogs, split by what each one asks about: its target.
 # An Evaluation Log has one target, so the two piles become the two plugins.
-# One axis only (Eddie, 2026-12-12): an earlier third pile, "Stays with an elf", sorted by method instead of target
-# and made the record-store pile look pointless. The two `mode: Manual` checks now sort by target like the rest.
-# Day 11 doesn't count or teach assessment plans; the split still matches Day 10's plan frequencies:
-# - "Every toy, before it enters Distribution" and "Every scan" plans check a toy.
-# - "Every day", "Every record, when it's stored" and the weekly review check the record store.
+# Rulings (Eddie, 2026-12-12): sort by target only (an earlier "Stays with an elf" pile sorted by method and made
+# the record-store pile look pointless), and keep only the clearest three per pile; all 14 was a slog for one idea.
 type: sort
 prompt: Go down the policy one requirement at a time. What does each one check?
 bins:
   One toy, on its way to Distribution:
     - "every component is looked up in a vulnerability database"
-    - "every finding is patched or has a VEX statement"
-    - "every finding is recorded"
     - "the toy’s software bill of materials is recorded"
-    - "every component in the toy has a recorded intake decision"
-    - "upstream VEX statements are applied"
     - "the team’s VEX statements carry a second elf’s signature"
-    - "the team’s VEX statements say why the toy isn’t affected"
   The whole record store, across every toy:
     - "intake decisions are recorded within a day"
-    - "every finding gets a response on time"
     - "every record is in a searchable store"
     - "every record follows an open, machine-readable specification"
-    - "records hold only what the control lists"
-    - "process time is reviewed every week"
 correct: |
-  An Evaluation Log has one target. The first pile asks its questions about a single toy, so it becomes one plugin that writes a log for each toy. The second pile asks about the record store as a whole, across every toy, so it becomes the other plugin, with the record store as its target. Two of these are still the policy’s `Manual` checks, one in each pile: a script can count signatures, but only an elf can judge whether a reason is a good one, or whether a week’s time was well spent.
+  An Evaluation Log has one target. The first pile asks its questions about a single toy, so it becomes one plugin that writes a log for each toy. The second pile asks about the record store as a whole, across every toy, so it becomes the other plugin, with the record store as its target.
 hint: |
   For each one, ask what you’d have to look at to check it. If it’s one toy, it goes in the first pile, even when you check it by reading that toy’s records. If you’d have to look across the records of every toy, it goes in the second.
