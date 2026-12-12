@@ -2,26 +2,24 @@
 # occurs", steps-executed "is the number of steps that were executed", and result matches "the result of the
 # last step that was run". go-gemara (AssessmentLog.Run, at 3ef3eef) halts on the first step that returns
 # Failed or Not Applicable, and `steps` keeps every planned step.
-# The four steps are the plugin's own, written for this exercise; the policy only says "Every finding in the
-# toy's Evaluation Log is patched or has a VEX statement."
+# The three steps are NP-VULN-01.02's from suite-steps-sort.yaml, in the same order.
 # Options render in file order, so the answer is not first.
 type: multiple-choice
 question: |
-  The plugin checks NP-VULN-01.02 in four steps:
+  To see the plugin fail, Oda takes her VEX statement out of the record store and Pell runs it on the bear again. The plugin checks NP-VULN-01.02 in three steps:
 
-  1. Gather every finding from both scanner reports
-  2. Find a patch or a VEX statement for each finding
-  3. Check that each VEX statement names this toy and this version
-  4. Check that each VEX statement says the toy is not affected
+  1. Every finding has a patch or a VEX statement
+  2. Every VEX statement names this toy and this version
+  3. Every VEX statement says the toy is not affected
 
-  The robot dog has a finding with neither a patch nor a VEX statement. What does its assessment log say?
+  What does the new assessment log say?
 options:
-  - text: "`steps-executed: 4` and `result: Failed`"
-    hint: Once step 2 fails, nothing later can rescue the requirement, so the plugin stops. Steps 3 and 4 never ran, and the log shouldn’t say they did.
-  - text: "`steps-executed: 2` and `result: Not Run`"
-    hint: Two steps did run, and the second one reached a verdict. Not Run is for a check nobody started.
-  - text: "`steps-executed: 2` and `result: Failed`"
+  - text: "`steps-executed: 3` and `result: Failed`"
+    hint: Once the first step fails, nothing later can rescue the requirement, so Privateer stops there. The other two never ran, and the log shouldn’t say they did.
+  - text: "`steps-executed: 1` and `result: Failed`"
     answer: true
-  - text: "`steps-executed: 2` and `result: Unknown`"
-    hint: Nothing was lost. The plugin knows exactly what happened at step 2, and it was a failure.
-correct: An assessment stops at the first step that fails, and its result is the result of the last step that ran. `steps` still lists all four, so a reader can see that the last two were planned and never reached. If the robot dog’s finding gets a VEX statement tomorrow, the next run goes on to steps 3 and 4.
+  - text: "`steps-executed: 1` and `result: Passed`"
+    hint: The font library finding now has no patch and no VEX statement. That’s the one thing this requirement forbids.
+  - text: "`steps-executed: 0` and `result: Not Run`"
+    hint: The first step did run, and it reached a verdict. Not Run is for a check that nobody started.
+correct: An assessment stops at the first step that fails, and takes that step’s result. `steps` still lists all three, so a reader can see what was planned and never reached. That’s why Pell put the steps in this order. The cheapest question that can settle the requirement goes first.

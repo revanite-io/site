@@ -2,19 +2,21 @@
 # (#EvaluationLog, Gemara main at c74b141). The order comes from go-gemara's UpdateAggregateResult (enums.go,
 # at 3ef3eef), which Privateer's SDK uses for the whole log (pluginkit/evaluation_suite.go, at 6dbb1f9):
 # Failed, then Unknown, then Needs Review, then Passed, then Not Applicable. Not Run never changes the aggregate.
-# The bear's eight results (Eddie, 2026-12-12: no Not Applicable on the bear): the seven per-toy requirements
-# from Day 11's sort, all Passed (NP-RESP-02.01 passes because there is no upstream VEX statement to apply),
-# plus NP-RESP-02.02, which the plugin reports as Needs Review instead of leaving out.
+# Privateer writes one log per catalog, so the bear has two. Against north-pole-controls all four results are
+# Passed. Against sd-process-controls the plugin checks the per-toy requirements from Day 11's sort:
+# NP-INTAKE-01.01, NP-RESP-02.01 and NP-RESP-02.03 Passed, and NP-RESP-02.02 (the VEX reason, Day 11's
+# "stays with an elf") Needs Review. A step that only returns Needs Review is how plugin-example marks a
+# requirement it can't judge (reusable_steps.NotImplemented).
 # Options render in file order, so the answer is not first.
 type: multiple-choice
-question: The bear’s log has eight results. Seven are Passed and one is Needs Review. What goes in the single `result` at the top of the log?
+question: The bear’s second log, against the SD Process Control Catalog, has four results. Three are Passed and one is Needs Review. What goes in the single `result` at the top of the log?
 options:
   - text: Passed, because most of the checks passed
-    hint: The top line isn’t a vote. Seven passes can’t answer the one question that’s still open.
+    hint: The top line isn’t a vote. Three passes can’t answer the one question that’s still open.
   - text: Unknown, because nobody knows yet whether the bear is cleared
     hint: Unknown is for a check whose outcome was lost. Nothing was lost here. The plugin knows exactly which question is open, and that an elf has to answer it.
   - text: Needs Review
     answer: true
   - text: Failed, because the bear isn’t cleared yet
-    hint: Nothing failed. Failed would tell the gate the bear broke a requirement, and it hasn’t. One question is waiting for an elf.
-correct: The top-level result is the most serious one underneath it. Privateer ranks them Failed, then Unknown, then Needs Review, then Passed, then Not Applicable, and a Not Run changes nothing. So one Needs Review among seven passes makes the whole log Needs Review, until an elf answers it.
+    hint: Nothing failed. Failed would say the bear broke a requirement, and it hasn’t. One question is waiting for an elf.
+correct: The top-level result is the most serious one underneath it. Privateer ranks them Failed, then Unknown, then Needs Review, then Passed, then Not Applicable. So one Needs Review among three passes makes the whole log Needs Review, until an elf answers it.
