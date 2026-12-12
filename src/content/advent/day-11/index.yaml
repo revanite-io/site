@@ -1,5 +1,5 @@
-# Plan (Eddie, 2026-12-11, REV-1489): evaluation only. The team ends by deciding to write two custom Privateer
-# plugins. The build-or-buy sort and record-store prose moved to src/content/advent/_parked/build-or-buy/.
+# Plan (Eddie, 2026-12-11, REV-1489): evaluation only. The team ends by deciding to write one custom Privateer
+# plugin (two until 2026-12-12; see below). The build-or-buy sort and record-store prose moved to src/content/advent/_parked/build-or-buy/.
 # The gate is Day 10's as on main: patch or VEX, KEV first, no risk acceptance.
 #
 # Realism pass (2026-12-11), rulings by Eddie the same day:
@@ -8,20 +8,23 @@
 #   Checked against their docs: both take an OpenVEX file with --vex; Trivy's `--vex repo` pulls upstream VEX
 #   (its docs say this may change); Grype's output marks KEV entries. Not confirmed: whether OSV-Scanner takes
 #   VEX input, so the day makes no claim about it.
-# - The plugins are thin. They don't scan; they turn scanner output and the team's records into a result per
+# - The plugin is thin. It doesn't scan; they turn scanner output and the team's records into a result per
 #   requirement, and add the rules no scanner has (a team VEX statement counts only with two signatures; KEV first).
-# - Two plugins because an Evaluation Log has one `target` (#Log in gemara's collections.cue): a toy, or the
-#   team's record store. (A sort of the requirements by target was cut on 2026-12-12: the terms didn't sort
-#   themselves; most record-store requirements also read as per-toy.)
+# - One plugin, per toy (Eddie, 2026-12-12). An Evaluation Log has one `target` (#Log in gemara's collections.cue),
+#   and nearly every requirement is about a toy, records included. This day used to end on two plugins, a toy
+#   one and a "record store" one, but the record store was never a clear target (most of its requirements read
+#   as per-toy too), and Day 12 builds only the toy plugin, reading both catalogs. A sort of the requirements by
+#   target was cut for the same reason. Not per toy: NP-INTAKE-02.01 (per request) and NP-TIME-01.01 (Manual);
+#   both stay with the team for now.
 # - Assessment plans (Eddie, 2026-12-11): kept in Days 8 and 10 as published, revisit once the open proposal on
 #   plans taking lists or whole catalogs resolves. Day 11 doesn't count plans or teach them; it talks about checks.
 # - Tools automate checks, not triage. Oda's three days went on writing a VEX statement, which no tool here does.
-# - The bear passes by the policy and could be waved through by hand; the team keeps it as the plugins' first test.
+# - The bear passes by the policy and could be waved through by hand; the team keeps it as the plugin's first test.
 # - Gemara detail available for the prose: an assessment plan lists `evaluation-methods`, each with `required`
 #   and an optional `executor`, so "both scanners, both required" can be written into the policy; an assessment
 #   log can cite its `plan`. Adding the second method revises Day 10's locked policy, so Amka only pencils it in.
 title: "December 11: Choosing Evaluation Tools"
-description: "The SD team finds out what its scanners already do, what they can't, and which two evaluation tools are worth writing."
+description: "The SD team finds out what its scanners already do, what they can't, and which evaluation tool is worth writing."
 date: 2026-12-11
 draft: false
 authors: [eddie]
@@ -99,21 +102,19 @@ story: |
 
   Amka walks back over to the framed scrolls. "Then let's go down the policy one requirement at a time, and ask what each one checks."
 
-  You remind them that an Evaluation Log has one target. Some of the requirements ask about a toy, each time one heads for Distribution. Others check the team's own record keeping, every day or every time a record is stored.
+  Nearly every requirement, it turns out, comes down to one toy: its components, its findings, its VEX statements, its records. Only two don't. One asks whether intake answers every request within a day, and the other is Amka's weekly review of process time.
 
-  Two targets means two logs, and two logs means two tools.
-
-  You tell them this is the gap Privateer was made for. A Privateer plugin reads Control Catalogs, runs its checks against one target, and writes a Gemara Evaluation Log with a result for each requirement.
+  You tell them this is the gap Privateer was made for. A Privateer plugin reads Control Catalogs, runs its checks against one target, like a toy, and writes Gemara Evaluation Logs with a result for each requirement.
 
   "It's cool that you can make your own scanner," Oda says dismissively, "but we don't have time to reinvent the wheel here."
 
   "It wouldn't be a scanner," Pell thinks aloud. "Trivy and Grype already decide what a vulnerable package looks like. We'd only be deciding what a passing toy looks like."
 
-  He counts on his fingers. "The toy plugin runs both scanners and gathers up the bear's records: its bill of materials, its intake decisions, your VEX file. Then it goes down our catalog one requirement at a time. Is every finding patched or answered? Does your VEX statement have a second signature? Is every finding recorded?"
+  He counts on his fingers. "The plugin runs both scanners and gathers up the bear's records: its bill of materials, its intake decisions, your VEX file. Then it goes down our catalogs one requirement at a time. Is every finding patched or answered? Does your VEX statement have a second signature? Is every finding recorded?"
 
-  "The process plugin does the same for the record store," he adds. "Both write Gemara Evaluation Logs, with the scanner reports attached as evidence, so anyone can trace a result back to what the scanners found."
+  "It writes Gemara Evaluation Logs about the toy," he adds, "with the scanner reports attached as evidence, so anyone can trace a result back to what the scanners found. Intake's one-day promise and the weekly review aren't about any one toy, so those stay with us."
 
-  He tears off a sheet of his narrow-ruled paper and sketches which catalogs each plugin reads.
+  He tears off a sheet of his narrow-ruled paper and sketches what the plugin reads.
 
   {% include "plugin-catalogs-fill-in-the-blank.yaml" %}
 
@@ -121,14 +122,14 @@ story: |
 
   "We have fourteen days left," she says. "Is writing anything worth it?"
 
-  "Each plugin is small," Pell answers. "The scanners do the heavy work, and `cue vet` already checks every record against its schema. If we don't write them, one of us translates scanner output by hand for every toy."
+  "The plugin is small," Pell answers. "The scanners do the heavy work, and `cue vet` already checks every record against its schema. If we don't write it, one of us translates scanner output by hand for every toy."
 
   Oda says nothing, but she looks at the clock.
 
   {% include "team-decision-multiple-choice.yaml" %}
 
-  "Two small plugins, around tools that already exist," Amka says. "We start building tomorrow. And write down the hours you spend on it. I want them in front of me at the weekly review."
+  "One small plugin, around tools that already exist," Amka says. "We start building tomorrow. And write down the hours you spend on it. I want them in front of me at the weekly review."
 
   On your way out, the talking bear is still on its shelf by the door, with Oda's signed VEX statement under its arm. By the policy, it passes: one finding, and one VEX statement with a reason and two signatures. Amka could wave it through at the Distribution desk today.
 
-  She leaves it where it is. It's the first toy the new plugins have to get right, and everyone in the room already knows the answer.
+  She leaves it where it is. It's the first toy the new plugin has to get right, and everyone in the room already knows the answer.

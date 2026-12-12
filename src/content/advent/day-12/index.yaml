@@ -14,7 +14,7 @@
 #   target (the "service"), the catalogs and the applicability groups.
 # - Privateer writes one Evaluation Log per catalog, so the bear gets two: against north-pole-controls
 #   (four results, all Passed) and against sd-process-controls (three Passed, and the VEX reason Needs Review).
-#   Day 11 said the toy plugin "writes a log for each toy"; the prose here should say one per catalog.
+#   Day 11 says the plugin "writes Gemara Evaluation Logs about the toy"; the prose here should say one per catalog.
 # - The plugin can't judge the VEX reason (Day 11: stays with an elf), so that requirement's only step returns
 #   Needs Review. Pell signed the statement on Day 10; nothing yet records his judgment where a gate can read it.
 #
