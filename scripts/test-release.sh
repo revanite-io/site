@@ -6,7 +6,7 @@
 set -euo pipefail
 cd "$(dirname "$0")/.."
 
-DRAFTS=(advent-of-gemara-day-11)
+DRAFTS=(advent-of-gemara-day-12)
 BANNER='24 days of workshops and puzzles, December 1 to 24'
 fail=0
 no() { echo "FAIL $when: $*"; fail=1; }
@@ -68,12 +68,12 @@ check 2026-12-06T04:59Z on 19 advent-of-gemara-day-1 advent-of-gemara-day-2 adve
 check 2026-12-06T05:00Z on 18 advent-of-gemara-day-1 advent-of-gemara-day-2 advent-of-gemara-day-3 advent-of-gemara-day-4 advent-of-gemara-day-5 advent-of-gemara-day-6 -- advent-of-gemara-day-7
 check 2026-12-07T04:59Z on 18 advent-of-gemara-day-1 advent-of-gemara-day-2 advent-of-gemara-day-3 advent-of-gemara-day-4 advent-of-gemara-day-5 advent-of-gemara-day-6 -- advent-of-gemara-day-7
 check 2026-12-07T05:00Z on 17 advent-of-gemara-day-1 advent-of-gemara-day-2 advent-of-gemara-day-3 advent-of-gemara-day-4 advent-of-gemara-day-5 advent-of-gemara-day-6 advent-of-gemara-day-7
-# Day 11 is a draft until its prose is written: once `draft: true` comes off, move it from DRAFTS into the
+# Day 12 is a draft until its prose is written: once `draft: true` comes off, move it from DRAFTS into the
 # day lists below (before its date in the hidden list after --) and add its release edges.
-# Days 12-24 are not written yet and Day 11 is a draft, so they stay locked; update these counts as days are added.
-check 2026-12-24T05:00Z on 14 advent-of-gemara-day-1 advent-of-gemara-day-2 advent-of-gemara-day-3 advent-of-gemara-day-4 advent-of-gemara-day-5 advent-of-gemara-day-6 advent-of-gemara-day-7 advent-of-gemara-day-8 advent-of-gemara-day-9 advent-of-gemara-day-10
-check 2026-12-25T05:00Z on 14 advent-of-gemara-day-1 advent-of-gemara-day-2 advent-of-gemara-day-3 advent-of-gemara-day-4 advent-of-gemara-day-5 advent-of-gemara-day-6 advent-of-gemara-day-7 advent-of-gemara-day-8 advent-of-gemara-day-9 advent-of-gemara-day-10
-check 2027-01-02T04:59Z on 14 advent-of-gemara-day-1 advent-of-gemara-day-2 advent-of-gemara-day-3 advent-of-gemara-day-4 advent-of-gemara-day-5 advent-of-gemara-day-6 advent-of-gemara-day-7 advent-of-gemara-day-8 advent-of-gemara-day-9 advent-of-gemara-day-10
-check 2027-01-02T05:00Z off 14 advent-of-gemara-day-1 advent-of-gemara-day-2 advent-of-gemara-day-3 advent-of-gemara-day-4 advent-of-gemara-day-5 advent-of-gemara-day-6 advent-of-gemara-day-7 advent-of-gemara-day-8 advent-of-gemara-day-9 advent-of-gemara-day-10
+# Days 13-24 are not written yet and Day 12 is a draft, so they stay locked; update these counts as days are added.
+check 2026-12-24T05:00Z on 13 advent-of-gemara-day-1 advent-of-gemara-day-2 advent-of-gemara-day-3 advent-of-gemara-day-4 advent-of-gemara-day-5 advent-of-gemara-day-6 advent-of-gemara-day-7 advent-of-gemara-day-8 advent-of-gemara-day-9 advent-of-gemara-day-10 advent-of-gemara-day-11
+check 2026-12-25T05:00Z on 13 advent-of-gemara-day-1 advent-of-gemara-day-2 advent-of-gemara-day-3 advent-of-gemara-day-4 advent-of-gemara-day-5 advent-of-gemara-day-6 advent-of-gemara-day-7 advent-of-gemara-day-8 advent-of-gemara-day-9 advent-of-gemara-day-10 advent-of-gemara-day-11
+check 2027-01-02T04:59Z on 13 advent-of-gemara-day-1 advent-of-gemara-day-2 advent-of-gemara-day-3 advent-of-gemara-day-4 advent-of-gemara-day-5 advent-of-gemara-day-6 advent-of-gemara-day-7 advent-of-gemara-day-8 advent-of-gemara-day-9 advent-of-gemara-day-10 advent-of-gemara-day-11
+check 2027-01-02T05:00Z off 13 advent-of-gemara-day-1 advent-of-gemara-day-2 advent-of-gemara-day-3 advent-of-gemara-day-4 advent-of-gemara-day-5 advent-of-gemara-day-6 advent-of-gemara-day-7 advent-of-gemara-day-8 advent-of-gemara-day-9 advent-of-gemara-day-10 advent-of-gemara-day-11
 
 exit $fail
