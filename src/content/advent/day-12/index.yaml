@@ -55,7 +55,9 @@ story: |
 
   "Then what were you doing all night?"
 
-  
+  Pell sinks back into his chair with a yawn. "Less than you'd think. A plugin only has six parts, and I only had to write three of them."
+
+  Sandabütz raises an eyebrow over his tea. "Which three?"
 
   {% include "plugin-parts-match-pairs.yaml" %}
 
