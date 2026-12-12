@@ -304,7 +304,7 @@ const lede = 'mt-6 max-w-2xl text-pretty text-lg leading-relaxed text-[var(--col
       const font = `@font-face { font-family: 'Inter Variable'; font-weight: 100 900; src: url('${location.origin}/fonts/inter-variable-latin.woff2') format('woff2'); }`;
       // !important on every rule: HubSpot injects the theme set in its form editor with more specific selectors.
       return font + `
-        body { margin: 0; background: transparent; color: ${v('fg')}; font: 16px/1.5 'Inter Variable', system-ui, sans-serif; }
+        body { margin: 0; padding: 0 3px; background: transparent; color: ${v('fg')}; font: 16px/1.5 'Inter Variable', system-ui, sans-serif; }
         fieldset { max-width: none; border: 0; margin: 0; padding: 0; }
         ul { list-style: none; margin: 0; padding: 0; }
         .hs-form * { font-family: 'Inter Variable', system-ui, sans-serif; }
