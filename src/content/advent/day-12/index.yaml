@@ -1,0 +1,65 @@
+# Outline (2026-12-12), from the Day 11 session's suggestion: the first machine-written log. Draft until the
+# prose is written; each [PROSE: ...] line is a beat to write out, as Day 11's scaffold was.
+#
+# What the day teaches: the parts of an Evaluation Log that Monday's handwritten one (Day 7) didn't need.
+# A Software author, requirements from a Control Catalog, evidence, steps-executed, all six results, and how
+# results roll up into the log's top line.
+#
+# Checked against Gemara main (c74b141), go-gemara (3ef3eef) and privateer-sdk (6dbb1f9); each exercise file
+# says what it rests on. The roll-up order is go-gemara's and Privateer's, not the schema's, and the story
+# should say so the way log-result-multiple-choice.yaml does.
+#
+# The overnight run, as the exercises assume it:
+# - Talking bear: eight results. The seven per-toy requirements from Day 11's sort: six Passed, and NP-RESP-02.01
+#   Not Applicable (the font library's maintainers published no VEX statement, as Oda said on Day 11). The
+#   eighth is NP-RESP-02.02, the VEX reason. Day 11 left that check with an elf; the plugin reports it as
+#   Needs Review instead of leaving it out, so the log covers every requirement asked of a toy. Top line: Needs Review.
+# - Robot dog (Day 4's toy): a finding with no patch and no VEX statement. NP-VULN-01.02 Failed at step 2 of 4;
+#   NP-RESP-02.03 Not Applicable, because the team wrote no VEX statement for it.
+# - Music box (new): intake check Not Run (Pell left it out, its intake records are on paper); lookup Unknown
+#   (Grype crashed part-way).
+#
+# Open for Eddie:
+# - Pell signed the bear's VEX statement on Day 10, so an elf has already judged the reason. The outline has
+#   the plugin unable to see that judgment, only the signature. Day 13 could settle it with a short Human-authored
+#   log for NP-RESP-02.02, or by having the gate read the signature.
+# - The handoff: the gate on Day 13 reads this log. The parked build-or-buy sort (_parked/build-or-buy/)
+#   belongs there or later, with enforcement and storage.
+# - Assessment plans are not cited from the log (`plan`), per Day 11's ruling.
+# - Before `draft: true` comes off: move Day 12 from DRAFTS into the day lists in scripts/test-release.sh.
+title: "December 12: The First Machine-Written Log"
+description: "Pell's plugin writes its first Evaluation Log overnight, and over breakfast you read what a machine's log says that a handwritten one didn't."
+date: 2026-12-12
+draft: true
+authors: [eddie]
+tags: [gemara]
+image: /images/advent-of-gemara-og-v2.png
+
+story: |
+  [PROSE: Saturday breakfast around the basin fire, as on Days 5 and 6. Sandabütz is back with his spiced tea and wants to see what the second work-week produced. Pell arrives late and short on sleep: "building starts tomorrow" turned into building overnight. He has a rough toy plugin and a printout on his narrow-ruled paper. Amka asks whether he wrote the hours down, as she asked on Friday.]
+
+  [PROSE: The plugin ran on three toys from the shelf by the door: the talking bear, the robot dog and a music box. Pell hands you the bear's log first, beside his own handwritten one from Monday. Sandabütz wants to know what's different.]
+
+  {% include "plugin-log-fill-in-the-blank.yaml" %}
+
+  [PROSE: Sandabütz stops at the lookup: Passed, with a finding in it? You explain that since Thursday's split the lookup only asks whether every component was looked up. The finding is recorded, and what happens to it is the next requirement's question. Oda points at the evidence lines: on Monday the only proof was Pell's word, and now anyone can open the two reports.]
+
+  [PROSE: Pell spreads out the other two logs. The night didn't go cleanly. Grype crashed on the music box, the robot dog has a finding nobody has answered, and he switched one check off himself. Sandabütz counts more than two kinds of result on the table. You remind them of the six results from Monday morning's reading.]
+
+  {% include "result-types-match-pairs.yaml" %}
+
+  [PROSE: Oda notices some assessments have no `start` line and asks whether the plugin is broken. Partly. Gemara only insists on a start time for a check that ran.]
+
+  {% include "start-time-multiple-select.yaml" %}
+
+  [PROSE: Sandabütz picks up the robot dog's log. Its patched-or-VEX check lists four steps, but the plugin was done with it in under a second. Pell explains that a check stops at the first step that fails.]
+
+  {% include "halted-steps-multiple-choice.yaml" %}
+
+  [PROSE: Back to the bear. Sandabütz reads down its results: six Passed, one Not Applicable, one Needs Review. He has one line to show Santa, and asks what it says.]
+
+  {% include "log-result-multiple-choice.yaml" %}
+
+  [PROSE: "So does the bear go or not?" The log doesn't decide that. An evaluation records what it found, as the team agreed on Monday; the gate decides, and the gate still has no way to read a log. Needs Review at the top means an elf has a question to answer before anything can open. Pell points out that he already answered it on Thursday, with his signature. Nothing yet writes that answer down where the gate can find it.]
+
+  [PROSE: Close. Sandabütz finishes his tea: tomorrow he wants to see what stops a toy. Amka takes Pell's sheet of hours for the weekly review. The bear goes back on its shelf by the door with its VEX statement and, now, a log.]

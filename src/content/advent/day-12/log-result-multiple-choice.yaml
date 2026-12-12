@@ -1,0 +1,20 @@
+# The schema only says the top-level result is "the aggregate outcome across all evaluations in this log"
+# (#EvaluationLog, Gemara main at c74b141). The order comes from go-gemara's UpdateAggregateResult (enums.go,
+# at 3ef3eef), which Privateer's SDK uses for the whole log (pluginkit/evaluation_suite.go, at 6dbb1f9):
+# Failed, then Unknown, then Needs Review, then Passed, then Not Applicable. Not Run never changes the aggregate.
+# The bear's eight results: the seven per-toy requirements from Day 11's sort (six Passed; NP-RESP-02.01 is
+# Not Applicable because the font library's maintainers published no VEX statement), plus NP-RESP-02.02, which
+# the plugin reports as Needs Review instead of leaving out.
+# Options render in file order, so the answer is not first.
+type: multiple-choice
+question: The bear’s log has eight results. Six are Passed, one is Not Applicable and one is Needs Review. What goes in the single `result` at the top of the log?
+options:
+  - text: Passed, because most of the checks passed
+    hint: The top line isn’t a vote. Six passes can’t answer the one question that’s still open.
+  - text: Not Applicable, because one check didn’t apply
+    hint: Not Applicable is the weakest result of all. Any check that ran outranks it.
+  - text: Needs Review
+    answer: true
+  - text: Failed, because the bear isn’t cleared yet
+    hint: Nothing failed. Failed would tell the gate the bear broke a requirement, and it hasn’t. One question is waiting for an elf.
+correct: The top-level result is the most serious one underneath it. Privateer ranks them Failed, then Unknown, then Needs Review, then Passed, then Not Applicable, and a Not Run changes nothing. So one Needs Review among six passes makes the whole log Needs Review, until an elf answers it.
