@@ -16,6 +16,7 @@
 #   as per-toy too), and Day 12 builds only the toy plugin, reading both catalogs. A sort of the requirements by
 #   target was cut for the same reason. Not per toy: NP-INTAKE-02.01 (per request) and NP-TIME-01.01 (Manual);
 #   both stay with the team for now.
+# - The cut sort's slot went to a sentence scramble of a plugin's job (Eddie, 2026-12-12).
 # - Assessment plans (Eddie, 2026-12-11): kept in Days 8 and 10 as published, revisit once the open proposal on
 #   plans taking lists or whole catalogs resolves. Day 11 doesn't count plans or teach them; it talks about checks.
 # - Tools automate checks, not triage. Oda's three days went on writing a VEX statement, which no tool here does.
@@ -104,7 +105,9 @@ story: |
 
   Nearly every requirement, it turns out, comes down to one toy: its components, its findings, its VEX statements, its records. Only two don't. One asks whether intake answers every request within a day, and the other is Amka's weekly review of process time.
 
-  You tell them this is the gap Privateer was made for. A Privateer plugin reads Control Catalogs, runs its checks against one target, like a toy, and writes Gemara Evaluation Logs with a result for each requirement.
+  You tell them this is the gap Privateer was made for, and sum up what a Privateer plugin does in one sentence.
+
+  {% include "plugin-job-sentence-scramble.yaml" %}
 
   "It's cool that you can make your own scanner," Oda says dismissively, "but we don't have time to reinvent the wheel here."
 
