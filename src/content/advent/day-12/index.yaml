@@ -55,28 +55,66 @@ story: |
 
   "Then what were you doing all night?"
 
-  Pell sinks back into his chair with a yawn. "Less than you'd think. A plugin only has six parts, and I only had to write three of them."
+  Pell sinks back into his chair with a yawn. "Less than you'd think, but I had to make sure it works for everything. A plugin only has six parts, and I only had to write three of them last night."
 
   Sandabütz raises an eyebrow over his tea. "Which three?"
 
   {% include "plugin-parts-match-pairs.yaml" %}
 
-  [PROSE: Oda wants to see the part Pell did write. He shows his notes from the night: a list of things the plugin has to fetch and questions it has to answer, in the order he thought of them. You help him put each one where it goes. The loader gathers once. Each step is a small function that answers one question and returns a result and a message.]
+  "The catalogs we already had," Oda says, "and the orchestrator came with Privateer. So what did you write?"
+
+  Pell digs back into his pockets and comes up with a crumpled paper covered edge to edge in cramped handwriting. "Everything the plugin has to do for one toy. I wrote it down as I thought of it, so it's in no order at all."
+
+  Oda reads down the sheet and frowns. "Well at least there's a pattern. Half of these fetch something, and the other half ask a question."
+
+  "So a step never goes fetching for itself," Sandabütz says. "Privateer lets us frontload data gathering whenever possible."
+
+  "It makes the check authoring pretty simple," Pell says. "The controls are already written, the data's already gathered, so everything's already on the table for the check to run."
+
+  He passes the sheet to you. "Help me sort it out before I forget which is which."
 
   {% include "suite-steps-sort.yaml" %}
 
-  [PROSE: Then the output: Amka's printouts. The plugin wrote one log for each Control Catalog it read. Pell puts the bear's first log beside his handwritten one from Monday.]
+  Pell takes the sheet back, satisfied. "That's the suite. Everything else on those printouts, Privateer wrote."
+
+  Amka's printouts come in two stapled bundles. Privateer writes one Evaluation Log for each Control Catalog a plugin reads, and the toy plugin read two: Tuesday's North Pole Control Catalog and Thursday's SD Process Control Catalog.
+
+  Pell unfolds his narrow-ruled sheet from Monday and lays it on the hearth beside the first bundle. Same bear, same version, same font library. Monday's sheet says Failed at the top. The printout says Passed.
 
   {% include "plugin-log-fill-in-the-blank.yaml" %}
 
-  [PROSE: Sandabütz stops at the lookup: Passed, with a finding in it? You explain that since Thursday's split the lookup only asks whether every component was looked up; the finding is the next requirement's question, and it passed too, because of Oda's VEX statement. Oda isn't satisfied with a tool she has only seen pass. She pulls her VEX statement out of the record store and tells Pell to run it again.]
+  Sandabütz runs a finger down the page and stops at NP-VULN-01.01. "Passed. And right underneath, a finding in the font library. Which is it?"
+
+  You explain that both are true. Since Thursday's split, NP-VULN-01.01 only asks whether every component was looked up, and both scanners looked up all 41. What happens to the finding is NP-VULN-01.02's question, and that one passed too, because Oda's VEX statement answers it.
+
+  "So everything it's ever said is Passed," Oda says. "I don't trust a check I've only seen pass."
+
+  She opens her laptop, pulls her VEX statement out of the record store, and turns the screen toward Pell. "Run it again."
+
+  Pell sighs, but he runs it.
 
   {% include "halted-steps-multiple-choice.yaml" %}
 
-  [PROSE: Oda puts her statement back. Pell opens the bear's second log, against the process catalog. One requirement there asks whether the VEX reason is a good one, and no function can answer that, so its only step returns Needs Review. Sandabütz has one line to show Santa, and asks what it says.]
+  Oda puts her statement back in the record store, and the next run passes again. She closes the laptop without a word, which from Oda is a compliment.
+
+  Pell turns to the second bundle, the log against the SD Process Control Catalog. Most of it reads like the first. But NP-RESP-02.02 asks whether a VEX statement's reason holds up, and the plugin checks it with a single step that returns Needs Review every time.
+
+  "No function can tell whether a reason is a good one," Pell says. "Someone has to read the font library's source, like I did on Thursday."
+
+  Sandabütz flips both bundles back to their first page. "Santa won't read past the first page. There's one result at the top of each of these. What does this one say?"
 
   {% include "log-result-multiple-choice.yaml" %}
 
-  [PROSE: "So does the bear go or not?" The logs don't decide that. An evaluation records what it found, as the team agreed on Monday; the gate decides, and the gate still has no way to read a log. Pell points out that he answered the open question on Thursday, with his signature. Nothing yet writes that answer down where a gate can find it.]
+  "Needs Review," Sandabütz repeats. "So does the bear go or not?"
 
-  [PROSE: Close. Sandabütz finishes his tea: tomorrow he wants to see what stops a toy. Amka takes Pell's sheet of hours for the weekly review. The bear goes back on its shelf by the door with its VEX statement and, now, two logs.]
+  You tell him the logs don't say, and they aren't meant to. On Monday the team agreed that a scan records every finding and the gate decides. An Evaluation Log is the record. The gate is still checked by hand at the Distribution desk, and nothing there can read a log yet.
+
+  "And the review it's asking for already happened," Pell says. "I read that reason on Thursday and signed it."
+
+  He did. But his answer lives in a signature on a sheet of paper, and nothing yet writes it down where a gate can find it.
+
+  Sandabütz drains his tea and stands. "The only failure I've seen today was one you made on purpose. Tomorrow, show me what actually stops a toy."
+
+  Amka pats the pocket where Pell's sheet of hours is folded. "That one's for the weekly review," she tells him. "Go to bed."
+
+  Later, on your way through the SD building, you find the talking bear back on its shelf by the door. Oda's VEX statement is still tucked under one arm, and now both printouts are clipped beside it.

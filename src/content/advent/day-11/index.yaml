@@ -90,12 +90,14 @@ story: |
   "Two scanners can mean more findings to answer," Pell says, with a sideways glance at Oda.
 
   Oda shrugs. She doesn't disagree.
+
   {% else %}
   You leave Pell to it. He's as good as his word, and a few minutes later he waves everyone over to his screen.
 
   "The scanning itself is solved," he says. "Trivy and Grype already look up every component. We'll run both, and every finding from either one gets answered."
 
   "What neither of them knows is our own rules," Oda says. "And neither one can write a result against a requirement."
+  
   {% endif %}
 
   Amka walks back over to the framed scrolls. "Then let's go down the policy one requirement at a time, and ask what each one checks."
