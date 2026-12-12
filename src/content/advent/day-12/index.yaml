@@ -33,9 +33,29 @@ tags: [gemara]
 image: /images/advent-of-gemara-og-v2.png
 
 story: |
-  [PROSE: Saturday breakfast around the basin fire, as on Days 5 and 6. Sandabütz is back with his spiced tea and wants to see what the second work-week produced. Pell arrives late and short on sleep: "we start building tomorrow" turned into building overnight. He has a rough toy plugin on his laptop and has run it on the talking bear. Amka asks whether he wrote the hours down, as she asked on Friday.]
+  No breakfast sits outside your room on Saturday, so you head to the main room of the lodge.
 
-  [PROSE: Sandabütz expects a scanner and asks how long it took to write one. Pell says he didn't write one, and didn't write anything that produces Gemara either. He opens the plugin's folder and walks the table through what's in it.]
+  Like last weekend, Sandabütz greets you as you approach the basin fire. He sits with his feet up and spiced tea in his lap.
+
+  "We're halfway to Christmas Eve," he says without revealing any emotion that you can interpret. "What have we got to show for it?"
+
+  Oda gestures toward Pell, whose eyes are red and glazed. "This one stayed up all night working on tooling. The second shift practically had to pull him away from the computer so they could start on their assignments for the day."
+
+  "I know we agreed to start today," Pell mumbles. "But I was making good progress."
+
+  "He ran it on the talking bear before we came up," Amka explains. "I stayed back a bit longer to print out his results so that we could discuss it by the fire."
+
+  She passes the printouts around the fire, then turns to Pell. "And did you write down your hours, like I asked?"
+
+  Pell pats his pockets and comes up with a sheet of his narrow-ruled paper, folded in four. Amka tucks it away without unfolding it.
+
+  Sandabütz turns the top printout over in his hands. "So you wrote a scanner that puts out Gemara logs."
+
+  "Not in so many words," Pell says. "Trivy and Grype still do the scanning. And I didn't write anything that writes Gemara, either."
+
+  "Then what were you doing all night?"
+
+  
 
   {% include "plugin-parts-match-pairs.yaml" %}
 
@@ -43,7 +63,7 @@ story: |
 
   {% include "suite-steps-sort.yaml" %}
 
-  [PROSE: Then the output. Pell runs the plugin on the bear at the table and it finishes before Sandabütz has picked his tea back up. It writes one log for each Control Catalog it read. Pell turns the first one around, beside his handwritten log from Monday.]
+  [PROSE: Then the output: Amka's printouts. The plugin wrote one log for each Control Catalog it read. Pell puts the bear's first log beside his handwritten one from Monday.]
 
   {% include "plugin-log-fill-in-the-blank.yaml" %}
 
