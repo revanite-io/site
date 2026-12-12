@@ -5,11 +5,11 @@
 type: sort
 prompt: Go down the policy one requirement at a time. What does each one check?
 bins:
-  One toy, on its way to Distribution:
+  Each toy:
     - "every component is looked up in a vulnerability database"
     - "the toy’s software bill of materials is recorded"
     - "the team’s VEX statements carry a second elf’s signature"
-  The whole record store, across every toy:
+  The team’s records:
     - "intake decisions are recorded within a day"
     - "every record is in a searchable store"
     - "every record follows an open, machine-readable specification"
