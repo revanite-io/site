@@ -11,7 +11,8 @@
 # - The plugins are thin. They don't scan; they turn scanner output and the team's records into a result per
 #   requirement, and add the rules no scanner has (a team VEX statement counts only with two signatures; KEV first).
 # - Two plugins because an Evaluation Log has one `target` (#Log in gemara's collections.cue): a toy, or the
-#   team's record store. The sort splits by target, which is also how Day 10's plan frequencies split.
+#   team's record store. (A sort of the requirements by target was cut on 2026-12-12: the terms didn't sort
+#   themselves; most record-store requirements also read as per-toy.)
 # - Assessment plans (Eddie, 2026-12-11): kept in Days 8 and 10 as published, revisit once the open proposal on
 #   plans taking lists or whole catalogs resolves. Day 11 doesn't count plans or teach them; it talks about checks.
 # - Tools automate checks, not triage. Oda's three days went on writing a VEX statement, which no tool here does.
@@ -99,8 +100,6 @@ story: |
   Amka walks back over to the framed scrolls. "Then let's go down the policy one requirement at a time, and ask what each one checks."
 
   You remind them that an Evaluation Log has one target. Some of the requirements ask about a toy, each time one heads for Distribution. Others check the team's own record keeping, every day or every time a record is stored.
-
-  {% include "what-it-takes-sort.yaml" %}
 
   Two targets means two logs, and two logs means two tools.
 
