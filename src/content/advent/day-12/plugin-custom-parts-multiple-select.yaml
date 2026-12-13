@@ -1,21 +1,28 @@
-# Follows plugin-parts-match-pairs.yaml: of the six parts, which did Pell write? Checked against
-# privateerproj/plugin-example (e94a8ce) and privateer-sdk (6dbb1f9): the plugin's author writes the loader,
-# the steps and the evaluation suite; the catalogs are embedded as written, the SDK brings the orchestrator,
-# and the config file is supplied by whoever runs the plugin, per target.
+# Follows plugin-parts-match-pairs.yaml: what the tooling provides and what the plugin author writes.
+# Checked 2026-12-12 against privateer (3808541: `pvtr generate-plugin`), privateer-sdk (6dbb1f9:
+# command/generate-plugin.go) and plugin-generator-templates (e35a27e). From one Control Catalog the generator
+# writes main.go (embeds the catalog, AddLoader, AddEvaluationSuiteTyped), a Loader stub returning only the
+# config, a suite with an entry for every requirement id, each holding reusable_steps.NotImplemented (Not Run
+# in the template; plugin-example's returns Needs Review), and an example config. The SDK's orchestrator runs
+# the steps and writes the log. Left to the author: the loader's body, the steps, and which steps go under each
+# requirement. The generator takes one catalog; Pell's second suite (sd-process-controls) is added by hand,
+# which the template's comments invite. The day doesn't mention it.
 # Options render in file order, so the right ones are not first.
 type: multiple-select
-question: Sandabütz wants to know which three parts Pell wrote overnight. Mark all three.
+question: Pell started from `pvtr generate-plugin`, which builds a plugin’s skeleton from a Control Catalog, and Privateer runs whatever he builds on it. Which of these did he still have to write himself?
 options:
+  - text: The orchestrator, which runs the steps and writes the Evaluation Log
+    hint: That comes with Privateer. No plugin author writes it, and it’s the only part that writes Gemara.
+  - text: What the loader gathers about a toy
+    answer: true
+  - text: An entry in the suite for every requirement in the catalog
+    hint: The generator reads the catalog and lists every requirement for him, each with a placeholder step that reports Not Run. He only had to swap in real ones.
+  - text: The steps, each answering one question
+    answer: true
+  - text: The `main.go` that wires the catalog, the loader and the suite together
+    hint: The generator writes that too. It embeds the catalog, registers the loader and the suite, and hands them to the orchestrator.
+  - text: Which steps go under each requirement
+    answer: true
   - text: The Control Catalog
-    hint: The elves wrote the catalogs on Tuesday and Thursday. Pell only had to embed them.
-  - text: The loader
-    answer: true
-  - text: The config file
-    hint: The config file names the bear and the catalogs to check it against. It’s a few lines, written by whoever runs the plugin, not part of the plugin itself.
-  - text: The steps
-    answer: true
-  - text: Privateer’s orchestrator
-    hint: It’s in the name. The orchestrator came with Privateer, and it’s the part that writes the Gemara log.
-  - text: The evaluation suite
-    answer: true
-correct: Pell wrote the loader, the steps and the suite. Everything he wrote gathers data or answers a question about it. He never wrote a line that produces Gemara, because the log comes out of the catalog and the steps.
+    hint: The elves wrote the catalogs on Tuesday and Thursday. The generator starts from one.
+correct: Pell wrote what only someone on the SD team could, what to gather about a toy, the questions to ask of it, and which questions settle which requirement. The generator wrote the plumbing from the catalog, and Privateer runs it and writes the log. He never wrote a line that produces Gemara.
