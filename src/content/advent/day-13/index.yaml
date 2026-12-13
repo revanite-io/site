@@ -1,38 +1,45 @@
-# Outline (2026-12-12). Draft until the prose is written. Each [PROSE: ...] line is a beat to write out, and
-# each [EXERCISE: ...] line is a slot for a challenge file that isn't written yet (only the walk's choice is).
+# Outline (2026-12-12, second cut). Draft until the prose is written. Each [PROSE: ...] line is a beat to write
+# out, and each [EXERCISE: ...] line is a slot for a challenge file that isn't written yet (only the walk's
+# choice is).
 #
-# Goal: show what an enforcement decision is, and how a Gemara Enforcement Log records it. It answers
-# Sandabütz's close on Day 12: "Tomorrow, show me what actually stops a toy."
-# One toy, the talking bear. No second toy and no invented mishap: the toy that gets stopped is the bear
-# itself, by the one Needs Review that Day 12 left open.
+# Goal (Eddie, 2026-12-12): the team skips the Enforcement Log and enforces in CI. Day 13 sets up a pipeline
+# that runs the toy plugin for every toy and turns each Evaluation Log into go, stop, or "an elf looks at
+# this". It answers Sandabütz's close on Day 12: "Tomorrow, show me what actually stops a toy."
 #
-# Checked against Gemara main (879a71c), enforcementlog.cue, which is marked experimental:
-# - An Enforcement Log has a target, a top-level `disposition` and `actions`. Each action has its own
-#   `disposition`, a `method` (pointing at the policy's enforcement method; here patch-before-distribution, a
-#   Manual Gate), `start`, `steps` and a `justification`.
-# - `justification.assessments` cites what the action rests on: each entry has a `result`, the `log` it came
-#   from, and optionally the `requirement` and `plan`. `justification.exceptions` cites approved exceptions.
-# - Four dispositions: Clear (no findings, nothing to act on), Enforced (findings existed and actions were
-#   taken), Tolerated (findings existed but were accepted without action), Undetermined.
-# - The schema refuses a Clear log unless every assessment its actions cite is Passed. So Saturday's two logs
-#   (one Passed, one Needs Review) can't clear the bear.
-# - Nothing here claims a tool. The policy's gate is `mode: Manual`, so the log is written by hand, as Day 7's
-#   first Evaluation Log was. Any gate tool named later must be read in its code first (style notes).
-# - `scripts/vet-advent.sh` vets against the published Gemara release, not main. Check the Enforcement Log
-#   shape there before any block in the story is opened with `vet=#EnforcementLog`.
+# Rulings (Eddie, 2026-12-12):
+# - No Enforcement Log. A first cut of this outline had the team write one by hand; dropped. The switch is
+#   decided on the page: Day 6 promised Sandabütz "an Enforcement Log for every toy held back or let through",
+#   so he raises it, and the team chooses CI with human review. Day 6 stays as published.
+# - Per toy, no recursion. The pipeline runs the plugin once per toy. The scanners and the plugin already
+#   cover every component a toy's bill of materials lists (Day 12: all 41). Components with a bill of
+#   materials of their own wait for the registry sweep on Day 14 or 15.
+# - The six-result match-pairs (ruling of 2026-12-06) lands here: a pipeline needs a rule for each result.
+# - The bear goes to Distribution at the end.
+# - The walk with Pell is story only, with no exercise.
 #
-# Open for Eddie (asked 2026-12-12):
-# - What the desk writes while the bear is held. The schema fits Enforced (a finding, and the hold is the
-#   action) or Undetermined. The outline says Enforced and asks no exercise about it.
-# - Whether the bear leaves its shelf for Distribution at the end of the day.
-# - The six-result match-pairs (ruling of 2026-12-06): this day still only has Passed and Needs Review, plus
-#   Oda's Failed made on purpose. The outline leaves it out again.
-# - The parked build-or-buy sort (_parked/build-or-buy/): left parked. Today's gate is by hand, and the sort
-#   names tools.
-# - Whether the walk carries an exercise. The outline has one optional slot.
+# Checked against privateer-sdk (6dbb1f9, the commit Day 12 rests on):
+# - One config can name many targets: a `targets:` map (`services:` is the legacy name), one entry per
+#   target, and a run covers all of them unless one is named (config/config.go, command/run.go).
+# - The exit code is 0 only when no suite's result is Failed, Needs Review or Unknown; any of those three
+#   gives the same non-zero code (pluginkit/exitcode.go, ExitCodeFor). So the exit code alone can't tell
+#   "stop" from "ask an elf". The pipeline has to read the log's top-level `result`.
+# - A run that evaluates nothing does not exit 0 (command/run.go, planRun).
+# - Not checked yet: the exact keys under a target (plugin, catalogs, applicability, vars). Read
+#   config/config.go before writing the config exercise.
+# - No CI product is named. The outline claims only what any pipeline has: a trigger, steps, a manual
+#   approval, and a run history.
+#
+# Open for Eddie:
+# - The team's rule for the six results. The outline says: Passed and Not Applicable go on, Needs Review
+#   goes to an elf, and Failed, Unknown and Not Run are held.
+# - Days 14 and 15 (Eddie's plan): pre-checks inside the custom software repos, and a sweep that runs across
+#   the master registry of bills of materials. Before writing the sweep, check in Trivy's and Grype's docs
+#   what they do with a component that has its own bill of materials. From memory, they look up what the file
+#   lists and fetch nothing further.
+# - The parked build-or-buy sort (_parked/build-or-buy/) stays parked; the registry day is its likely home.
 # - Before `draft: true` comes off: move Day 13 from DRAFTS into the day lists in scripts/test-release.sh.
 title: "December 13: What Stops a Toy"
-description: "By the fire on Sunday, the team writes its first Enforcement Log, and finds out that the toy it was surest of is the first one the gate holds."
+description: "By the fire on Sunday, the team gives up on a log for the gate and builds a pipeline that runs the plugin for every toy and sends the open questions to an elf."
 date: 2026-12-13
 draft: true
 authors: [eddie]
@@ -40,44 +47,42 @@ tags: [gemara]
 image: /images/advent-of-gemara-og-v2.png
 
 story: |
-  [PROSE: Sunday breakfast around the basin fire, as on Day 6. Sandabütz has his spiced tea and yesterday's demand: show him what actually stops a toy. Pell has slept. Amka has brought the bear up from its shelf, with its VEX statement and Saturday's two logs.]
+  [PROSE: Sunday breakfast around the basin fire, as on Day 6. Sandabütz has his spiced tea and yesterday's demand: show him what actually stops a toy. Pell has slept. The bear's two logs from Saturday are still on the table.]
 
-  [PROSE: Amka reads the gate from the framed policy: patch-before-distribution, a Gate, checked by hand at the Distribution desk. So far the desk has only ever said yes or no out loud. You tell them Gemara has a log for what the gate does, the Enforcement Log you named last Sunday, and that every entry in it ends in one of four words.]
+  [PROSE: Sandabütz remembers last Sunday. You told him he'd show Santa three logs, and one of them was an Enforcement Log for every toy held back or let through. Where is it? The team has talked it over. Gemara's enforcement schema is still marked experimental, there are eleven days left, and the building already has a pipeline that builds every toy's software. The team will enforce there. If a toy doesn't pass, it stops, and an elf is asked to look. The pipeline's run history is the record. You agree it's the right call for December.]
 
-  [EXERCISE: dispositions-match-pairs.yaml. Pair Clear, Enforced, Tolerated and Undetermined with what each one says happened at the desk. Teaches the four dispositions. Each right side is a plain description, not a new toy.]
+  [PROSE: Amka pencils a second note for the policy's next revision, under Friday's: the gate's mode goes from Manual to Automated.]
 
-  [PROSE: Sandabütz stops at Tolerated: a toy with a finding that goes anyway. Amka points at the policy. It has no exceptions, so before Christmas that word should never be written at the North Pole. An Enforcement Log can cite an approved exception, and this policy approves none.]
+  [PROSE: Sandabütz asks whether Pell now has to run his plugin by hand for every toy on the planet. Pell says no. Privateer's config file names its targets, one entry for each toy, and one run covers all of them. The pipeline writes an entry when a toy's bill of materials arrives, and runs the plugin before the toy can go to Distribution. Each toy still gets its own Evaluation Logs, with that toy as the target.]
 
-  [PROSE: Oda wants the bear done first. Everyone has known since Friday that it passes. She starts the entry and lists what it rests on: Saturday's two logs. You tell her each action has a justification that cites the assessments behind it, each with its result and the log it came from, and that Gemara has one rule about them. Set the rule up here, before the question: a Clear log may only cite Passed.]
+  [EXERCISE: targets-config-fill-in-the-blank.yaml, layout code. A config with two or three toys under `targets:`, each naming the plugin, the two catalogs and its bill of materials. Blanks on the keys that tie a run to Gemara: the targets key, a catalog id, the plugin. Teaches that one run writes separate Evaluation Logs for each target. Toys other than the bear appear only as names in the config.]
 
-  [EXERCISE: bear-clear-multiple-choice.yaml. With Saturday's two logs cited, one all Passed and one with a Needs Review, which disposition can't the desk write? Clear. Teaches the schema's Clear rule. Wrong options: Enforced, Undetermined, and "none, the desk may write any of them".]
+  [PROSE: Pell runs it on the bear from Oda's laptop. The pipeline step goes red. Sandabütz is pleased for a moment, since something finally stopped a toy. Oda isn't. Red is what yesterday's run looked like when she pulled her VEX statement, and nothing is wrong with the bear today.]
 
-  [PROSE: So the bear stays on the table. This is what Sandabütz asked to see: nobody staged it, and the toy the whole team was surest of is the first one the gate holds. A toy is stopped by anything short of Passed, and an open question counts. Oda writes the entry as it stands: the bear is held, and the entry cites the Needs Review on NP-RESP-02.02.]
+  [PROSE: Set up the rule before the question. Privateer's exit code only says whether anything is short of a pass. It gives the same code for a failure as for a question that's waiting on an elf.]
 
-  [PROSE: Pell protests that he answered that question on Thursday. Sandabütz, or Oda, asks him where. His signature is on a sheet of paper under the bear's arm. The gate reads logs.]
+  [EXERCISE: red-run-multiple-choice.yaml. The step is red for the bear and red for a toy with an unanswered finding. Where does the pipeline look to tell them apart? The `result` at the top of each Evaluation Log (answer). Wrong options: the exit code (the same for both), the scanner reports (they don't mention requirements, Day 11), the number of steps executed (says how far a check got, not what it found). Teaches that the log, not the tool's exit, carries the decision.]
 
-  [EXERCISE: review-record-multiple-choice.yaml. Where does Pell's answer go so the gate can cite it? A new Evaluation Log that Pell writes for NP-RESP-02.02, with himself as author and the result Passed. Wrong options: change the plugin's log to Passed (it's the record of what the plugin found), write it into the Enforcement Log (that records what the gate did, not what was checked), leave it on the signed sheet (the gate can't cite paper). Teaches that a manual check is an evaluation like any other, and that one target can have logs from several authors.]
+  [PROSE: So the pipeline reads the result, and the team has to say what it does with each one. This is the gate's own threshold: Gemara defines the six results and leaves the response to whoever enforces. Amka writes the rule on the back of a printout. A toy goes on when every result is Passed or Not Applicable. A Needs Review goes to an elf. Anything else holds the toy: Failed because it broke a requirement, Unknown and Not Run because nobody can say it didn't.]
 
-  [PROSE: Pell writes it by the fire in a few minutes, the way he wrote Monday's log, on his narrow-ruled paper or on Oda's laptop. Oda starts a second entry for the bear. It cites three logs now, and every result in them is Passed.]
+  [EXERCISE: six-results-match-pairs.yaml. Three lefts, each shown once and taking two rights: "Goes on" (Passed, Not Applicable), "Goes to an elf" (Needs Review, and one more only if the rule gives it one), "Held" (Failed, Unknown, Not Run). Each right side is the result with Day 7's one-line meaning. Tests the rule Amka just wrote and Day 7's list. Rebalance the lefts once Eddie rules on the threshold.]
 
-  [EXERCISE: enforcement-log-fill-in-the-blank.yaml, layout code. The bear's second Enforcement Log entry. Blanks: the disposition (Clear), the method's entry id (patch-before-distribution), a cited result (Passed), and the key that holds the cited assessments (justification). Decoys: Tolerated, Enforced, Needs Review, evidence. Teaches the shape of an action.]
+  [PROSE: Pell wires the rule in and runs the bear again. This time the pipeline doesn't stop it and doesn't pass it. It pauses and asks for an elf, naming NP-RESP-02.02. Pell read that reason on Thursday, so he approves it. The run history now says who answered the question and when, which his signature on paper never could tell a pipeline.]
 
-  [PROSE: Sandabütz reads both entries. The first says the bear was held and why. The second says it was cleared and on what. He has now seen a toy stopped that nobody meant to stop. He asks how many toys have been through all of this. One, in twelve days. He lets that sit and goes to refill his tea.]
+  [PROSE: Sandabütz asks what he shows Santa now, in place of the log he was promised. An Evaluation Log for every check, and a pipeline run for every toy that says whether it went on, was held, or who let it through.]
 
-  [PROSE: Close by the fire. Amka sends the team to rest until lunch. Whether the bear goes to Distribution or back to its shelf is open, see the header.]
+  [PROSE: The bear goes to Distribution. It is the first toy through the whole process, twelve days in. Sandabütz asks how many are left. All of them. Amka sends the team to rest until lunch.]
 
   {% include "pell-walk-choice.yaml" %}
 
   {% if pell-walk-choice %}
   [PROSE: Pell agrees to take you out. Lily's rule from Wednesday still holds: you can't explore alone, so he walks with you. Cold, stars, and a part of the town you haven't seen.]
 
-  [PROSE: Pell counts what the team has that it didn't have on December 1: a Risk Catalog, the guidance, a Capability Catalog and a Threat Catalog, two Control Catalogs, the policy on the wall, a plugin, three Evaluation Logs and, since this morning, two Enforcement Log entries. Every one of them is for a single bear.]
+  [PROSE: Pell counts what the team has that it didn't have on December 1: a Risk Catalog, the guidance, a Capability Catalog and a Threat Catalog, two Control Catalogs, the policy on the wall, a plugin, and since this morning a pipeline. One bear has been through it.]
 
-  [PROSE: Then what is still done by hand: the gate, his own review of a VEX reason, intake's one-day promise, Amka's weekly review. And his sheet of hours, which she still hasn't unfolded. He isn't sure what it says about the hour-a-day limit.]
+  [PROSE: Then what an elf still does by hand: reading a VEX reason, intake's one-day promise, Amka's weekly review. And his sheet of hours, which she still hasn't unfolded. He isn't sure what it says about the hour-a-day limit.]
 
-  [EXERCISE, optional: progress-match-pairs.yaml. Pair each document the team has written with the question it answers (what could stop Christmas, what gets checked, what was found, what was done about it). A recap that teaches nothing new, so it may be better cut.]
-
-  [PROSE: What's left in eleven days: every other toy, a gate that doesn't need an elf writing by the fire, somewhere to keep all of it, and the Christmas Eve audit. Pell, the builder, thinks it's doable. He leaves you at the lodge door.]
+  [PROSE: What's left in eleven days: every other toy, checks that run in the software repos before a toy is ever built, one sweep across every bill of materials the workshop holds, and the Christmas Eve audit. Pell, the builder, thinks it's doable. He leaves you at the lodge door.]
   {% else %}
   [PROSE: One line. You stay by the fire until Lily comes for you after lunch.]
   {% endif %}
