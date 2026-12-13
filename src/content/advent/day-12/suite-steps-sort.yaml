@@ -1,0 +1,17 @@
+# Teaches the loader/step split: the loader gathers, steps judge (plugin-example's evaluation_plans.go maps each
+# requirement id to its steps). Two bins only (Eddie, 2026-12-12): per-requirement bins repeated the parts
+# match-pairs and had a step that read like loader work. The steps are the plugin's own, written for this day,
+# and match plugin-log-fill-in-the-blank.yaml and halted-steps-multiple-choice.yaml.
+type: sort
+prompt: Pell’s notes for the plugin are in one long list. Put each line where it belongs in the code.
+bins:
+  The loader, once, before any step:
+    - "Read the toy’s software bill of materials"
+    - "Run Trivy and Grype, and keep both reports"
+    - "Fetch the toy’s VEX statements from the record store"
+  A step, one question:
+    - "Every component in the bill of materials is in both reports"
+    - "Every finding has a patch or a VEX statement"
+    - "Every finding from either report is in the record store"
+correct: The loader gathers and the steps judge. Each step answers one small question about what the loader found. Filed under the requirements they check, the steps make up the evaluation suite, and that’s most of what Pell wrote overnight.
+hint: The ones that went back were in the wrong place. A line that fetches or runs something belongs to the loader. A line that could be answered yes or no is a step.

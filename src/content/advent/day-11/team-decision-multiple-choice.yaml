@@ -1,13 +1,14 @@
 # Options render in file order, so the answer is not first.
+# Until 2026-12-12 the answer was two plugins (toy and record store); see index.yaml.
 type: multiple-choice
-question: What should the SD team do about the checks its policy says are Automated?
+question: The two scanners produce findings without policy-driven opinions. How should they be integrated?
 options:
-  - text: Nothing new. Run Trivy and Grype on every toy before Distribution.
-    hint: That covers the lookup, and applies any VEX file it’s given. But the scanners accept a VEX file whether or not a second elf signed it, they know nothing about intake decisions or the record store, and neither output is written against a requirement. An elf would be translating two reports by hand for every toy.
-  - text: Write their own scanner, one that reads the Control Catalog from the start.
-    hint: The lookup is the part that’s already solved, by tools with whole teams keeping their vulnerability data current. Five elves with thirteen days shouldn’t rebuild it. Write only what can’t be had off the shelf.
-  - text: Two small Privateer plugins, one that runs both scanners on a toy and one that checks the team’s record store.
+  - text: Set up both in CI, with a gate that interprets the findings.
+    hint: A gate can interpret the findings, but in whose words? Its pass or fail would live in the team’s CI scripts, not against NP-VULN-01.01 and the rest of the Control Catalog, so nothing downstream could read it as an Evaluation Log. And the rules no scanner knows, like a second elf’s signature on a VEX statement, would end up buried in pipeline code.
+  - text: Create a new scanner to replace Trivy and Grype, one that reads the Control Catalog from the start.
+    hint: The lookup is the part that’s already solved, by tools with whole teams keeping their vulnerability data current. Five elves with fourteen days shouldn’t rebuild it. Write only what can’t be had off the shelf.
+  - text: Write one small Privateer plugin that runs both scanners on a toy and compares the findings against both catalogs.
     answer: true
-  - text: One Privateer plugin that writes a single Evaluation Log for everything.
-    hint: An Evaluation Log has one target. Seven of the checks ask about one toy as it heads for Distribution, and five ask about the record store every day. One log can’t be about both.
-correct: Each plugin reads its Control Catalogs and writes a Gemara Evaluation Log for its own target, a toy or the record store. The scanners keep doing the scanning, and the two Manual checks stay with elves, as the policy says.
+  - text: Two Privateer plugins, one for each toy and one for the team’s record store.
+    hint: Look at what the record-keeping requirements ask. Is this toy’s bill of materials recorded? Are its findings in the store? Those are questions about one toy, so the toy’s plugin can answer them. A second plugin would have almost nothing left to check.
+correct: One plugin reads both Control Catalogs and writes Gemara Evaluation Logs about one toy at a time. The scanners keep doing the scanning, and the two checks that aren’t about a toy, intake’s one-day promise and the weekly review, stay with the team.

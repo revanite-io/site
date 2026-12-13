@@ -1,0 +1,121 @@
+# Outline (2026-12-12). Draft until the prose is written; each [PROSE: ...] line is a beat to write out, as
+# Day 11's scaffold was.
+#
+# Scope (Eddie, 2026-12-12): show what an evaluation is, and show how a Gemara-native plugin is built with
+# Privateer. One toy, the talking bear. No second toys and no invented mishaps; an earlier draft had a music
+# box, a scanner crash and a start-time exercise, and they were tangents.
+#
+# Checked against privateerproj/plugin-example (e94a8ce), privateer-sdk (6dbb1f9), go-gemara (3ef3eef) and
+# Gemara main (c74b141); each exercise file says what it rests on.
+#
+# Facts the prose can lean on:
+# - A plugin is a Control Catalog embedded in it, a loader, steps, and a suite per catalog mapping each
+#   requirement id to its steps. Privateer's orchestrator runs them and writes the log. A config file names the
+#   target (the "service"), the catalogs and the applicability groups.
+# - Privateer writes one Evaluation Log per catalog, so the bear gets two: against north-pole-controls
+#   (four results, all Passed) and against sd-process-controls (three Passed, and the VEX reason Needs Review).
+#   Day 11 says the plugin "writes Gemara Evaluation Logs about the toy"; the prose here should say one per catalog.
+# - The plugin can't judge the VEX reason (Day 11: stays with an elf), so that requirement's only step returns
+#   Needs Review. Pell signed the statement on Day 10; nothing yet records his judgment where a gate can read it.
+#
+# Open for Eddie:
+# - The six-result match-pairs (ruling of 2026-12-06) moves to a later day, where toys really fail or checks
+#   don't apply. Likely the gate.
+# - The handoff: Day 13's gate reads these logs. The parked build-or-buy sort (_parked/build-or-buy/) belongs
+#   there or later.
+title: "December 12: The First Machine-Written Log"
+description: "Pell builds the team's first Privateer plugin overnight, and over breakfast you take it apart to see how it writes an Evaluation Log."
+date: 2026-12-12
+draft: false
+authors: [eddie]
+tags: [gemara]
+image: /images/advent-of-gemara-og-v2.png
+
+story: |
+  No breakfast sits outside your room on Saturday, so you head to the main room of the lodge.
+
+  Like last weekend, Sandabütz greets you as you approach the basin fire. He sits with his feet up and spiced tea in his lap.
+
+  "We're halfway to Christmas Eve," he says without revealing any emotion that you can interpret. "What have we got to show for it?"
+
+  Oda gestures toward Pell, whose eyes are red and glazed. "This one stayed up all night working on tooling. The second shift practically had to pull him away from the computer so they could start on their assignments for the day."
+
+  "I know we agreed to start today," Pell mumbles. "But I was making good progress."
+
+  "He ran it on the talking bear before we came up," Amka explains. "I stayed back a bit longer to print out his results so that we could discuss it by the fire."
+
+  She passes the printouts around the fire, then turns to Pell. "And did you write down your hours, like I asked?"
+
+  Pell pats his pockets and comes up with a sheet of his narrow-ruled paper, folded in four. Amka tucks it away without unfolding it.
+
+  Sandabütz turns the top printout over in his hands. "So you wrote a scanner that puts out Gemara logs."
+
+  "Not in so many words," Pell says. "Trivy and Grype still do the scanning. And I didn't write anything that writes Gemara, either."
+
+  "Then what were you doing all night?"
+
+  Pell sinks back into his chair with a yawn. "Less than you'd think, but I had to make sure it works for everything. A plugin has six parts, and I only had to write three of them last night."
+
+  {% include "plugin-parts-match-pairs.yaml" %}
+
+  Sandabütz raises an eyebrow over his tea. "Which three did you have to craft?"
+
+  {% include "plugin-custom-parts-multiple-select.yaml" %}
+
+  "Fine," Oda says. "So what do these steps of yours actually ask?"
+
+  Pell digs back into his pockets and comes up with a crumpled paper covered edge to edge in cramped handwriting. "Everything the plugin has to do for one toy. I wrote it down as I thought of it, so it's in no order at all."
+
+  Oda reads down the sheet and frowns. "Well at least there's a pattern. Half of these fetch something, and the other half ask a question."
+
+  "So a step never goes fetching for itself?" Sandabütz asks.
+
+  "Never," Pell says. "The loader gathers everything up front, once. The controls are already written and the data's already gathered, so a step only has to look at what's on the table."
+
+  He passes the sheet to you. "Help me sort it out before I forget which is which."
+
+  {% include "suite-steps-sort.yaml" %}
+
+  Pell takes the sheet back, satisfied. "Each step goes under the requirement it checks, and that's the suite. Everything else on those printouts, Privateer wrote."
+
+  "Under each requirement, I put the cheapest question first," he adds. "Privateer stops at the first step that fails, so there's no sense paying for the rest."
+
+  Amka's printouts come in two stapled bundles. Privateer writes one Evaluation Log for each Control Catalog a plugin reads, and the toy plugin read two: Tuesday's North Pole Control Catalog and Thursday's SD Process Control Catalog.
+
+  Pell unfolds his narrow-ruled sheet from Monday and lays it on the hearth beside the first bundle. Same bear, same version, same font library. Monday's sheet says Failed at the top. The printout says Passed.
+
+  {% include "plugin-log-fill-in-the-blank.yaml" %}
+
+  Sandabütz runs a finger down the page and stops at NP-VULN-01.01. "Passed. And right underneath, a finding in the font library. Which is it?"
+
+  You explain that both are true. Since Thursday's split, NP-VULN-01.01 only asks whether every component was looked up, and both scanners looked up all 41. What happens to the finding is NP-VULN-01.02's question, and that one passed too, because Oda's VEX statement answers it.
+
+  "So everything it's ever said is Passed," Oda says. "I don't trust a check I've only seen pass."
+
+  She opens her laptop, pulls her VEX statement out of the record store, and turns the screen toward Pell. "Run it again."
+
+  Pell sighs, but he runs it.
+
+  {% include "halted-steps-multiple-choice.yaml" %}
+
+  Oda puts her statement back in the record store, and the next run passes again. She closes the laptop without a word, which from Oda is a compliment.
+
+  Pell turns to the second bundle, the log against the SD Process Control Catalog. Most of it reads like the first. But NP-RESP-02.02 asks whether a VEX statement's reason holds up, and the plugin checks it with a single step that returns Needs Review every time.
+
+  "No function can tell whether a reason is a good one," Pell says. "Someone has to read the font library's source, like I did on Thursday."
+
+  Sandabütz flips both bundles back to their first page. "Santa won't read past the first page. There's one result at the top of each of these. What does this one say?"
+
+  {% include "log-result-multiple-choice.yaml" %}
+
+  "Needs Review," Sandabütz repeats. "So does the bear go or not?"
+
+  You tell him the logs don't say, and they aren't meant to. On Monday the team agreed that a scan records every finding and the gate decides. An Evaluation Log is the record. The gate is still checked by hand at the Distribution desk, and nothing there can read a log yet.
+
+  "And the review it's asking for already happened," Pell says. "I read that reason on Thursday and signed it."
+
+  He did. But his answer lives in a signature on a sheet of paper, and nothing yet writes it down where a gate can find it.
+
+  Sandabütz drains his tea and stands. "The only failure I've seen today was one you made on purpose. Tomorrow, show me what actually stops a toy."
+
+  Amka pats the pocket where Pell's sheet of hours is folded. "That one's for the weekly review," she tells him. "Go rest before we return to the office after lunch."

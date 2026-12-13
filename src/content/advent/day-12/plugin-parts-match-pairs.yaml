@@ -1,0 +1,16 @@
+# Teaches how a Privateer plugin is put together. Checked against privateerproj/plugin-example (e94a8ce) and
+# privateer-sdk (6dbb1f9): main.go embeds the catalogs (AddReferenceCatalogs), registers a loader (AddLoader)
+# and a suite per catalog (AddEvaluationSuite: a map from requirement id to steps); a step is a function from
+# the payload to a result, a message and a confidence level; the config file names the service, the catalogs
+# and the applicability groups; the SDK's orchestrator runs the steps and writes the log.
+type: match-pairs
+prompt: Pell’s plugin has six parts. Match each part to its job.
+pairs:
+  - [The Control Catalog, "Supplies the requirements, so every result is written against a requirement’s id"]
+  - [The loader, "Gathers everything about the target once, before any check runs"]
+  - [A step, "A small function that looks at what was gathered and returns a result and a message"]
+  - [The evaluation suite, "Lists, for each requirement in a catalog, the steps that check it"]
+  - [The config file, "Names the target, and which catalogs and applicability groups to check it against"]
+  - [Privateer’s orchestrator, "Runs steps for each requirement in order, then compiles the Evaluation Log"]
+correct: Those are the six parts. The catalog says what to check, the config file says what to check it against, the loader gathers, the steps judge, the suite ties steps to requirements, and the orchestrator runs it all and writes the log.
+hint: Not a pair. One part gathers, one judges, one says which judgments belong to which requirement, and one runs it all.

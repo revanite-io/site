@@ -1,0 +1,25 @@
+# Gemara main (#AssessmentLog in evaluationlog.cue, at c74b141): steps "may halt the assessment if a failure
+# occurs", steps-executed "is the number of steps that were executed", and result matches "the result of the
+# last step that was run". go-gemara (AssessmentLog.Run, at 3ef3eef) halts on the first step that returns
+# Failed or Not Applicable, and `steps` keeps every planned step.
+# The three steps are NP-VULN-01.02's from suite-steps-sort.yaml, in the same order.
+# Options render in file order, so the answer is not first.
+type: multiple-choice
+question: |
+  The plugin checks NP-VULN-01.02 in three steps:
+
+  1. Every finding has a patch or a VEX statement
+  2. Every VEX statement names this toy and this version
+  3. Every VEX statement says the toy is not affected
+
+  What does the new assessment log say?
+options:
+  - text: "`steps-executed: 3` and `result: Failed`"
+    hint: Once the first step fails, nothing later can rescue the requirement, so Privateer stops there. The other two never ran, and the log shouldn’t say they did.
+  - text: "`steps-executed: 1` and `result: Failed`"
+    answer: true
+  - text: "`steps-executed: 1` and `result: Passed`"
+    hint: The font library finding now has no patch and no VEX statement. That’s the one thing this requirement forbids.
+  - text: "`steps-executed: 0` and `result: Not Run`"
+    hint: The first step did run, and it reached a verdict. Not Run is for a check that nobody started.
+correct: An assessment stops at the first step that fails, and takes that step’s result. `steps` still lists all three, so a reader can see what was planned and never reached. That’s why Pell put the steps in this order. The cheapest question that can settle the requirement goes first.

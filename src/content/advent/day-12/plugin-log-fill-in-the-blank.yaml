@@ -1,0 +1,90 @@
+# The log the toy plugin wrote for the talking bear against north-pole-controls, cut down to its first
+# assessment. Filled in, with the comments left out, it passes `cue vet -c -d '#EvaluationLog'` against Gemara
+# main (checked 2026-12-12, at c74b141). Not checked against the published v1.6.0, so if the full log goes in
+# the story, leave off the vet= tag until that is checked.
+# Teaches the shape of an evaluation: a log has a target and a list of evaluations, one per control; each has
+# assessment logs, one per requirement; each of those has steps and a result.
+# Shaped as privateer-sdk writes it (stampEvaluationLog in pluginkit/evaluation_orchestrator.go, at 6dbb1f9):
+# one log per catalog, id `<service>_<catalog>`, author type Software with the plugin's name and version.
+# Two simplifications: a real log names each step by its Go function's full symbol (package path included),
+# and takes each assessment's description from the control's objective.
+# The lookup is Passed although both scanners found the font library: since Day 10, NP-VULN-01.01 asks only
+# that every component was looked up. The finding's fate is NP-VULN-01.02's.
+# An evidence source's reference-id must be declared in metadata.mapping-references (#EvaluationLog).
+# Made up for this log, change freely: the scanner versions, the 41 components, the timestamps and report paths.
+# Left out on purpose (Eddie, 2026-12-12): the assessment log's `plan` field.
+type: fill-in-the-blank
+layout: code
+text: |
+  metadata:
+    id: talking-bear_north-pole-controls
+    type: EvaluationLog
+    gemara-version: 1.0.0
+    description: Privateer evaluation of service 'talking-bear' against control catalog 'north-pole-controls'
+    author:
+      id: sd-toy-plugin
+      name: sd-toy-plugin
+      type: {Software}
+      version: 0.1.0
+    mapping-references:
+      - id: north-pole-controls
+        title: North Pole Control Catalog
+        version: 1.1.0
+      - id: trivy
+        title: Trivy
+        version: 0.58.0
+      - id: grype
+        title: Grype
+        version: 0.86.1
+  {target}:
+    id: talking-bear
+    name: Talking Bear
+    type: Software
+    version: 3.2.0
+  result: Passed
+  evaluations:
+    - name: No known exploitable vulnerabilities at Distribution
+      result: Passed
+      message: Every component was looked up, and the one finding has a VEX statement.
+      {control}:
+        reference-id: north-pole-controls
+        entry-id: NP-VULN-01
+      assessment-logs:
+        - requirement:
+            reference-id: north-pole-controls
+            entry-id: {NP-VULN-01.01}
+          description: Look up every component of the bear’s software in a public vulnerability database.
+          result: {Passed}
+          message: Trivy and Grype each looked up all 41 components. Both report one finding, in the font library.
+          applicability:
+            - digital-toys
+          {steps}:
+            - ScannersLeftReports
+            - EveryComponentInBothReports
+          steps-executed: 2
+          start: 2026-12-12T06:02:11Z
+          end: 2026-12-12T06:02:11Z
+          evidence:
+            - id: trivy-report-talking-bear
+              type: scanner-report
+              collected-at: 2026-12-12T06:02:07Z
+              source:
+                reference-id: trivy
+                coordinate: reports/talking-bear/trivy.json
+            - id: grype-report-talking-bear
+              type: scanner-report
+              collected-at: 2026-12-12T06:02:10Z
+              source:
+                reference-id: grype
+                coordinate: reports/talking-bear/grype.json
+        # ... two more assessment logs, for NP-VULN-01.02 and NP-VULN-01.03 ...
+    # ... one more evaluation, for NP-INV-01 ...
+decoys:
+  Human: Pell wrote the plugin, but the plugin ran the checks and wrote this file while he slept.
+  Software Assisted: That’s for work a person and a tool do together. No elf touched this log.
+  Failed: Both scanners found the font library, but this requirement only asks that every component was looked up. Since Thursday, what happens to a finding is NP-VULN-01.02’s question.
+  NP-VULN-01: That’s the whole control. An assessment log answers for one requirement.
+  requirement: A requirement belongs to one assessment log, further down. An evaluation covers a whole control.
+  evidence: The evidence is the two scanner reports, a few lines further down. This list names the functions Pell wrote.
+correct: This is one evaluation. The log names its target, each evaluation in it covers one control, each assessment log covers one of that control’s requirements, and the steps are the functions that ran. Pell wrote the two steps. Privateer wrote everything else on this page from the Control Catalog and what the steps returned.
+hint: Some words are in the wrong blanks. Who wrote this file? An evaluation covers a control, an assessment log covers one requirement, and this requirement only asks whether every component was looked up.

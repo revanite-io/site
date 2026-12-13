@@ -1,0 +1,7 @@
+# Replaces the target sort (cut 2026-12-12). Teaches: a plugin reads Control Catalogs and writes Evaluation Logs,
+# each about one target. Plural logs because Privateer writes one per catalog (Day 12).
+type: sentence-scramble
+prompt: Put together what a Privateer plugin does.
+answer: A plugin reads Control Catalogs and writes Evaluation Logs about one target.
+hint: The plugin starts from what the elves wrote down as requirements, and ends with results. And everything it writes is about just one thing.
+correct: That’s the whole job. The Control Catalogs say what to check, and each Evaluation Log says how one target, here a toy, did against them, requirement by requirement.

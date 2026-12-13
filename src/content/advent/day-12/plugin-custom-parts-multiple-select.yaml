@@ -1,0 +1,29 @@
+# Follows plugin-parts-match-pairs.yaml: what the tooling provides and what the plugin author writes.
+# Checked 2026-12-12 against privateer (3808541: `pvtr generate-plugin`), privateer-sdk (6dbb1f9:
+# command/generate-plugin.go) and plugin-generator-templates (e35a27e). From one Control Catalog the generator
+# writes main.go (embeds the catalog, AddLoader, AddEvaluationSuiteTyped), a Loader stub returning only the
+# config, a suite with an entry for every requirement id, each holding reusable_steps.NotImplemented (Not Run
+# in the template; plugin-example's returns Needs Review), and an example config. The SDK's orchestrator runs
+# the steps and writes the log. Left to the author: the loader's body, the steps, and which steps go under each
+# requirement. The generator takes one catalog; Pell adds the second, smaller suite (north-pole-controls, 4
+# requirements to sd-process-controls' 10) by hand, which the template's comments invite. Config handling
+# (config.Config, passed to the loader stub) comes with the SDK.
+# Options render in file order, so the right ones are not first.
+type: multiple-select
+question: Pell started from `pvtr generate-plugin`, which builds a plugin’s skeleton from a Control Catalog, and Privateer runs whatever he builds on it. Which of these did he still have to write himself?
+options:
+  - text: The requirements to be tested
+    hint: The elves wrote the catalogs on Tuesday and Thursday. `pvtr generate-plugin` starts by importing one of those catalogs to set up a foundation.
+  - text: Initial entries in the suite for every requirement in the catalog
+    hint: Privateer’s `pvtr generate-plugin` reads a catalog and lists every requirement in a wireframe with placeholders. Pell only had to swap in real assessments and add the smaller of the two catalogs by hand after that.
+  - text: External calls to gather data for assessment
+    answer: true
+  - text: The steps, each answering one question about the data sources
+    answer: true
+  - text: Which assessment step functions are part of each requirement
+    answer: true
+  - text: The `main.go` that wires the catalog, the loader and the evaluation suite together
+    hint: The generator writes that too. It embeds the catalog, registers the loader and the suite, and hands them to the orchestrator.
+  - text: Logic to gather user customizations for use in assessment steps
+    hint: Config handling is provided by the Privateer SDK.
+correct: Pell wrote what only someone on the SD team could, what to gather about a toy, the questions to ask of it, and which questions settle which requirement. The generator wrote the plumbing from the catalog, and Privateer runs it and writes the log. He never wrote a line that produces Gemara.
