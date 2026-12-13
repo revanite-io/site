@@ -4,7 +4,7 @@ type: multiple-choice
 question: The two scanners produce findings without policy-driven opinions. How should they be integrated?
 options:
   - text: Set up both in CI, with a gate that interprets the findings.
-    hint: That covers the lookup, and applies any VEX file it’s given. But the scanners accept a VEX file whether or not a second elf signed it, they know nothing about intake decisions or the team’s records, and neither output is written against a requirement. An elf would be translating two reports by hand for every toy.
+    hint: A gate can interpret the findings, but in whose words? Its pass or fail would live in the team’s CI scripts, not against NP-VULN-01.01 and the rest of the Control Catalog, so nothing downstream could read it as an Evaluation Log. And the rules no scanner knows, like a second elf’s signature on a VEX statement, would end up buried in pipeline code.
   - text: Create a new scanner to replace Trivy and Grype, one that reads the Control Catalog from the start.
     hint: The lookup is the part that’s already solved, by tools with whole teams keeping their vulnerability data current. Five elves with fourteen days shouldn’t rebuild it. Write only what can’t be had off the shelf.
   - text: Write one small Privateer plugin that runs both scanners on a toy and compares the findings against both catalogs.
