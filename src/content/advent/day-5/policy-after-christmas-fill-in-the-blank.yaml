@@ -22,7 +22,7 @@ text: |
       notes: Monitor delivered toys for newly exploited vulnerabilities, taking over from the second shift the moment the Christmas policy ends.
     {enforcement-timeline}:
       start: 2026-12-25T00:00:00Z
-      notes: Report actively exploited vulnerabilities in delivered toys to ENISA within 24 hours of learning of them, as the second shift has done since September.
+      notes: Report actively exploited vulnerabilities in delivered toys to ENISA within 24 hours of learning of them, as the second shift has done since Santa’s notice in November.
 decoys:
   end: This policy takes over when the Christmas policy ends. It doesn’t need an end date yet.
   active: Gemara doesn’t have an active field. A document that isn’t ready yet is marked the other way round.

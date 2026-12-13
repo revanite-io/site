@@ -90,7 +90,7 @@ story: |
 
   You explain that both are true. Since Thursday's split, NP-VULN-01.01 only asks whether every component was looked up, and both scanners looked up all 41. What happens to the finding is NP-VULN-01.02's question, and that one passed too, because Oda's VEX statement answers it.
 
-  "So everything it's ever said is Passed," Oda says. "I don't trust a check I've only seen pass."
+  "So everything on this page is Passed," Oda says. "I don't trust a check I've only seen pass."
 
   She opens her laptop, pulls her VEX statement out of the record store, and turns the screen toward Pell. "Run it again."
 
@@ -98,7 +98,7 @@ story: |
 
   {% include "halted-steps-multiple-choice.yaml" %}
 
-  Oda puts her statement back in the record store, and the next run passes again. She closes the laptop without a word, which from Oda is a compliment.
+  Oda puts her statement back in the record store, and on the next run NP-VULN-01.02 passes again. She closes the laptop without a word, which from Oda is a compliment.
 
   Pell turns to the second bundle, the log against the SD Process Control Catalog. Most of it reads like the first. But NP-RESP-02.02 asks whether a VEX statement's reason holds up, and the plugin checks it with a single step that returns Needs Review every time.
 
