@@ -6,7 +6,7 @@
 set -euo pipefail
 cd "$(dirname "$0")/.."
 
-DRAFTS=()
+DRAFTS=(advent-of-gemara-day-13)
 BANNER='24 days of workshops and puzzles, December 1 to 24'
 fail=0
 no() { echo "FAIL $when: $*"; fail=1; }
