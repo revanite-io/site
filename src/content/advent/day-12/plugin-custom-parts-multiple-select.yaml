@@ -12,18 +12,18 @@
 type: multiple-select
 question: Pell started from `pvtr generate-plugin`, which builds a plugin’s skeleton from a Control Catalog, and Privateer runs whatever he builds on it. Which of these did he still have to write himself?
 options:
-  - text: Logic to gather user customizations for use in assessment steps
-    hint: Config handling is provided by the Privateer SDK.
+  - text: The requirements to be tested
+    hint: The elves wrote the catalogs on Tuesday and Thursday. `pvtr generate-plugin` starts by importing one of those catalogs to set up a foundation.
+  - text: Initial entries in the suite for every requirement in the catalog
+    hint: Privateer’s `pvtr generate-plugin` reads a catalog and lists every requirement in a wireframe with placeholders. Pell only had to swap in real assessments and add the smaller of the two catalogs by hand after that.
   - text: External calls to gather data for assessment
     answer: true
-  - text: An entry in the suite for every requirement in the catalog
-    hint: Privateer’s `pvtr generate-plugin` reads a catalog and lists every requirement in a wireframe with placeholders. Pell only had to swap in real assessments and add the smaller of the two catalogs by hand after that.
   - text: The steps, each answering one question about the data sources
+    answer: true
+  - text: Which assessment step functions are part of each requirement
     answer: true
   - text: The `main.go` that wires the catalog, the loader and the evaluation suite together
     hint: The generator writes that too. It embeds the catalog, registers the loader and the suite, and hands them to the orchestrator.
-  - text: Which assessment step functions are part of each requirement
-    answer: true
-  - text: The requirements to be tested
-    hint: The elves wrote the catalogs on Tuesday and Thursday. `pvtr generate-plugin` starts by importing one of those catalogs to set up a foundation.
+  - text: Logic to gather user customizations for use in assessment steps
+    hint: Config handling is provided by the Privateer SDK.
 correct: Pell wrote what only someone on the SD team could, what to gather about a toy, the questions to ask of it, and which questions settle which requirement. The generator wrote the plumbing from the catalog, and Privateer runs it and writes the log. He never wrote a line that produces Gemara.
