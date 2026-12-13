@@ -22,16 +22,18 @@
 #   target, and a run covers all of them unless one is named (config/config.go, command/run.go).
 # - The exit code is 0 only when no suite's result is Failed, Needs Review or Unknown; any of those three
 #   gives the same non-zero code (pluginkit/exitcode.go, ExitCodeFor). So the exit code alone can't tell
-#   "stop" from "ask an elf". The pipeline has to read the log's top-level `result`.
+#   a failure from an open question. The elf who is called reads the log's top-level `result` for that.
+#   Not Run never changes a log's aggregate result (go-gemara, Day 12's log-result note), so it exits 0.
 # - A run that evaluates nothing does not exit 0 (command/run.go, planRun).
 # - Not checked yet: the exact keys under a target (plugin, catalogs, applicability, vars). Read
 #   config/config.go before writing the config exercise.
 # - No CI product is named. The outline claims only what any pipeline has: a trigger, steps, a manual
 #   approval, and a run history.
 #
+# - The team's rule for the six results follows Privateer's exit code as it is: Failed, Needs Review and
+#   Unknown stop the run for an elf; Passed, Not Applicable and Not Run go on.
+#
 # Open for Eddie:
-# - The team's rule for the six results. The outline says: Passed and Not Applicable go on, Needs Review
-#   goes to an elf, and Failed, Unknown and Not Run are held.
 # - Days 14 and 15 (Eddie's plan): pre-checks inside the custom software repos, and a sweep that runs across
 #   the master registry of bills of materials. Before writing the sweep, check in Trivy's and Grype's docs
 #   what they do with a component that has its own bill of materials. From memory, they look up what the file
@@ -59,15 +61,17 @@ story: |
 
   [PROSE: Pell runs it on the bear from Oda's laptop. The pipeline step goes red. Sandabütz is pleased for a moment, since something finally stopped a toy. Oda isn't. Red is what yesterday's run looked like when she pulled her VEX statement, and nothing is wrong with the bear today.]
 
-  [PROSE: Set up the rule before the question. Privateer's exit code only says whether anything is short of a pass. It gives the same code for a failure as for a question that's waiting on an elf.]
+  [PROSE: Set up the rule before the question. Privateer's exit code only says whether anything is short of a pass. It gives the same code for a failure as for a question that's waiting on an elf. So the team's rule is simple: a red run stops the toy and calls an elf.]
 
-  [EXERCISE: red-run-multiple-choice.yaml. The step is red for the bear and red for a toy with an unanswered finding. Where does the pipeline look to tell them apart? The `result` at the top of each Evaluation Log (answer). Wrong options: the exit code (the same for both), the scanner reports (they don't mention requirements, Day 11), the number of steps executed (says how far a check got, not what it found). Teaches that the log, not the tool's exit, carries the decision.]
+  [EXERCISE: red-run-multiple-choice.yaml. The step is red for the bear and red for a toy with an unanswered finding. Where does the elf who is called look to tell them apart? The `result` at the top of each Evaluation Log (answer). Wrong options: the exit code (the same for both), the scanner reports (they don't mention requirements, Day 11), the number of steps executed (says how far a check got, not what it found). Teaches that the log, not the tool's exit, carries the decision.]
 
-  [PROSE: So the pipeline reads the result, and the team has to say what it does with each one. This is the gate's own threshold: Gemara defines the six results and leaves the response to whoever enforces. Amka writes the rule on the back of a printout. A toy goes on when every result is Passed or Not Applicable. A Needs Review goes to an elf. Anything else holds the toy: Failed because it broke a requirement, Unknown and Not Run because nobody can say it didn't.]
+  [PROSE: Sandabütz wants to know exactly what turns a run red. This is the gate's own threshold: Gemara defines the six results and leaves the response to whoever enforces. The team takes Privateer's as it stands, and Amka writes it on the back of a printout. Failed, Needs Review and Unknown stop the run for an elf. Passed, Not Applicable and Not Run go on.]
 
-  [EXERCISE: six-results-match-pairs.yaml. Three lefts, each shown once and taking two rights: "Goes on" (Passed, Not Applicable), "Goes to an elf" (Needs Review, and one more only if the rule gives it one), "Held" (Failed, Unknown, Not Run). Each right side is the result with Day 7's one-line meaning. Tests the rule Amka just wrote and Day 7's list. Rebalance the lefts once Eddie rules on the threshold.]
+  [EXERCISE: six-results-match-pairs.yaml. Two lefts, each shown once and taking three rights: "The run stops for an elf" (Failed, Needs Review, Unknown) and "The toy goes on" (Passed, Not Applicable, Not Run). Each right side is the result with Day 7's one-line meaning. Tests the rule Amka just wrote and Day 7's list.]
 
-  [PROSE: Pell wires the rule in and runs the bear again. This time the pipeline doesn't stop it and doesn't pass it. It pauses and asks for an elf, naming NP-RESP-02.02. Pell read that reason on Thursday, so he approves it. The run history now says who answered the question and when, which his signature on paper never could tell a pipeline.]
+  [PROSE: Oda, the skeptic, stops at Not Run: a check that was skipped goes on? Pell says that's how Privateer counts it today. Eddie's call whether she lets it go, or Amka notes it for later.]
+
+  [PROSE: The bear's run is still red, and it names NP-RESP-02.02 as Needs Review. Pell is the elf it called. He read that reason on Thursday, so he approves the run. The run history now says who answered the question and when, which his signature on paper never could tell a pipeline.]
 
   [PROSE: Sandabütz asks what he shows Santa now, in place of the log he was promised. An Evaluation Log for every check, and a pipeline run for every toy that says whether it went on, was held, or who let it through.]
 
