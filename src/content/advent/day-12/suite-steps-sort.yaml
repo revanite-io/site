@@ -1,9 +1,7 @@
-# Teaches how a suite is written: the loader gathers, steps judge, and each step sits under the one requirement
-# it checks (plugin-example's evaluation_plans.go: map[requirement id][]AssessmentStep). The three requirements
-# are NP-VULN-01's, after Day 10's split. The steps are the plugin's own, written for this day; the policy only
-# gives each requirement's evaluation method in a sentence.
-# Keep in step with plugin-log-fill-in-the-blank.yaml (NP-VULN-01.01's two steps) and
-# halted-steps-multiple-choice.yaml (NP-VULN-01.02's three steps, in this order).
+# Teaches the loader/step split: the loader gathers, steps judge (plugin-example's evaluation_plans.go maps each
+# requirement id to its steps). Two bins only (Eddie, 2026-12-12): per-requirement bins repeated the parts
+# match-pairs and had a step that read like loader work. The steps are the plugin's own, written for this day,
+# and match plugin-log-fill-in-the-blank.yaml and halted-steps-multiple-choice.yaml.
 type: sort
 prompt: Pell’s notes for the plugin are in one long list. Put each line where it belongs in the code.
 bins:
@@ -11,14 +9,9 @@ bins:
     - "Read the toy’s software bill of materials"
     - "Run Trivy and Grype, and keep both reports"
     - "Fetch the toy’s VEX statements from the record store"
-  Steps for NP-VULN-01.01, every component is looked up:
-    - "Both scanners finished and left a report"
+  A step, one question:
     - "Every component in the bill of materials is in both reports"
-  Steps for NP-VULN-01.02, every finding is patched or has a VEX statement:
     - "Every finding has a patch or a VEX statement"
-    - "Every VEX statement names this toy and this version"
-    - "Every VEX statement says the toy is not affected"
-  Steps for NP-VULN-01.03, every finding is recorded:
     - "Every finding from either report is in the record store"
-correct: The loader gathers and the steps judge. Each step answers one small question about what the loader found, and sits under the one requirement it helps to check. That list of requirements and their steps is the evaluation suite, and it’s most of what Pell wrote overnight.
-hint: The ones that went back were in the wrong place. A line that fetches or runs something belongs to the loader. A line that could be answered yes or no is a step, under the requirement that asks that question.
+correct: The loader gathers and the steps judge. Each step answers one small question about what the loader found. Filed under the requirements they check, the steps make up the evaluation suite, and that’s most of what Pell wrote overnight.
+hint: The ones that went back were in the wrong place. A line that fetches or runs something belongs to the loader. A line that could be answered yes or no is a step.

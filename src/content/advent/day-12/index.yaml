@@ -23,7 +23,6 @@
 #   don't apply. Likely the gate.
 # - The handoff: Day 13's gate reads these logs. The parked build-or-buy sort (_parked/build-or-buy/) belongs
 #   there or later.
-# - Before `draft: true` comes off: move Day 12 from DRAFTS into the day lists in scripts/test-release.sh.
 title: "December 12: The First Machine-Written Log"
 description: "Pell builds the team's first Privateer plugin overnight, and over breakfast you take it apart to see how it writes an Evaluation Log."
 date: 2026-12-12
@@ -75,7 +74,9 @@ story: |
 
   {% include "suite-steps-sort.yaml" %}
 
-  Pell takes the sheet back, satisfied. "That's the suite. Everything else on those printouts, Privateer wrote."
+  Pell takes the sheet back, satisfied. "Each step goes under the requirement it checks, and that's the suite. Everything else on those printouts, Privateer wrote."
+
+  "Under each requirement, I put the cheapest question first," he adds. "Privateer stops at the first step that fails, so there's no sense paying for the rest."
 
   Amka's printouts come in two stapled bundles. Privateer writes one Evaluation Log for each Control Catalog a plugin reads, and the toy plugin read two: Tuesday's North Pole Control Catalog and Thursday's SD Process Control Catalog.
 
