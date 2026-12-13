@@ -1,10 +1,8 @@
-# Prose written 2026-12-12 from the second-cut outline, except the walk with Pell: its [PROSE: ...] beats are
-# Eddie's to write. Each [EXERCISE: ...] line is a slot for a challenge file that isn't written yet (only the
-# walk's choice is). Draft until both are done.
+# Prose and exercises written 2026-12-12 from the second-cut outline.
 #
 # Goal (Eddie, 2026-12-12): the team skips the Enforcement Log and enforces in CI. Day 13 sets up a pipeline
 # that runs the toy plugin for every toy and turns each Evaluation Log into go, stop, or "an elf looks at
-# this". It answers Sandabütz's close on Day 12: "Tomorrow, show me what actually stops a toy."
+# this". It answers Sandabütz's close on Day 12: "Tomorrow, show me what actually stops a bad delivery."
 #
 # Rulings (Eddie, 2026-12-12):
 # - No Enforcement Log. A first cut of this outline had the team write one by hand; dropped. The switch is
@@ -15,7 +13,7 @@
 #   materials of their own wait for the registry sweep on Day 14 or 15.
 # - The six-result match-pairs (ruling of 2026-12-06) lands here: a pipeline needs a rule for each result.
 # - The bear goes to Distribution at the end.
-# - The walk with Pell is story only, with no exercise.
+# - The optional walk with Pell was dropped (Eddie, 2026-12-13); the day ends with Amka sending the team to rest.
 #
 # Checked against privateer-sdk (6dbb1f9, the commit Day 12 rests on):
 # - One config can name many targets: a `targets:` map (`services:` is the legacy name), one entry per
@@ -25,16 +23,17 @@
 #   a failure from an open question. The elf who is called reads the log's top-level `result` for that.
 #   Not Run never changes a log's aggregate result (go-gemara, Day 12's log-result note), so it exits 0.
 # - A run that evaluates nothing does not exit 0 (command/run.go, planRun).
-# - Not checked yet: the exact keys under a target (plugin, catalogs, applicability, vars). Read
-#   config/config.go before writing the config exercise.
+# - Keys under a target: `plugin`, `vars`, and `policy.catalogs` / `policy.applicability`, which may instead sit
+#   at the top level for every target (config/config.go, NewConfig).
 # - No CI product is named. The outline claims only what any pipeline has: a trigger, steps, a manual
 #   approval, and a run history.
 #
 # - The team's rule for the six results follows Privateer's exit code as it is: Failed, Needs Review and
 #   Unknown stop the run for an elf; Passed, Not Applicable and Not Run go on.
 #
-# - Not Run (Eddie, 2026-12-12): Oda objects, and Amka pencils a third note for the policy's next revision. A
-#   later day should close it.
+# - No criticism of Gemara, Privateer or the scanners (Eddie, 2026-12-12, replacing an earlier ruling the same
+#   day): Oda's objection to Not Run going on, and Amka's third note, are cut, so no later day has to close it.
+#   The "enforcement schema is experimental" reason for skipping the Enforcement Log is cut too.
 #
 # Open for Eddie:
 # - Days 14 and 15 (Eddie's plan): pre-checks inside the custom software repos, and a sweep that runs across
@@ -42,33 +41,29 @@
 #   what they do with a component that has its own bill of materials. From memory, they look up what the file
 #   lists and fetch nothing further.
 # - The parked build-or-buy sort (_parked/build-or-buy/) stays parked; the registry day is its likely home.
-# - Before `draft: true` comes off: move Day 13 from DRAFTS into the day lists in scripts/test-release.sh.
-title: "December 13: What Stops a Toy"
+title: "December 13: What Stops a Bad Delivery"
 description: "By the fire on Sunday, the team gives up on a log for the gate and builds a pipeline that runs the plugin for every toy and sends the open questions to an elf."
 date: 2026-12-13
-draft: true
 authors: [eddie]
 tags: [gemara]
 image: /images/advent-of-gemara-og-v2.png
 
 story: |
-  Sunday arrives, though you only know it because the breakfast tray is missing from outside your door again. The stars over the lodge are the same ones that have hung there for twelve days.
+  Sunday arrives, best signified by the breakfast tray missing from outside your door again.
 
-  The basin fire is already crowded when you reach the main room. Sandabütz has yesterday’s chair, yesterday’s spiced tea and, judging by his face, yesterday’s demand. Across from him sits Pell, clear-eyed, behind a plate stacked nearly as high as his chin… a full night of sleep has apparently left him starving. The bear’s two stapled bundles still lie on the hearth where Saturday left them, a little curled from the heat.
+  At the basin fire, Sandabütz is in the same chair as yesterday. He holds the same little mug as yesterday and, judging by his face, the same demand. 
+  
+  Across the fire from him sits Pell, clear-eyed, behind a plate stacked nearly as high as his chin. The two stapled bundles of paper still lie on the hearth where Saturday left them, slightly curled from the heat.
 
-  “I’ve been thinking about last Sunday,” Sandabütz says, before you’ve even found a seat.
+  “I’ve been thinking about last Sunday,” Sandabütz says, before you’ve even found a seat. “You sat right there and told me I would show Santa three logs. One for every scan. One for the audit. And an Enforcement Log for every toy held back or let through.” He counts them off on fingers that could be your own. “I have a pile of the first. I've seen hints of the third. But where is the one in the middle?”
 
-  It turns out his memory is as long as his arms.
-
-  “You sat right there and told me I would show Santa three logs. One for every scan. One for the audit. And an Enforcement Log for every toy held back or let through.” He counts them off on fingers that could be your own. “I have a pile of the first. I can wait for the last. Where is the one in the middle?”
-
-  The elves glance at one another, and it’s Amka who answers. The team has talked it over, she says. Gemara’s schema for enforcement is still marked experimental. There are eleven days left. And the SD building already has a pipeline, the one that builds the software for every toy.
+  The elves glance at one another, and it’s Amka who answers. The team has talked it over, she says. There are eleven days left, and the SD building already has a pipeline, the one that builds the software for every toy.
 
   “So we’ll enforce there,” she says. “If a toy doesn’t pass, it stops where it is, and an elf is asked to look. The pipeline keeps every run, so its history is our record.”
 
   Sandabütz turns to you with the look of an elf who suspects he’s being sold something.
 
-  You tell him it’s the right call for December. A schema marked experimental can still change, and what he asked for yesterday was something that stops a toy, not one more kind of paper.
+  You tell him it’s the right call for December. What he asked for yesterday was something that stops a bad delivery, not one more kind of paper.
 
   He grunts into his tea, and nobody mistakes it for an objection.
 
@@ -82,7 +77,7 @@ story: |
 
   He lifts Oda’s laptop off her knees without asking, survives the look she gives him, and turns the screen toward you.
 
-  [EXERCISE: targets-config-fill-in-the-blank.yaml, layout code. A config with two or three toys under `targets:`, each naming the plugin, the two catalogs and its bill of materials. Blanks on the keys that tie a run to Gemara: the targets key, a catalog id, the plugin. Teaches that one run writes separate Evaluation Logs for each target. Toys other than the bear appear only as names in the config.]
+  {% include "targets-config-fill-in-the-blank.yaml" %}
 
   Pell starts a run for the bear. On the screen, the pipeline’s steps light up one after another, and the one that runs the plugin goes red.
 
@@ -92,13 +87,13 @@ story: |
 
   “Nothing is wrong with the bear today,” she says. “Yesterday I pulled my VEX statement, and Privateer ended its run the very same way. Yesterday something *was* wrong.”
 
-  She’s right, and it’s worth knowing why before anyone trusts a color. Privateer’s exit code only says whether anything in a run came up short of a pass. It gives the same code for a failure as it does for a question that’s waiting on an elf, and the exit code is all a pipeline step sees.
+  She’s right. A pipeline step sees only Privateer’s exit code, and the exit code has one job: it says whether anything in the run came up short of a pass. It stops the run for a failure, and it stops it the same way for a question that’s waiting on an elf.
 
   So the team’s rule is a simple one: a red run stops the toy and calls an elf.
 
   “And the elf who gets called,” Sandabütz says. “How is that elf supposed to know which kind of red it is?”
 
-  [EXERCISE: red-run-multiple-choice.yaml. The step is red for the bear and red for a toy with an unanswered finding. Where does the elf who is called look to tell them apart? The `result` at the top of each Evaluation Log (answer). Wrong options: the exit code (the same for both), the scanner reports (they don't mention requirements, Day 11), the number of steps executed (says how far a check got, not what it found). Teaches that the log, not the tool's exit, carries the decision.]
+  {% include "red-run-multiple-choice.yaml" %}
 
   Sandabütz isn’t finished. “I want to know exactly what turns it red. I don’t care for surprises, least of all on Christmas Eve.”
 
@@ -106,19 +101,11 @@ story: |
 
   Amka turns one of Saturday’s printouts over and writes the rule on the back. `Failed`, `Needs Review` and `Unknown` stop the run for an elf. `Passed`, `Not Applicable` and `Not Run` go on.
 
-  [EXERCISE: six-results-match-pairs.yaml. Two lefts, each shown once and taking three rights: "The run stops for an elf" (Failed, Needs Review, Unknown) and "The toy goes on" (Passed, Not Applicable, Not Run). Each right side is the result with Day 7's one-line meaning. Tests the rule Amka just wrote and Day 7's list.]
-
-  Oda has stopped at the last words of Amka’s rule. “Not Run goes on? A check gets skipped, and the toy just… leaves?”
-
-  “That’s how Privateer counts it today,” Pell says. “A skipped check doesn’t change a log’s result.”
-
-  “That’s how Privateer counts it. I asked how *we* count it.”
-
-  Nobody by the fire has an answer, and Amka doesn’t pretend to. The pencil comes back out, and a third note goes under the other two: decide what a `Not Run` means at the gate.
+  {% include "six-results-match-pairs.yaml" %}
 
   The bear’s run, meanwhile, is still red. Its log names one requirement short of a pass, NP-RESP-02.02, and one result beside it: `Needs Review`.
 
-  “Well, the elf it called is me,” Pell says. He read that reason on Thursday, and nothing about it has changed since. He approves the run.
+  “Well, that one’s my question,” Pell says. On Thursday he was the second elf on Oda’s VEX statement: he read her reason, checked it against the font library’s source, and signed. Nothing about it has changed since. He approves the run.
 
   The step turns green. Beside it, the run history now shows who answered the question and when, which Pell’s signature on a sheet of paper could never have told a pipeline.
 
@@ -133,17 +120,3 @@ story: |
   “How many are left?” Sandabütz asks.
 
   “All of them,” Amka says, and sends her team off to rest until lunch.
-
-  {% include "pell-walk-choice.yaml" %}
-
-  {% if pell-walk-choice %}
-  [PROSE: Pell agrees to take you out. Lily's rule from Wednesday still holds: you can't explore alone, so he walks with you. Cold, stars, and a part of the town you haven't seen.]
-
-  [PROSE: Pell counts what the team has that it didn't have on December 1: a Risk Catalog, the guidance, a Capability Catalog and a Threat Catalog, two Control Catalogs, the policy on the wall, a plugin, and since this morning a pipeline. One bear has been through it.]
-
-  [PROSE: Then what an elf still does by hand: reading a VEX reason, intake's one-day promise, Amka's weekly review. And his sheet of hours, which she still hasn't unfolded. He isn't sure what it says about the hour-a-day limit.]
-
-  [PROSE: What's left in eleven days: every other toy, checks that run in the software repos before a toy is ever built, one sweep across every bill of materials the workshop holds, and the Christmas Eve audit. Pell, the builder, thinks it's doable. He leaves you at the lodge door.]
-  {% else %}
-  You stay by the fire until Lily comes for you after lunch.
-  {% endif %}

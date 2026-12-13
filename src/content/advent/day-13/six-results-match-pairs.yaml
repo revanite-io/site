@@ -1,0 +1,15 @@
+# The six-result exercise ruled on 2026-12-06, placed here on 2026-12-12: a pipeline needs a rule for each result.
+# Each right side is the result with Day 7's one-line meaning, word for word. The split is Privateer's exit
+# code (pluginkit/exitcode.go at 6dbb1f9, ExitCodeFor), which the team takes as it stands.
+# Each left label is shown once and takes three rights.
+type: match-pairs
+prompt: Amka’s rule sends each of Gemara’s six results one of two ways. Match each result to what the pipeline does with it.
+pairs:
+  - [The run stops for an elf, "Failed: the check ran, and the target didn’t meet the requirement"]
+  - [The run stops for an elf, "Needs Review: the check ran, but a person has to decide"]
+  - [The run stops for an elf, "Unknown: nobody can tell what happened"]
+  - [The toy goes on, "Passed: the check ran, and the target met the requirement"]
+  - [The toy goes on, "Not Applicable: the check doesn’t apply to this target"]
+  - [The toy goes on, "Not Run: the check was skipped"]
+correct: That’s the gate’s threshold. Gemara names the six results, and the team chose what each one does to a toy. Three of them call an elf, and three let the toy go on.
+hint: Not all of those are right. Amka wrote the rule on the back of the printout, and one of the results that goes on is a check that never ran.

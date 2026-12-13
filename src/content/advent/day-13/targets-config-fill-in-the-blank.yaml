@@ -1,0 +1,38 @@
+# Teaches that one Privateer run covers every target in its config and writes separate Evaluation Logs for each.
+# Checked against privateer-sdk (6dbb1f9): `targets:` is a map with one entry per target; each entry names its
+# `plugin` (owner/name, docs/configuration.md) and may carry `vars`; `policy.catalogs` and `policy.applicability`
+# may sit at the top level, where every target inherits them (config/config.go, NewConfig). One log per target
+# and catalog, id `<target>_<catalog>` (Day 12's log), so three toys and two catalogs make six.
+# `services` is deliberately not a decoy: it's the legacy alias for `targets`, so it would also be right.
+# Made up, change freely: the `north-pole/` owner, the two other toys, the var's name and the file paths.
+# Vars are the plugin's own, so `bill-of-materials` is whatever Pell's loader reads.
+type: fill-in-the-blank
+layout: code
+text: |
+  policy:
+    catalogs:
+      - north-pole-controls
+      - {sd-process-controls}
+    applicability:
+      - digital-toys
+  {targets}:
+    talking-bear:
+      plugin: {north-pole/sd-toy-plugin}
+      vars:
+        bill-of-materials: boms/talking-bear.json
+    toy-robot:
+      plugin: north-pole/sd-toy-plugin
+      vars:
+        bill-of-materials: boms/toy-robot.json
+    story-tablet:
+      plugin: north-pole/sd-toy-plugin
+      vars:
+        bill-of-materials: boms/story-tablet.json
+decoys:
+  toys: Privateer doesn’t know what a toy is. Its word for the thing a run checks is the same one at the top of every Evaluation Log.
+  evaluations: Evaluations are what a run writes into a log, one for each control. This file is what a run reads.
+  north-pole-guidance: Guidance sets the goals, and nothing checks a toy against it directly. The plugin reads the controls written from it.
+  sd-toy-software-policy: The policy picks the catalogs and supplies their numbers, but the requirements a toy is checked against live in a Control Catalog.
+  trivy: Trivy is a scanner. Pell’s plugin runs it and judges what it reports against the requirements.
+correct: One run now covers all three toys. Privateer writes a separate Evaluation Log for each toy against each catalog, so this file produces six, and the bear’s are still `talking-bear_north-pole-controls` and `talking-bear_sd-process-controls`. When the next toy’s bill of materials arrives, the pipeline adds one more entry.
+hint: Some words are in the wrong blanks. The list at the top holds the two Control Catalogs from Tuesday and Thursday. Each toy is one entry under Privateer’s word for what a run checks, and each entry names the plugin that checks it.
