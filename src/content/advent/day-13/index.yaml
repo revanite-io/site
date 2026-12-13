@@ -9,7 +9,7 @@
 #   decided on the page: Day 6 promised Sandabütz "an Enforcement Log for every toy held back or let through",
 #   so he raises it, and the team chooses CI with human review. Day 6 stays as published.
 # - Per toy, no recursion. The pipeline runs the plugin once per toy. The scanners and the plugin already
-#   cover every component a toy's bill of materials lists (Day 12: all 41). Components with a bill of
+#   cover every component a toy's bill of materials lists (Day 12: all 12). Components with a bill of
 #   materials of their own wait for the registry sweep on Day 14 or 15.
 # - The six-result match-pairs (ruling of 2026-12-06) lands here: a pipeline needs a rule for each result.
 # - The bear goes to Distribution at the end.
@@ -59,11 +59,11 @@ story: |
 
   “Last Sunday you promised I would show Santa three logs.” He counts them off on his fingers. “One for every scan. One for every toy held back or let through. And one for the audit.”
 
-  “I have a pile of the first, and I’ve seen hints of the last. So where is the Enforcement Log?”
+  “I have a pile of the first, and the last has to wait for Christmas Eve. So where is the Enforcement Log?”
 
   The elves glance at each other. Amka answers for the team.
 
-  “There are eleven days left,” she says, “and the SD building already has a pipeline. It builds the software for every toy. So we’ll enforce there.”
+  “There are twelve days left,” she says, “and the SD building already has a pipeline. It builds the software for every toy. So we’ll enforce there.”
 
   “If a toy doesn’t pass, it stops where it is, and an elf is called to look. The pipeline keeps every run, so its history is our record.”
 

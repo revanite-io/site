@@ -11,7 +11,7 @@
 # The lookup is Passed although both scanners found the font library: since Day 10, NP-VULN-01.01 asks only
 # that every component was looked up. The finding's fate is NP-VULN-01.02's.
 # An evidence source's reference-id must be declared in metadata.mapping-references (#EvaluationLog).
-# Made up for this log, change freely: the scanner versions, the 41 components, the timestamps and report paths.
+# Made up for this log, change freely: the scanner versions, the 12 components (few enough for Day 7's eight-minute hand lookup), the timestamps and report paths.
 # Left out on purpose (Eddie, 2026-12-12): the assessment log's `plan` field.
 type: fill-in-the-blank
 layout: code
@@ -55,7 +55,7 @@ text: |
             entry-id: {NP-VULN-01.01}
           description: Look up every component of the bear’s software in a public vulnerability database.
           result: {Passed}
-          message: Trivy and Grype each looked up all 41 components. Both report one finding, in the font library.
+          message: Trivy and Grype each looked up all 12 components. Both report one finding, in the font library.
           applicability:
             - digital-toys
           {steps}:

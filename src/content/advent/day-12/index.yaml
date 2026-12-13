@@ -70,7 +70,7 @@ story: |
 
   "So a step never goes fetching for itself?" Sandabütz asks.
 
-  "Never," Pell says. "The loader gathers everything up front, once. The controls are already written and the data's already gathered, so a step only has to look at what's on the table."
+  "Never," Pell says. "The loader gathers everything up front, once, from the scanners and from the record store. That's only a shared folder on our server for now. The controls are already written and the data's already gathered, so a step only has to look at what's on the table."
 
   He passes the sheet to you. "Help me sort it out before I forget which is which."
 
@@ -88,7 +88,7 @@ story: |
 
   Sandabütz runs a finger down the page and stops at NP-VULN-01.01. "Passed. And right underneath, a finding in the font library. Which is it?"
 
-  You explain that both are true. Since Thursday's split, NP-VULN-01.01 only asks whether every component was looked up, and both scanners looked up all 41. What happens to the finding is NP-VULN-01.02's question, and that one passed too, because Oda's VEX statement answers it.
+  You explain that both are true. Since Thursday's split, NP-VULN-01.01 only asks whether every component was looked up, and both scanners looked up all 12. What happens to the finding is NP-VULN-01.02's question, and that one passed too, because Oda's VEX statement answers it.
 
   "So everything on this page is Passed," Oda says. "I don't trust a check I've only seen pass."
 
@@ -110,7 +110,7 @@ story: |
 
   "Needs Review," Sandabütz repeats. "So does the bear go or not?"
 
-  You tell him the logs don't say, and they aren't meant to. On Monday the team agreed that a scan records every finding and the gate decides. An Evaluation Log is the record. The gate is still checked by hand at the Distribution desk, and nothing there can read a log yet.
+  You tell him the logs don't say, and they aren't meant to. Since Tuesday's Control Catalog, a scan records every finding and the gate decides. An Evaluation Log is the record. The gate is still checked by hand at the Distribution desk, and nothing there can read a log yet.
 
   "And the review it's asking for already happened," Pell says. "I read that reason on Thursday and signed it."
 
