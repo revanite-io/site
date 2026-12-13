@@ -49,47 +49,55 @@ tags: [gemara]
 image: /images/advent-of-gemara-og-v2.png
 
 story: |
-  Sunday arrives, best signified by the breakfast tray missing from outside your door again.
+  Sunday. The breakfast tray is missing from outside your door again.
 
-  At the basin fire, Sandabütz is in the same chair as yesterday. He holds the same little mug as yesterday and, judging by his face, the same demand. 
-  
-  Across the fire from him sits Pell, clear-eyed, behind a plate stacked nearly as high as his chin. The two stapled bundles of paper still lie on the hearth where Saturday left them, slightly curled from the heat.
+  At the basin fire, Sandabütz sits in yesterday’s chair with yesterday’s little mug. From his face, he has brought yesterday’s demand too.
 
-  “I’ve been thinking about last Sunday,” Sandabütz says, before you’ve even found a seat. “You sat right there and told me I would show Santa three logs. One for every scan. One for the audit. And an Enforcement Log for every toy held back or let through.” He counts them off on fingers that could be your own. “I have a pile of the first. I've seen hints of the third. But where is the one in the middle?”
+  Across the fire, Pell sits clear-eyed behind a plate of cookies stacked nearly to his chin. Saturday’s two stapled bundles still lie on the hearth, curled from the heat.
 
-  The elves glance at one another, and it’s Amka who answers. The team has talked it over, she says. There are eleven days left, and the SD building already has a pipeline, the one that builds the software for every toy.
+  Sandabütz starts before you find a seat.
 
-  “So we’ll enforce there,” she says. “If a toy doesn’t pass, it stops where it is, and an elf is asked to look. The pipeline keeps every run, so its history is our record.”
+  “Last Sunday you promised I would show Santa three logs.” He counts them off on his fingers. “One for every scan. One for every toy held back or let through. And one for the audit.”
 
-  Sandabütz turns to you with the look of an elf who suspects he’s being sold something.
+  “I have a pile of the first, and I’ve seen hints of the last. So where is the Enforcement Log?”
 
-  You tell him it’s the right call for December. What he asked for yesterday was something that stops a bad delivery, not one more kind of paper.
+  The elves glance at each other. Amka answers for the team.
 
-  He grunts into his tea, and nobody mistakes it for an objection.
+  “There are eleven days left,” she says, “and the SD building already has a pipeline. It builds the software for every toy. So we’ll enforce there.”
+
+  “If a toy doesn’t pass, it stops where it is, and an elf is called to look. The pipeline keeps every run, so its history is our record.”
+
+  Sandabütz turns to you. He looks like an elf who suspects he’s being sold something.
+
+  You tell him it’s the right call for December. Yesterday he asked for something that stops a bad delivery, not one more kind of paper.
+
+  He grunts into his tea. Nobody mistakes it for an objection.
 
   Amka takes out her pencil. Under Friday’s note for the policy’s next revision, she adds a second: the gate’s mode goes from `Manual` to `Automated`.
 
   “Wonderful,” Sandabütz says. “So now Pell runs his plugin by hand for every toy on the planet.”
 
-  “No,” Pell says through a mouthful of cookie. “Privateer reads a config file, and the config names its targets. One entry for each toy, and one run covers all of them.”
+  “No,” Pell says through a mouthful of cookie. He swallows. “Privateer reads a config file, and the config lists its targets. One entry per toy. One run covers them all.”
 
-  He swallows. “The pipeline writes the entry when a toy’s bill of materials arrives, and it runs the plugin before that toy can go to Distribution. Each toy still gets its own Evaluation Logs, with that toy as the target.”
+  “When a toy’s bill of materials arrives, the pipeline adds its entry. Before the toy can go to Distribution, the pipeline runs the plugin. Each toy still gets its own Evaluation Logs, with that toy as the target.”
 
-  He lifts Oda’s laptop off her knees without asking, survives the look she gives him, and turns the screen toward you.
+  He lifts Oda’s laptop off her knees without asking, survives her look, and turns the screen toward you.
 
   {% include "targets-config-fill-in-the-blank.yaml" %}
 
-  Pell starts a run for the bear. On the screen, the pipeline’s steps light up one after another, and the one that runs the plugin goes red.
+  Pell starts a run for the bear. The pipeline’s steps light up one by one. The plugin’s step goes red.
 
-  “There!” Sandabütz leans in so quickly that his tea is in danger. “Something finally stopped a toy.”
+  “There!” Sandabütz leans in so fast his tea is in danger. “Something finally stopped a toy.”
 
   His pleasure lasts exactly as long as Oda’s silence.
 
   “Nothing is wrong with the bear today,” she says. “Yesterday I pulled my VEX statement, and Privateer ended its run the very same way. Yesterday something *was* wrong.”
 
-  She’s right. A pipeline step sees only Privateer’s exit code, and the exit code has one job: it says whether anything in the run came up short of a pass. It stops the run for a failure, and it stops it the same way for a question that’s waiting on an elf.
+  She’s right. A pipeline step sees only Privateer’s exit code, and the exit code answers one question: did anything in the run fall short of a pass?
 
-  So the team’s rule is a simple one: a red run stops the toy and calls an elf.
+  So a failure turns the step red. A question waiting on an elf turns it red too, in exactly the same way.
+
+  The team’s rule stays simple: **a red run stops the toy and calls an elf.**
 
   “And the elf who gets called,” Sandabütz says. “How is that elf supposed to know which kind of red it is?”
 
@@ -97,21 +105,28 @@ story: |
 
   Sandabütz isn’t finished. “I want to know exactly what turns it red. I don’t care for surprises, least of all on Christmas Eve.”
 
-  You tell him that this is the gate’s own threshold. Gemara defines the six results a check can have, and it leaves the response to whoever does the enforcing. The team could have drawn the line anywhere. They’ve taken Privateer’s line as it stands.
+  You tell him this is the gate’s own threshold. Gemara defines the six results a check can have, and leaves the response to whoever does the enforcing.
 
-  Amka turns one of Saturday’s printouts over and writes the rule on the back. `Failed`, `Needs Review` and `Unknown` stop the run for an elf. `Passed`, `Not Applicable` and `Not Run` go on.
+  The team could have drawn the line anywhere. They’ve taken Privateer’s line as it stands.
+
+  Amka turns one of Saturday’s printouts over and writes the rule on the back:
+
+  - `Failed`, `Needs Review` and `Unknown` stop the run for an elf.
+  - `Passed`, `Not Applicable` and `Not Run` go on.
 
   {% include "six-results-match-pairs.yaml" %}
 
-  The bear’s run, meanwhile, is still red. Its log names one requirement short of a pass, NP-RESP-02.02, and one result beside it: `Needs Review`.
+  The bear’s run is still red. Its log names one requirement short of a pass, NP-RESP-02.02, with the result `Needs Review`.
 
-  “Well, that one’s my question,” Pell says. On Thursday he was the second elf on Oda’s VEX statement: he read her reason, checked it against the font library’s source, and signed. Nothing about it has changed since. He approves the run.
+  “Well, that one’s my question,” Pell says.
 
-  The step turns green. Beside it, the run history now shows who answered the question and when, which Pell’s signature on a sheet of paper could never have told a pipeline.
+  On Thursday he was the second elf on Oda’s VEX statement. He read her reason, checked it against the font library’s source, and signed. Nothing has changed since. He approves the run.
+
+  The step turns green. The run history now shows who answered the question, and when. Pell’s signature on a sheet of paper could never have told a pipeline that.
 
   Sandabütz watches the screen for a long moment. “So what do I show Santa now, in place of the log you promised me?”
 
-  You tell him: an Evaluation Log for every check, and a pipeline run for every toy that says whether it went on, was held, or who let it through.
+  You tell him: an Evaluation Log for every check, and a pipeline run for every toy. The run says whether the toy went on, was held, or who let it through.
 
   He weighs that over the rim of his cup, and lets it stand.
 
@@ -119,4 +134,4 @@ story: |
 
   “How many are left?” Sandabütz asks.
 
-  “All of them,” Amka says, and sends her team off to rest until lunch.
+  “All of them,” Amka says. She sends her team off to rest until lunch.

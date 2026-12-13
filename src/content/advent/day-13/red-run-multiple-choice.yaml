@@ -5,7 +5,7 @@
 # The second toy is hypothetical on purpose: no named toy fails in the story.
 # Options render in file order, so the answer is not first.
 type: multiple-choice
-question: Suppose the plugin’s step goes red for two toys on the same morning. One has a finding that nobody has patched or answered. The other, like the bear, has a question only an elf can settle. Where does the elf who’s called look to tell them apart?
+question: "Two toys go red on the same morning. One has a finding nobody has patched or answered. The other, like the bear, has a question only an elf can settle. Where does the elf who’s called look to tell them apart?"
 options:
   - text: At the exit code of each Privateer run
     hint: The exit code only tells the pipeline to stop. It’s the same for both toys, which is why both steps are red.
