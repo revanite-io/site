@@ -6,7 +6,7 @@
 # Options render in file order, so the answer is not first.
 type: multiple-choice
 question: |
-  To see the plugin fail, Oda takes her VEX statement out of the record store and Pell runs it on the bear again. The plugin checks NP-VULN-01.02 in three steps:
+  The plugin checks NP-VULN-01.02 in three steps:
 
   1. Every finding has a patch or a VEX statement
   2. Every VEX statement names this toy and this version

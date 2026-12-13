@@ -62,15 +62,15 @@ story: |
 
   {% include "plugin-custom-parts-multiple-select.yaml" %}
 
-  "The catalogs we already had," Oda says, "and the orchestrator came with Privateer. So what did you write?"
+  "Fine," Oda says. "So what do these steps of yours actually ask?"
 
   Pell digs back into his pockets and comes up with a crumpled paper covered edge to edge in cramped handwriting. "Everything the plugin has to do for one toy. I wrote it down as I thought of it, so it's in no order at all."
 
   Oda reads down the sheet and frowns. "Well at least there's a pattern. Half of these fetch something, and the other half ask a question."
 
-  "So a step never goes fetching for itself," Sandabütz says. "Privateer lets us frontload data gathering whenever possible."
+  "So a step never goes fetching for itself?" Sandabütz asks.
 
-  "It makes the check authoring pretty simple," Pell says. "The controls are already written, the data's already gathered, so everything's already on the table for the check to run."
+  "Never," Pell says. "The loader gathers everything up front, once. The controls are already written and the data's already gathered, so a step only has to look at what's on the table."
 
   He passes the sheet to you. "Help me sort it out before I forget which is which."
 
