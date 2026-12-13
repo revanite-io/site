@@ -1,0 +1,21 @@
+# Follows plugin-parts-match-pairs.yaml: of the six parts, which did Pell write? Checked against
+# privateerproj/plugin-example (e94a8ce) and privateer-sdk (6dbb1f9): the plugin's author writes the loader,
+# the steps and the evaluation suite; the catalogs are embedded as written, the SDK brings the orchestrator,
+# and the config file is supplied by whoever runs the plugin, per target.
+# Options render in file order, so the right ones are not first.
+type: multiple-select
+question: Sandabütz wants to know which three parts Pell wrote overnight. Mark all three.
+options:
+  - text: The Control Catalog
+    hint: The elves wrote the catalogs on Tuesday and Thursday. Pell only had to embed them.
+  - text: The loader
+    answer: true
+  - text: The config file
+    hint: The config file names the bear and the catalogs to check it against. It’s a few lines, written by whoever runs the plugin, not part of the plugin itself.
+  - text: The steps
+    answer: true
+  - text: Privateer’s orchestrator
+    hint: It’s in the name. The orchestrator came with Privateer, and it’s the part that writes the Gemara log.
+  - text: The evaluation suite
+    answer: true
+correct: Pell wrote the loader, the steps and the suite. Everything he wrote gathers data or answers a question about it. He never wrote a line that produces Gemara, because the log comes out of the catalog and the steps.

@@ -54,11 +54,13 @@ story: |
 
   "Then what were you doing all night?"
 
-  Pell sinks back into his chair with a yawn. "Less than you'd think, but I had to make sure it works for everything. A plugin only has six parts, and I only had to write three of them last night."
-
-  Sandabütz raises an eyebrow over his tea. "Which three?"
+  Pell sinks back into his chair with a yawn. "Less than you'd think, but I had to make sure it works for everything. A plugin has six parts, and I only had to write three of them last night."
 
   {% include "plugin-parts-match-pairs.yaml" %}
+
+  Sandabütz raises an eyebrow over his tea. "Which three did you have to craft?"
+
+  {% include "plugin-custom-parts-multiple-select.yaml" %}
 
   "The catalogs we already had," Oda says, "and the orchestrator came with Privateer. So what did you write?"
 
