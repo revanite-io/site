@@ -103,20 +103,19 @@ in this directory, with Eddie's rulings of 2026-12-13 applied, then revised the 
 
 ---
 
-### Day 14 (Mon): Checks in the Repos (proposed)
-- More of the elves' backstory is revealed. That scene is Eddie's to write.
-- **The scare: the arithmetic.** Sunday ended on "All of them". Monday someone puts the numbers on the whiteboard: toys waiting, days until the sleigh (ten), and six elves at an hour a day each (Day 10's limit). It took thirteen days to clear one bear. At that pace Christmas doesn't happen. The numbers are Eddie's to set.
-- The backstory says what a missed Christmas costs the elves, so the scare lands on something the reader now knows.
-- Toys are piling up red at the gate, before Distribution, with findings that were already in the code weeks ago. Checking each toy at the gate can't be the whole answer, which is why the rest of the day exists.
-- The same plugin runs in the software repos, so the elf who wrote the code is the one who gets called.
-- The Control Catalog gets a `software-repos` applicability group. Toy-only requirements come back Not Applicable, which Day 13's rule already lets through.
-- The Distribution gate stays: the repo check comes earlier, not instead.
-- Exercises: where applicability lives, adding the group, which requirements apply before a toy exists, the head of a repo log, and a true/false on whether a passing repo skips the gate.
+### Day 14 (Mon): Each Component, Once
+- Santa wakes you and shows you the toys held back in a final assembly workshop. He explains his own bargain and the elves' small Christmas (reduced deliveries after the licensing incident).
+- Amka's arithmetic: 300,000 toys waiting, about a thousand kinds, a quarter of an hour each, and fifty-five elf-hours before the sleigh.
+- The quarter hour is an elf reading a finding, and the same components sit in many toys. Pell loads every bill of materials into one database.
+- The scanners are pointed at components: each is looked up once and its report kept. A report older than a day is looked up again.
+- Each toy still gets its own Evaluation Logs. Their evidence now cites the stored report by `source`: reference-id, coordinate and digest.
+- Exercises: the evidence item in the bear's log, what the tablet's log will hold for the same report, and a true/false on what a digest shows.
+- First published as "Checks in the Repos" (a `software-repos` applicability group). Eddie threw that out the same day; the repo check is gone from the series.
 
 ### Day 15 (Tue): The Registry Sweep (proposed)
 - The bear is the only toy that has been through the pipeline (Day 13). Every other finished toy is waiting for Distribution and has never been checked.
-- The master registry of bills of materials is introduced here. Until now it has appeared only in author comments, never in the story.
-- One sweep runs over the registry and gives every toy a log.
+- Day 14 loaded every bill of materials into a database and stored one report per component. Amka's open question from Day 14: how many different components, and how many with a finding.
+- One sweep runs over the database and gives every toy a log.
 - It may show how deep the scanners look into nested bills of materials (to be checked first).
 - The sweep ends with a count of red toys. That number is the answer to Day 13's "All of them", and it comes back on Days 18, 22 and 24.
 - Oda picks one red result and you trace it up: log, requirement, control, threat, risk, appetite.
@@ -127,8 +126,8 @@ in this directory, with Eddie's rulings of 2026-12-13 applied, then revised the 
 - Thousands of logs sit in a shared folder, and nobody can find the bear's. The team's own NP-REC-01.01 requires a searchable store.
 - Day 10 planned a daily check that every record can be found in the record store. The story has to say who was meant to run it.
 - Build or buy is a new scene for readers: the parked one was never published. The team **buys** a Gemara-native record store.
-- Evidence: small items go inline, large reports are referenced with a digest. Gemara makes the trail followable but doesn't read the evidence.
-- Exercises: the parked build-or-buy sort, inline versus source for a 4 MB report, writing one evidence item, a true/false on whether Gemara checks reports, and one evidence id shared by two assessments.
+- Evidence by source and digest, and that Gemara doesn't read it, were taught on Day 14. What is left here is inline `payload` for small items.
+- Exercises: the parked build-or-buy sort, inline versus source for a 4 MB report, and one evidence id shared by two assessments. (Writing an evidence item and the true/false on whether Gemara checks reports moved to Day 14.)
 
 ### Day 17 (Thu): The Weekly Review (proposed)
 - Amka unfolds Pell's sheet of hours. His all-nighter blew the hour-a-day limit.
@@ -138,7 +137,7 @@ in this directory, with Eddie's rulings of 2026-12-13 applied, then revised the 
 - Exercises: what the log's target is, filling in Amka's log, why it isn't Not Run, and what's the same and different from a plugin log (this last one is optional).
 
 ### Day 18 (Fri): Policy 1.1 and After the Sleigh (proposed)
-- Amka's two pencilled notes go in: both scanners named as executors, and the gate becomes Automated. The repo check is added too.
+- Amka's two pencilled notes go in: both scanners named as executors, and the gate becomes Automated.
 - Naming executors shows that the intake check (NP-INTAKE-02.01, Automated and daily since Day 10) has none. The team sees it and leaves it for after Christmas. This sets up Day 22's gap in plain sight.
 - The Day 10 policy never carried a `version`. The revision adds one, and the team has to say what last week's logs answer to (needs Eddie's ruling, see below).
 - Day 5's draft monitoring policy has to be real by the 25th, so it is finished in the same sitting.

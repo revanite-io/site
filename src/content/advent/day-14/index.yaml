@@ -1,28 +1,32 @@
 # Opening scene by Eddie; the rest written by Claude in Eddie's style (2026-12-14).
 #
-# Goal: the same Control Catalog is checked earlier, in the software repos, and applicability groups say
-# which requirements apply there.
+# Goal: each component is looked up once and its report kept in a bill of materials database; every toy's
+# Evaluation Log cites that stored report as evidence, by source and digest.
+#
+# Rewritten in place the day it went live (Eddie, 2026-12-14). The first cut, "Checks in the Repos", added a
+# `software-repos` applicability group so the plugin could run in the toy software repos. Eddie threw it out:
+# a repo's dependency list and a toy's bill of materials are the same thing to a scanner, so the second group
+# split nothing real, and repo checks did nothing for the 300,000 on the whiteboard. Don't bring it back.
 #
 # Rulings (Eddie, 2026-12-14):
 # - The scare is arithmetic only: Amka opens the SD-building scene with how many toys are waiting for their
-#   go/no-go judgment. Santa's pile is that unchecked backlog; Day 15's registry sweep checks it. No new toys
-#   run red at the gate today.
+#   go/no-go judgment. Santa's pile is that unchecked backlog; Day 15's sweep checks it. No new toys
+#   run red at the gate today (the tablet's run is tomorrow's).
 # - Lily's lost year (Day 9) came from reduced deliveries after the licensing incident in the series intro.
 #   Fewer deliveries meant elves got back less energy; a full cancellation would be worse.
 # - Amka's count: 300,000 toys waiting, about a thousand different kinds (the rest are copies).
 # - The elf with the tray is atmosphere only.
-# - Three exercises. Repos take NP-VULN-01.01, .02 and .03; only NP-INV-01.01 waits for the release.
+# - The Gemara lesson is shared evidence (pulled forward from the plan's Day 16). Recursion into components
+#   that have a bill of materials of their own is Day 15's.
 #
-# Checked against privateer-sdk (6dbb1f9) and the go-gemara it pins (v0.12.0, control_evaluation.go Evaluate):
-# a requirement whose applicability matches none of the run's groups is not run; it is recorded as Not Applicable
-# with the message "Not applicable: requirement applies to [..], evaluation requested [..]", and Not Applicable
-# never lowers a Passed result (enums.go UpdateAggregateResult).
-#
-# Model (Eddie, 2026-12-14): toys run software, and neither it nor its dependencies may carry a known
-# vulnerability. The repo is the easiest place for the first check of North Pole software; what matters is the
-# release artifact and its bill of materials, which the Distribution gate still checks.
+# Claude's reading, not a ruling: Amka's quarter of an hour per toy is an elf reading what the scanners found
+# (Day 11: the scanners take seconds; Day 10: Pell spent a quarter of an hour on the font library).
+# Made up, change freely: that every kind of toy has a bill of materials in the record store, that the story
+# tablet carries the font library, and that a report older than a day is looked up again. No count of
+# components is given, so Day 15's sweep can set it.
+# VEX statements stay per toy (Oda's is about the bear); only the lookup and its report are shared.
 
-title: "December 14: Checks in the Repos"
+title: "December 14: Each Component, Once"
 description: "Santa wakes you early on Monday and takes you to see the toys piling up at the gate."
 date: 2026-12-14
 draft: false
@@ -101,22 +105,46 @@ story: |
   You think back to Santa on the ice this morning, warning you that the elves might try to cut corners.
   {% endif %}
 
-  "That font library sat in the bear's repo for weeks before anyone looked," Pell says. "Run the plugin there, every time someone changes a dependency, and we fix things before they're built into a toy."
+  "Where does the quarter of an hour go?" you ask. "The scanners finish in seconds."
 
-  "Every requirement would come back `Not Applicable`," Oda says. "They all apply to `digital-toys`, and a repo isn't a toy."
+  "Into an elf," Oda says. "A scanner finds something, the run goes red, and somebody has to read what it found. Pell spent a quarter of an hour in my font library on Thursday."
 
-  So the catalog needs a second applicability group. Groups are declared once, in the catalog's metadata, and each requirement lists the ids of the groups it applies to. The team goes through the four requirements: the three vulnerability checks work just as well on a repo's list of dependencies, but the bill of materials describes a finished release, so it waits.
+  "It isn't only your font library," Pell says. "Anything with a screen has to draw letters. The story tablet has one. How many of the thousand carry it?"
 
-  {% include "software-repos-fill-in-the-blank.yaml" %}
+  Nobody knows. Every kind of toy has a bill of materials in the record store, but the record store is still a shared folder, and nobody can ask a folder which toys carry a component.
 
-  Pell points the plugin at the bear's repo, at the commit release 3.2.0 was built from. He hands it the repo's list of dependencies in place of the bill of materials, and asks for `software-repos` in the config. Oda's VEX statement for the font library comes along, as it did for the toy.
+  So Pell builds something they can ask. By lunch, every bill of materials is loaded into one database, with a row for each component of each toy. He asks it for the font library, and the list of toys runs off the bottom of his screen.
 
-  {% include "repo-log-fill-in-the-blank.yaml" %}
+  "Then we've been pointing the scanners at the wrong thing," Amka says. "Point them at the components. Look each one up once, and keep the report next to it."
 
-  "So once a toy's repos are green," Pell says, "it can go straight out to Distribution."
+  Pell changes the plugin's loader to do that. For each component on a toy's bill of materials, it looks in the database first. If a report is there, the loader takes it. If there isn't one, it runs the scanners on that one component and files what they say.
 
-  {% include "repo-skips-gate-true-false.yaml" %}
+  "A report from last week doesn't know about a vulnerability published this morning," Oda says.
 
-  "The repo is where we look first, because it's the easiest place to fix things," Amka says. "But the toy is what goes down the chimney. The release still gets its own run before it leaves."
+  "Every report is filed with the time it was collected," Pell says. "Anything older than a day gets looked up again."
 
-  She taps the circle on the board. "And none of this helps those. Every one of them is already built, and not one of them has been checked."
+  Each toy still gets its own Evaluation Logs. What changes is the evidence under each result. On Saturday the bear's log pointed at two reports made for the bear. Now each evidence item points at a report that belongs to no toy. Its `source` names the database, gives the report's place in it, and carries a digest, which is a fingerprint of the file's contents.
+
+  Pell runs the bear again and opens its log.
+
+  {% include "shared-report-fill-in-the-blank.yaml" %}
+
+  "Tomorrow the tablet gets its turn," Pell says. "Same font library, same version. The loader will find the reports waiting and run nothing."
+
+  "Whether the tablet is affected is still the tablet's question," Oda says. "My statement is about the bear."
+
+  {% include "tablet-log-multiple-choice.yaml" %}
+
+  Pell leans back in his chair. "And the digest proves the report is right."
+
+  {% include "digest-proves-true-false.yaml" %}
+
+  "It proves the report is the same one," Oda says. "If somebody edits that file next week, the digest in the bear's log stops matching, and whoever opens it knows. What the report says is still ours to read."
+
+  Amka goes back to the whiteboard and writes a question mark under the 300,000.
+
+  "A thousand kinds of toy," she says. "How many different components? And how many of those come back with a finding? That's how many quarter hours we owe."
+
+  "The database can count the components tonight," Pell says. "The findings take a run over all of it."
+
+  "Tomorrow, then," Amka says.

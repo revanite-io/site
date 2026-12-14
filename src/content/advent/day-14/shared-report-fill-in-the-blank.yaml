@@ -1,0 +1,56 @@
+# The bear's log against north-pole-controls after Pell's loader change, cut down to one evidence item on
+# NP-VULN-01.01. Teaches how a log cites evidence that lives elsewhere: `source.reference-id` names a source
+# declared in the log's metadata, `coordinate` says where in it, `digest` says which bytes, and `collected-at`
+# says when the report was gathered (here, before the run started).
+# Filled in, with the elisions restored from Day 12's log, it passes `cue vet -c -d '#EvaluationLog'` against
+# Gemara main (879a71c, 2026-12-14); with `talking-bear` as the reference-id it fails (source not declared).
+# Not checked against the published v1.6.0, so it stays out of `vet=` blocks.
+# Made up, change freely: the database's id, title and version, the font library's version, the report path,
+# the times and the digest. The catalog is still 1.1.0.
+type: fill-in-the-blank
+layout: code
+text: |
+  metadata:
+    id: talking-bear_north-pole-controls
+    type: EvaluationLog
+    # ... gemara-version, description, author ...
+    mapping-references:
+      - id: north-pole-controls
+        title: North Pole Control Catalog
+        version: 1.1.0
+      - id: bom-database
+        title: Bill of Materials Database
+        version: 0.1.0
+  target:
+    id: talking-bear
+    name: Talking Bear
+    type: Software
+    version: 3.2.0
+  result: Passed
+  evaluations:
+    - name: No known exploitable vulnerabilities at Distribution
+      # ... result, message, control ...
+      assessment-logs:
+        - requirement:
+            reference-id: north-pole-controls
+            entry-id: NP-VULN-01.01
+          result: Passed
+          # ... description, message, applicability, steps ...
+          start: 2026-12-14T10:15:02Z
+          end: 2026-12-14T10:15:02Z
+          {evidence}:
+            - id: trivy-font-library
+              type: scanner-report
+              {collected-at}: 2026-12-14T09:41:07Z
+              {source}:
+                reference-id: {bom-database}
+                coordinate: components/font-library/2.4.1/trivy.json
+                {digest}: sha256:b0230dbed0e1bdba275717e49689d011c818ba8081eea1cd9bc843149d913152
+            # ... 23 more items, one for each scanner and each of the bear’s 12 components ...
+decoys:
+  steps: The steps are the functions Pell wrote. This list holds what those functions looked at.
+  start: That’s already in the log, and it says when this assessment began. The report was gathered half an hour earlier, and the item has its own field for that.
+  payload: A payload carries the evidence itself, inside the log. This report stays in the database, and the item only says where to find it.
+  talking-bear: The report isn’t the bear’s any more. A source’s `reference-id` has to name one of the references declared at the top of the log.
+correct: The bear’s log now rests on a report that was gathered half an hour before the run and belongs to no toy. The item says where the report lives and exactly which bytes the plugin read, and its `reference-id` works because the database is declared at the top of the log.
+hint: Some words are in the wrong blanks. An evidence item says when it was gathered and where it came from. Where it came from has to be one of the references in the log’s metadata, and the long `sha256` value is a fingerprint of the file.

@@ -38,6 +38,9 @@ Enforcement Log (Day 13 ruled it out). None of them serves the Christmas Eve aud
 
 ## Day 14 (Mon): checks in the repos
 
+**Superseded 2026-12-14.** Eddie threw this day out after it went live; see `calendar.md` and the notes in
+`day-14/index.yaml`. Don't build on the repo check or the `software-repos` group.
+
 **Goal:** the same Control Catalog is checked earlier, in the software repos, and applicability groups
 say which requirements apply there.
 

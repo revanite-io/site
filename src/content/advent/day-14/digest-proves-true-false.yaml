@@ -1,0 +1,7 @@
+# Gemara treats evidence as opaque (evidence.cue, Gemara main 879a71c): a digest "says what the content was
+# when cited", and nothing in the schema reads the report.
+type: true-false
+statement: The digest in an evidence item shows that what the scanner’s report says is correct.
+answer: false
+correct: Gemara never reads the evidence. The digest shows only that the file a reader opens is, byte for byte, the one the plugin read. What the report says is still for an elf to read and judge.
+hint: A digest is worked out from the bytes of the file, whatever they say. Would a report with a mistake in it have no digest?

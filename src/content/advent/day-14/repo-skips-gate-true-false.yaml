@@ -1,7 +1,0 @@
-# The repo check comes earlier, not instead: the policy's plan still checks every toy before Distribution, and
-# only the release has the bill of materials NP-INV-01.01 asks for.
-type: true-false
-statement: Once a toy’s repos pass, the toy can skip the Distribution gate.
-answer: false
-correct: The repo is the easiest place to catch a vulnerable dependency, but the toy is what gets delivered. The policy still checks every toy before Distribution, and only the finished release has a bill of materials to record.
-hint: Look back at the requirement that came back Not Applicable. When could anyone check it?
