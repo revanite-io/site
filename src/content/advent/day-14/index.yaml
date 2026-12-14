@@ -107,7 +107,7 @@ story: |
 
   "Then we drop the hour limit until Christmas," Pell finally offers. "We can all sleep in January."
 
-  "No." Amka doesn't even turn around from the board. "That limit is in the policy because tired elves cut corners. We'd be checking toys with the same mistakes we're trying to catch."
+  "No." Amka doesn't even turn around from the board. "That limit is in the policy because we have other obligations, and tired elves cut corners. We'd be checking toys with the same mistakes we're trying to catch."
 
   {% if santa-walk-choice %}
   You think back to Santa on the ice this morning, warning you that the elves might try to cut corners.
