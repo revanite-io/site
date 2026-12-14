@@ -113,11 +113,17 @@ story: |
   You think back to Santa on the ice this morning, warning you that the elves might try to cut corners.
   {% endif %}
 
-  Pell sinks back into his chair and stares at the thousand for a long moment. "They aren't a thousand different programs, though," he says slowly. "Every one of those toys runs software from our own repos, and most of them share the same handful of libraries. I'd bet the bear's font library is in a hundred of them."
+  Pell sinks back into his chair. Nobody offers anything else.
 
-  "So?" Oda asks.
+  "It's worse than that," Oda says after a while. "The lines haven't stopped. Whatever comes off them tomorrow goes onto the same pile, and it'll be just as unchecked as the rest."
 
-  "So a vulnerable library in a toy was sitting in one of our repos' dependency lists for weeks before the toy was ever built." Pell gets up and takes the marker from Amka. "If we run the plugin in the repos every time an elf changes a dependency, we fix it once there, and it's fixed in every toy built from that repo. And the elf who gets called is the one who added the library, while they still remember why they chose it."
+  Amka looks at her sum, then draws a line under it. "Then that comes first. We can't dig our way out of a hole that's still getting deeper." She turns around. "Why does every toy reach the gate without anyone having looked inside it?"
+
+  "Because the gate is the first place we look," Pell says. He's sitting up again. "Take the bear. That font library was in its repo's dependency list for weeks, and nobody ran anything against it until the bear was finished and packed."
+
+  "So we look in the repos," Oda says slowly.
+
+  "Every time an elf changes a dependency." Pell gets up and takes the marker from Amka. "Every toy runs software from our own repos. If the plugin runs there, a vulnerable library gets fixed once, and it's fixed in every toy built from that repo afterwards. And the elf who gets called is the one who added the library, while they still remember why they chose it."
 
   Oda frowns. "Our catalog is written for toys, though. Every requirement in it starts with the toy, and there's no toy in a repo yet."
 
