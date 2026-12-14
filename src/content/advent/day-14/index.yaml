@@ -113,27 +113,39 @@ story: |
   You think back to Santa on the ice this morning, warning you that the elves might try to cut corners.
   {% endif %}
 
-  Pell sinks back into his chair.
+  Pell sinks back into his chair. "That font library sat in the bear's repo for weeks," he mutters. "Nobody looked at it until the bear was packed."
 
-  "I don't have an answer for the pile," Amka says, still facing the board. "Not yet. But I know how it got there. The gate is the first place anyone looks inside a toy."
+  "Nobody had a plugin to look with," Oda says.
 
-  "Take the bear," Pell says. "That font library was in its repo's dependency list for weeks before the bear was ever built. If the plugin ran in the repos every time an elf changed a dependency, we'd fix a library once there, and it would be fixed in every toy built from that repo afterwards." He gets up and takes the marker from Amka. "And the elf who gets called is the one who added the library, while they still remember why they chose it."
+  Amka turns around. "We do now. Could it run in the repos?"
 
-  Oda frowns. "The plugin only runs what the catalog says applies, though. Every requirement in it is marked for digital toys."
+  "The pipeline already builds from them." Pell is sitting up. "Add a step that runs the plugin whenever someone changes a dependency. Fix a library there, and every toy built from that repo gets the fix."
 
-  She's right, and Gemara already has a place for exactly this. You remind them of the applicability groups from last Tuesday. A Control Catalog lists the kinds of target it can be checked against in its metadata, and each requirement lists which of those groups it applies to. Right now the North Pole Control Catalog only has one group, `digital-toys`, and every requirement names it. If the team adds a second group for the repos, each requirement can say whether it applies there too.
+  "Then every requirement comes back `Not Applicable`," Oda says. "They all apply to digital toys, and a repo isn't one. The run goes green without checking anything."
 
-  The elves go through the four requirements one at a time.
+  "So the catalog gets a second group."
 
-  "Looking up every component in a vulnerability database," Pell reads. "A repo lists its components, so that works."
+  You pull the catalog up on the big screen. Applicability groups are declared once, in the catalog's metadata, and each requirement lists the ids of the groups it applies to. Right now there is only one, `digital-toys`. A second group for the repos lets each requirement say whether it applies there too.
 
-  "No known vulnerabilities, unless a VEX statement says the toy isn't affected." Oda taps the line. "That's the one we actually care about. Whatever is in the repo ends up in every toy built from it, so we'd rather catch it there."
+  Amka reads the four requirements aloud, and the team rules on each.
 
-  "Recording every vulnerability we find," Amka says. "That works too."
+  "Look up every component in a vulnerability database."
 
-  "And the toy's bill of materials," Pell adds. "That lists everything that went into the finished release, from every repo it uses and every part we bought. It doesn't exist until the toy does."
+  "A repo has a dependency list," Pell says. "Yes."
 
-  That makes three requirements for the repos, and one that waits for the release. Pell sits back down and writes the new group into the catalog.
+  "No known vulnerabilities, unless a VEX statement says the toy isn't affected."
+
+  "Yes," Oda says. "That's the one we're there for."
+
+  "Record every vulnerability found."
+
+  "Yes."
+
+  "A bill of materials for the toy."
+
+  Pell shakes his head. "That lists the finished release. There's no release yet."
+
+  Three for the repos, one that waits. Pell takes the keyboard and writes the new group into the catalog.
 
   {% include "software-repos-fill-in-the-blank.yaml" %}
 
