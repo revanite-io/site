@@ -119,9 +119,9 @@ story: |
 
   "Take the bear," Pell says. "That font library was in its repo's dependency list for weeks before the bear was ever built. If the plugin ran in the repos every time an elf changed a dependency, we'd fix a library once there, and it would be fixed in every toy built from that repo afterwards." He gets up and takes the marker from Amka. "And the elf who gets called is the one who added the library, while they still remember why they chose it."
 
-  Oda frowns. "Our catalog is written for toys, though. Every requirement in it starts with the toy, and there's no toy in a repo yet."
+  Oda frowns. "The plugin only runs what the catalog says applies, though. Every requirement in it is marked for digital toys."
 
-  She's right that the catalog needs to say so, and Gemara already has a place for exactly this. You remind them of the applicability groups from last Tuesday. A Control Catalog lists the kinds of target it can be checked against in its metadata, and each requirement lists which of those groups it applies to. Right now the North Pole Control Catalog only has one group, `digital-toys`, and every requirement names it. If the team adds a second group for the repos, each requirement can say whether it applies there too.
+  She's right, and Gemara already has a place for exactly this. You remind them of the applicability groups from last Tuesday. A Control Catalog lists the kinds of target it can be checked against in its metadata, and each requirement lists which of those groups it applies to. Right now the North Pole Control Catalog only has one group, `digital-toys`, and every requirement names it. If the team adds a second group for the repos, each requirement can say whether it applies there too.
 
   The elves go through the four requirements one at a time.
 
