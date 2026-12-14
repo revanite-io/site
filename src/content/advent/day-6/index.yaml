@@ -12,7 +12,7 @@ story: |
 
   Sandabütz looks at you over his spiced tea. “Our policy says patch *every* vulnerability. Every one. Five elves. Is that what the law asks for?”
 
-  You tell him the CRA asks for something narrower. Annex I, Part I(2)(a) says that, on the basis of the cybersecurity risk assessment, a product must be made available on the market “without known exploitable vulnerabilities.” Exploitable means it can be used against *this* toy: the broken code is in the toy and something can reach it. A vulnerability in code the toy never runs can’t be exploited there, and the way to say so is a VEX statement, a short signed note that this product is not affected by that vulnerability.
+  You tell him the CRA asks for something narrower. Annex I, Part I(2)(a) says that, on the basis of the cybersecurity risk assessment, a product must be made available on the market “without known exploitable vulnerabilities.” Exploitable means it can be used against *this* toy: the broken code is in the toy and something can reach it. A vulnerability in code the toy never runs can’t be exploited there, and the way to say so is a VEX statement, a short note on whether a vulnerability can be exploited in this product. It can say the product is affected and what to do about it, or that it is not affected and why.
 
   So the gate gets narrower, not weaker. Every finding is still recorded. A toy with a known vulnerability stays back until it’s patched, or until a VEX statement shows it isn’t affected.
 
