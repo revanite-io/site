@@ -1,0 +1,162 @@
+# Opening scene by Eddie; the rest written by Claude in Eddie's style (2026-12-14).
+#
+# Goal: the same Control Catalog is checked earlier, in the software repos, and applicability groups say
+# which requirements apply there.
+#
+# Rulings (Eddie, 2026-12-14):
+# - The scare is arithmetic only: Amka opens the SD-building scene with how many toys are waiting for their
+#   go/no-go judgment. Santa's pile is that unchecked backlog; Day 15's registry sweep checks it. No new toys
+#   run red at the gate today.
+# - Lily's lost year (Day 9) came from reduced deliveries after the licensing incident in the series intro.
+#   Fewer deliveries meant elves got back less energy; a full cancellation would be worse.
+# - Amka's count: 300,000 toys waiting, about a thousand different kinds (the rest are copies).
+# - The elf with the tray is atmosphere only.
+# - Three exercises. Repos take NP-VULN-01.01, .02 and .03; only NP-INV-01.01 waits for the release.
+#
+# Checked against privateer-sdk (6dbb1f9) and the go-gemara it pins (v0.12.0, control_evaluation.go Evaluate):
+# a requirement whose applicability matches none of the run's groups is not run; it is recorded as Not Applicable
+# with the message "Not applicable: requirement applies to [..], evaluation requested [..]", and Not Applicable
+# never lowers a Passed result (enums.go UpdateAggregateResult).
+#
+# Model (Eddie, 2026-12-14): toys run software, and neither it nor its dependencies may carry a known
+# vulnerability. The repo is the easiest place for the first check of North Pole software; what matters is the
+# release artifact and its bill of materials, which the Distribution gate still checks.
+
+title: "December 14: Checks in the Repos"
+description: "Santa wakes you early on Monday and takes you to see the toys piling up at the gate."
+date: 2026-12-14
+draft: false
+authors: [eddie]
+tags: [gemara]
+image: /images/advent-of-gemara-og-v2.png
+
+story: |
+  You're awoken on Monday by a hard knock on the door, jarring you from the lackadaisical routine of the past two weeks.
+
+  As soon as you open the door, you're welcomed by the large red-suited frame of Santa.
+
+  "Let's take a walk." His deep voice and bearded face betray nothing.
+
+  {% include "santa-walk-choice.yaml" %}
+
+  {% if santa-walk-choice %}
+
+  His voice could be stern, or it could be friendly, but you're hesitant to refuse.
+
+  There is no breakfast waiting outside your door, and there is no movement in the lodge aside from the large man walking ahead of you.
+
+  You exit the building where you've spent nearly all of your time, and follow Santa across the ice in a direction you haven't gone before. The cabins all have similar whimsical facades, though you know their interiors are fit for purpose.
+
+  "Look in that window," Santa points to a large building.
+
+  The window is only the tip of the iceberg that makes up this building, though. Through it, you see a sharp drop downward into a toy-crafting space.
+
+  "This is one of many final assembly workshops," Santa explains. "We can run a few factory lines simultaneously in each building using a small crew of elves to cover tens of thousands of assemblies."
+
+  Sure enough, you see that much of the building contains machines and conveyor belts. Along the far side, you see piles of crates stacked three stories high — nearly to the window level where you now stand.
+
+  "Of course," Santa says as an aside, "we used to do this all by hand. But humans spawn exponentially faster than elves. So we've increased our production capacity through automation."
+
+  You nod as he speaks, not yet sure where he's headed with the conversation.
+
+  "You see that tower of toys stacked against the wall?" he asks.
+
+  You nod again.
+
+  "Those are the toys that have been held back by the SD team. Every workshop has a pile just like it. We're falling behind while waiting on you and the devs to figure out what we're allowed to ship."
+
+  "I ordered the halt so that I can protect my own life. The elves aren't going to like it, though." Santa shakes his head, as if pitying the small creatures. "I have to hold back all of the toys to protect my relationship with the law. My magic comes from a deep well and an agreement that gives me an extra day of life for every day that I help humanity. I was living one day at a time for hundreds of years, until something went awry. I planned all day for an evening surprise, but it got delayed until the following morning. When I woke that next day, I learned that good-faith planning to help is as good as helping in the eyes of the ancient magic."
+
+  "The elves have an arrangement much like mine, you know. Theirs was tested back during your industrial revolution, when I got a little carried away and made so many toys that the human toymakers nearly went under. Their countries came close to blows over it, and until the licences were sorted out I could only make a fraction of what the children asked for. Fewer gifts meant less planning for the elves, and less of the energy they live on. Some of them still call it the year they missed Christmas, though really it was only a small one. A Christmas with no deliveries at all would be far worse, for them and for me."
+
+  "So I think I can botch parts of my deliveries if needed. I'm willing to take that risk. I've never had a run-in with law enforcement, though. I'm terrified that it'll break the ancient contract if I'm at odds with a government that represents the people I'm sworn to serve."
+
+  Santa hums to himself for a moment, as you watch the elves and machines bustle on the factory floor far below.
+
+  He follows your gaze. "The elves don't always understand. They only know the pain of a failed Christmas, long ago. They may try to push things, to cut corners. They may, in their rush, do something that hurts all of us."
+
+  Then he turns and stares hard into your eyes. "Don't let them make a mistake. Get me that audit, and they'll get their complete delivery. But for everyone's sake, make sure it's right."
+
+  Santa turns and walks away. Neither of you speaks as you follow him back to the cabin. When you arrive at the bottom step to the entrance, he _poofs_ into a stream of sparkles. His voice carries through the air as the sparkles fly away, "I'm counting on you."
+
+  You walk toward your room, and see an elf you've never seen before. They glance up with an expression of surprise, then shuffle quickly past you. Behind them is the tray of food that has awaited you every weekday.
+
+  {% else %}
+
+  You try to shake the sleep that fogs your head.
+
+  You don't really process the gravity of Santa's request, but perhaps it was nothing. Because without another word he _poofs_ into a stream of sparkles and flies off down the hall.
+
+  Bewildered, you go back to sleep until you hear the familiar rustle of dishes outside your door. You open the door to find the tray of warm food waiting.
+
+  {% endif %}
+
+  You eat quickly, then make your way down to the SD building, where the elves are already gathered around the whiteboard. Nobody has touched the cookies yet, which is never a good sign.
+
+  Amka has written a single number in the middle of the board, and circled it twice: 300,000.
+
+  "Toys waiting for a go or a no-go," she says, tapping the circle with her marker. "Finished, packed, and stacked against the wall of every workshop at the Pole."
+
+  "Most of those are copies, though," Pell says. "There can't be more than a thousand different kinds."
+
+  "A thousand, then." Amka writes it under the first number. "The bear's VEX statement took Pell a quarter of an hour to check. Not every toy will need that much of an elf, but we don't know which ones will, because we haven't checked any of them yet."
+
+  She works out the sum underneath while everyone watches. A thousand kinds of toy at a quarter of an hour each comes to two hundred and fifty hours. Beside it she writes what the team actually has: five elves, an hour a day each, and eleven days until the sleigh leaves. Fifty-five hours.
+
+  Nobody says anything for a while.
+
+  "Then we drop the hour limit until Christmas," Pell finally offers. "We can all sleep in January."
+
+  "No." Amka doesn't even turn around from the board. "That limit is in the policy because tired elves cut corners. We'd be checking toys with the same mistakes we're trying to catch."
+
+  {% if santa-walk-choice %}
+  You think back to Santa on the ice this morning, warning you that the elves might try to cut corners.
+  {% endif %}
+
+  Pell sinks back into his chair and stares at the thousand for a long moment. "They aren't a thousand different programs, though," he says slowly. "Every one of those toys runs software from our own repos, and most of them share the same handful of libraries. I'd bet the bear's font library is in a hundred of them."
+
+  "So?" Oda asks.
+
+  "So a vulnerable library in a toy was sitting in one of our repos' dependency lists for weeks before the toy was ever built." Pell gets up and takes the marker from Amka. "If we run the plugin in the repos every time an elf changes a dependency, we fix it once there, and it's fixed in every toy built from that repo. And the elf who gets called is the one who added the library, while they still remember why they chose it."
+
+  Oda frowns. "Our catalog is written for toys, though. Every requirement in it starts with the toy, and there's no toy in a repo yet."
+
+  She's right that the catalog needs to say so, and Gemara already has a place for exactly this. You remind them of the applicability groups from last Tuesday. A Control Catalog lists the kinds of target it can be checked against in its metadata, and each requirement lists which of those groups it applies to. Right now the North Pole Control Catalog only has one group, `digital-toys`, and every requirement names it. If the team adds a second group for the repos, each requirement can say whether it applies there too.
+
+  The elves go through the four requirements one at a time.
+
+  "Looking up every component in a vulnerability database," Pell reads. "A repo lists its components, so that works."
+
+  "No known vulnerabilities, unless a VEX statement says the toy isn't affected." Oda taps the line. "That's the one we actually care about. Whatever is in the repo ends up in every toy built from it, so we'd rather catch it there."
+
+  "Recording every vulnerability we find," Amka says. "That works too."
+
+  "And the toy's bill of materials," Pell adds. "That lists everything that went into the finished release, from every repo it uses and every part we bought. It doesn't exist until the toy does."
+
+  That makes three requirements for the repos, and one that waits for the release. Pell sits back down and writes the new group into the catalog.
+
+  {% include "software-repos-fill-in-the-blank.yaml" %}
+
+  To try it out, Pell points the plugin at the bear's own repo, at the commit release 3.2.0 was built from. In place of the finished toy's bill of materials, he hands it the repo's list of dependencies, and in the config he asks for `software-repos` in place of `digital-toys`. Oda's VEX statement for the font library names that release, so it comes along with it, the same as it did for the toy.
+
+  The run is over before Amka has finished wiping the board. Pell turns his screen around so everyone can see the top of the new Evaluation Log.
+
+  {% include "repo-log-fill-in-the-blank.yaml" %}
+
+  The bill of materials comes back `Not Applicable`, with a message saying the requirement applies to `digital-toys` and the run asked for `software-repos`. Nothing was wrong, and nothing was skipped by accident. The catalog said that requirement isn't for repos, and Privateer listened. Since Sunday's rule lets `Not Applicable` go on, the run stays green.
+
+  Pell looks very pleased with himself. "So once a toy's repos are green, the toy can go straight out to Distribution. No more pile."
+
+  Amka is already shaking her head before he finishes.
+
+  {% include "repo-skips-gate-true-false.yaml" %}
+
+  "The repo is where we look first, because it's the easiest place to fix things," she says. "But the toy is what goes down the chimney. The release still needs its own run, with its own bill of materials, before it leaves."
+
+  Pell doesn't argue. Even he can see that the gate gets a lot quieter when most of its problems were fixed weeks earlier.
+
+  Amka steps back from the whiteboard and looks at the circle in the middle of it for a long moment.
+
+  "This helps with everything we build from today," she says. "But it doesn't do a thing for those." She taps the 300,000. "Every one of them is already built, and not one of them has been checked."
+
+  Nobody has an answer for that yet. Pell finally reaches for a cookie, and the rest of the team follows.
