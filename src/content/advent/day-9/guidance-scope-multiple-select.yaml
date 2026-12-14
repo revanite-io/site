@@ -5,7 +5,7 @@ type: multiple-select
 question: There are 16 days left before Christmas. Which of these proposed guidelines can come out of the elves’ Guidance Catalog until then?
 options:
   - text: Scan every component for malware
-    hint: Malware in a toy is the one failure nobody could explain to Santa, and the scanner already does it.
+    hint: Malware in a toy is the one failure nobody could explain to Santa. It stays.
   - text: Check each maintainer’s account age and track record
     answer: true
   - text: Check every component against a public vulnerability database

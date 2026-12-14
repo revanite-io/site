@@ -13,7 +13,7 @@ story: |
   {% include "walk-choice.yaml" %}
 
   {% if walk-choice %}
-  In spite of the bone-chilling cold and biting wind, you'd like a change of scenery after 9 days in the same building. You ask Lily whether you could be permitted to take a walk outside.
+  In spite of the bone-chilling cold and biting wind, you'd like a change of scenery after nine days between the same two buildings. You ask Lily whether you could be permitted to take a walk outside.
 
   "Oh, um..." Lily squints her left eye and looks up at the ceiling without lifting her chin, in an exaggerated sign of thought.
   
@@ -169,7 +169,7 @@ story: |
 
   {% include "capability-catalog-fill-in-the-blank.yaml" %}
 
-  Pell whispers in her ear. "Yes, the tutorials say to do a Threat Catalog after that. The biggest thing I can think of is that we don't want to waste time and energy anywhere."
+  Pell leans over and says something to Amka, and she nods. "Yes, the tutorials say to do a Threat Catalog after that," she says. "The biggest thing I can think of is that we don't want to waste time and energy anywhere."
 
   {% include "capability-threats-match-pairs.yaml" %}
 

@@ -1,0 +1,18 @@
+# Teaches that the Evaluation Log, not the tool's exit code, carries the result a person acts on.
+# Checked against privateer-sdk (6dbb1f9): Failed, Needs Review and Unknown all give the same non-zero exit
+# code (pluginkit/exitcode.go, ExitCodeFor). A toy with an unanswered finding fails NP-VULN-01.02, and Failed
+# outranks everything in the aggregate (Day 12's log-result note), so its top-level result is Failed.
+# The second toy is hypothetical on purpose: no named toy fails in the story.
+# Options render in file order, so the answer is not first.
+type: multiple-choice
+question: "Two toys go red on the same morning. One has a finding nobody has patched or answered. The other, like the bear, has a question only an elf can settle. Where does the elf who’s called look to tell them apart?"
+options:
+  - text: At the exit code of each Privateer run
+    hint: The exit code only tells the pipeline to stop. It’s the same for both toys, which is why both steps are red.
+  - text: At the scanners’ reports for each toy
+    hint: A scanner’s report lists the vulnerabilities it found. Judging them against a requirement is the plugin’s job, and the plugin writes its answer somewhere else.
+  - text: At the `result` at the top of each toy’s Evaluation Log
+    answer: true
+  - text: At `steps-executed` in each log
+    hint: That number says how far a check got through its steps. It doesn’t say what the check found.
+correct: The first toy’s log says `Failed` at the top, and the second says `Needs Review`. The exit code told the pipeline to stop, but only the log says why. Further down, each log names the requirement that came up short.

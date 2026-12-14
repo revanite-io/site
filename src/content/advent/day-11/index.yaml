@@ -86,8 +86,6 @@ story: |
 
   Amka has been listening from behind the two of them. "We keep both scanners. They draw on different databases, so one may see what the other misses."
 
-  The policy is already framed on the wall, so Amka only pencils a note for its next revision: a second required evaluation method for the lookup, with each method naming its scanner as the executor.
-
   "Two scanners can mean more findings to answer," Pell says, with a sideways glance at Oda.
 
   Oda shrugs. She doesn't disagree.
@@ -101,7 +99,9 @@ story: |
   
   {% endif %}
 
-  Amka walks back over to the framed scrolls. "Then let's go down the policy one requirement at a time, and ask what each one checks."
+  Amka walks back over to the framed scrolls. The policy is already locked, so she only pencils a note for its next revision: a second required evaluation method for the lookup, with each method naming its scanner as the executor.
+
+  "Then let's go down the policy one requirement at a time," she says, "and ask what each one checks."
 
   Nearly every requirement, it turns out, comes down to one toy: its components, its findings, its VEX statements, its records. Only two don't. One asks whether intake answers every request within a day, and the other is Amka's weekly review of process time.
 

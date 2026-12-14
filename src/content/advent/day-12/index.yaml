@@ -70,7 +70,7 @@ story: |
 
   "So a step never goes fetching for itself?" Sandabütz asks.
 
-  "Never," Pell says. "The loader gathers everything up front, once. The controls are already written and the data's already gathered, so a step only has to look at what's on the table."
+  "Never," Pell says. "The loader gathers everything up front, once, from the scanners and from the record store. That's only a shared folder on our server for now. The controls are already written and the data's already gathered, so a step only has to look at what's on the table."
 
   He passes the sheet to you. "Help me sort it out before I forget which is which."
 
@@ -88,9 +88,9 @@ story: |
 
   Sandabütz runs a finger down the page and stops at NP-VULN-01.01. "Passed. And right underneath, a finding in the font library. Which is it?"
 
-  You explain that both are true. Since Thursday's split, NP-VULN-01.01 only asks whether every component was looked up, and both scanners looked up all 41. What happens to the finding is NP-VULN-01.02's question, and that one passed too, because Oda's VEX statement answers it.
+  You explain that both are true. Since Thursday's split, NP-VULN-01.01 only asks whether every component was looked up, and both scanners looked up all 12. What happens to the finding is NP-VULN-01.02's question, and that one passed too, because Oda's VEX statement answers it.
 
-  "So everything it's ever said is Passed," Oda says. "I don't trust a check I've only seen pass."
+  "So everything on this page is Passed," Oda says. "I don't trust a check I've only seen pass."
 
   She opens her laptop, pulls her VEX statement out of the record store, and turns the screen toward Pell. "Run it again."
 
@@ -98,7 +98,7 @@ story: |
 
   {% include "halted-steps-multiple-choice.yaml" %}
 
-  Oda puts her statement back in the record store, and the next run passes again. She closes the laptop without a word, which from Oda is a compliment.
+  Oda puts her statement back in the record store, and on the next run NP-VULN-01.02 passes again. She closes the laptop without a word, which from Oda is a compliment.
 
   Pell turns to the second bundle, the log against the SD Process Control Catalog. Most of it reads like the first. But NP-RESP-02.02 asks whether a VEX statement's reason holds up, and the plugin checks it with a single step that returns Needs Review every time.
 
@@ -110,12 +110,12 @@ story: |
 
   "Needs Review," Sandabütz repeats. "So does the bear go or not?"
 
-  You tell him the logs don't say, and they aren't meant to. On Monday the team agreed that a scan records every finding and the gate decides. An Evaluation Log is the record. The gate is still checked by hand at the Distribution desk, and nothing there can read a log yet.
+  You tell him the logs don't say, and they aren't meant to. Since Tuesday's Control Catalog, a scan records every finding and the gate decides. An Evaluation Log is the record. The gate is still checked by hand at the Distribution desk, and nothing there can read a log yet.
 
   "And the review it's asking for already happened," Pell says. "I read that reason on Thursday and signed it."
 
   He did. But his answer lives in a signature on a sheet of paper, and nothing yet writes it down where a gate can find it.
 
-  Sandabütz drains his tea and stands. "The only failure I've seen today was one you made on purpose. Tomorrow, show me what actually stops a toy."
+  Sandabütz drains his tea and stands. "The only failure I've seen today was one you made on purpose. Tomorrow, show me what actually stops a bad delivery."
 
   Amka pats the pocket where Pell's sheet of hours is folded. "That one's for the weekly review," she tells him. "Go rest before we return to the office after lunch."

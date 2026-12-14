@@ -23,7 +23,7 @@ story: |
 
   They don't even glance up at you when Amka introduces them: Pell and Oda, responsible for the first scans. 
   
-  Nothing is automated yet, on purpose. The team wants to do every check by hand to understand it before anyone automates it. That's the deal they made with Sandabütz on Saturday: start by hand, automate later. Each of them checks one of the toy's dependencies for vulnerabilities, then fills in a Gemara Evaluation Log, line by line.
+  Nothing is automated yet, on purpose. The team wants to do every check by hand to understand it before anyone automates it. That's the deal they made with Sandabütz on Saturday: start by hand, automate later. Each of them looks up the toy's components in a vulnerability database, then fills in a Gemara Evaluation Log, line by line.
 
   The policy still says the scan must be automated, but they aren't taking any risks by delegating it to a third party scanner right out of the gate.
 

@@ -57,7 +57,7 @@ text: |
     # ... NP-THR-05, Lost evidence, and NP-THR-06, Exposed secrets, both of record-keeping ...
     - id: NP-THR-07
       title: Drained energy
-      description: Process time takes elves away from toys, so compliance drains their Otherworld energy.
+      description: Process time takes elves away from toys, and drains their energy.
       group: side-effects
       capabilities:
         - reference-id: sd-capabilities
