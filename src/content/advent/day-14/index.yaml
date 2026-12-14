@@ -91,84 +91,32 @@ story: |
 
   {% endif %}
 
-  You eat quickly, then make your way down to the SD building, where the elves are already gathered around the whiteboard. Nobody has touched the cookies yet, which is never a good sign.
+  You eat quickly, then make your way down to the SD building. Amka has written a single number on the whiteboard and circled it twice: 300,000.
 
-  Amka has written a single number in the middle of the board, and circled it twice: 300,000.
+  "Toys waiting for a go or a no-go," she says. "About a thousand different kinds; the rest are copies. At a quarter of an hour each, that's two hundred and fifty hours of checking. Five elves, an hour a day, eleven days until the sleigh leaves: we have fifty-five."
 
-  "Toys waiting for a go or a no-go," she says, tapping the circle with her marker. "Finished, packed, and stacked against the wall of every workshop at the Pole."
-
-  "Most of those are copies, though," Pell says. "There can't be more than a thousand different kinds."
-
-  "A thousand, then." Amka writes it under the first number. "The bear's VEX statement took Pell a quarter of an hour to check. Not every toy will need that much of an elf, but we don't know which ones will, because we haven't checked any of them yet."
-
-  She works out the sum underneath while everyone watches. A thousand kinds of toy at a quarter of an hour each comes to two hundred and fifty hours. Beside it she writes what the team actually has: five elves, an hour a day each, and eleven days until the sleigh leaves. Fifty-five hours.
-
-  Nobody says anything for a while.
-
-  "Then we drop the hour limit until Christmas," Pell finally offers. "We can all sleep in January."
-
-  "No." Amka doesn't even turn around from the board. "That limit is in the policy because we have other obligations, and tired elves cut corners. We'd be checking toys with the same mistakes we're trying to catch."
+  Pell opens his mouth, and Amka cuts him off. "And we're not dropping the hour limit. Tired elves cut corners."
 
   {% if santa-walk-choice %}
   You think back to Santa on the ice this morning, warning you that the elves might try to cut corners.
   {% endif %}
 
-  Pell sinks back into his chair. "That font library sat in the bear's repo for weeks," he mutters. "Nobody looked at it until the bear was packed."
+  "That font library sat in the bear's repo for weeks before anyone looked," Pell says. "Run the plugin there, every time someone changes a dependency, and we fix things before they're built into a toy."
 
-  "Nobody had a plugin to look with," Oda says.
+  "Every requirement would come back `Not Applicable`," Oda says. "They all apply to `digital-toys`, and a repo isn't a toy."
 
-  Amka turns around. "We do now. Could it run in the repos?"
-
-  "The pipeline already builds from them." Pell is sitting up. "Add a step that runs the plugin whenever someone changes a dependency. Fix a library there, and every toy built from that repo gets the fix."
-
-  "Then every requirement comes back `Not Applicable`," Oda says. "They all apply to digital toys, and a repo isn't one. The run goes green without checking anything."
-
-  "So the catalog gets a second group."
-
-  You open the catalog on Oda's laptop and turn it to face the room. Applicability groups are declared once, in the catalog's metadata, and each requirement lists the ids of the groups it applies to. Right now there is only one, `digital-toys`. A second group for the repos lets each requirement say whether it applies there too.
-
-  Amka reads the four requirements aloud, and the team rules on each.
-
-  "Look up every component in a vulnerability database."
-
-  "A repo has a dependency list," Pell says. "Yes."
-
-  "No known vulnerabilities, unless a VEX statement says the toy isn't affected."
-
-  "Yes," Oda says. "That's the one we're there for."
-
-  "Record every vulnerability found."
-
-  "Yes."
-
-  "A bill of materials for the toy."
-
-  Pell shakes his head. "That lists the finished release. There's no release yet."
-
-  Three for the repos, one that waits. Pell takes the keyboard and writes the new group into the catalog.
+  So the catalog needs a second applicability group. Groups are declared once, in the catalog's metadata, and each requirement lists the ids of the groups it applies to. The team goes through the four requirements: the three vulnerability checks work just as well on a repo's list of dependencies, but the bill of materials describes a finished release, so it waits.
 
   {% include "software-repos-fill-in-the-blank.yaml" %}
 
-  To try it out, Pell points the plugin at the bear's own repo, at the commit release 3.2.0 was built from. In place of the finished toy's bill of materials, he hands it the repo's list of dependencies, and in the config he asks for `software-repos` in place of `digital-toys`. Oda's VEX statement for the font library names that release, so it comes along with it, the same as it did for the toy.
-
-  The run is over before Amka has finished wiping the board. Pell turns his screen around so everyone can see the top of the new Evaluation Log.
+  Pell points the plugin at the bear's repo, at the commit release 3.2.0 was built from. He hands it the repo's list of dependencies in place of the bill of materials, and asks for `software-repos` in the config. Oda's VEX statement for the font library comes along, as it did for the toy.
 
   {% include "repo-log-fill-in-the-blank.yaml" %}
 
-  The bill of materials comes back `Not Applicable`, with a message saying the requirement applies to `digital-toys` and the run asked for `software-repos`. Nothing was wrong, and nothing was skipped by accident. The catalog said that requirement isn't for repos, and Privateer listened. Since Sunday's rule lets `Not Applicable` go on, the run stays green.
-
-  Pell looks very pleased with himself. "So once a toy's repos are green, the toy can go straight out to Distribution. No more pile."
-
-  Amka is already shaking her head before he finishes.
+  "So once a toy's repos are green," Pell says, "it can go straight out to Distribution."
 
   {% include "repo-skips-gate-true-false.yaml" %}
 
-  "The repo is where we look first, because it's the easiest place to fix things," she says. "But the toy is what goes down the chimney. The release still needs its own run, with its own bill of materials, before it leaves."
+  "The repo is where we look first, because it's the easiest place to fix things," Amka says. "But the toy is what goes down the chimney. The release still gets its own run before it leaves."
 
-  Pell doesn't argue. Even he can see that the gate gets a lot quieter when most of its problems were fixed weeks earlier.
-
-  Amka steps back from the whiteboard and looks at the circle in the middle of it for a long moment.
-
-  "This helps with everything we build from today," she says. "But it doesn't do a thing for those." She taps the 300,000. "Every one of them is already built, and not one of them has been checked."
-
-  Nobody has an answer for that yet. Pell finally reaches for a cookie, and the rest of the team follows.
+  She taps the circle on the board. "And none of this helps those. Every one of them is already built, and not one of them has been checked."
