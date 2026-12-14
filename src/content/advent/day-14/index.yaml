@@ -125,7 +125,7 @@ story: |
 
   "So the catalog gets a second group."
 
-  You pull the catalog up on the big screen. Applicability groups are declared once, in the catalog's metadata, and each requirement lists the ids of the groups it applies to. Right now there is only one, `digital-toys`. A second group for the repos lets each requirement say whether it applies there too.
+  You open the catalog on Oda's laptop and turn it to face the room. Applicability groups are declared once, in the catalog's metadata, and each requirement lists the ids of the groups it applies to. Right now there is only one, `digital-toys`. A second group for the repos lets each requirement say whether it applies there too.
 
   Amka reads the four requirements aloud, and the team rules on each.
 
