@@ -61,15 +61,15 @@ story: |
 
   "We run one," Amka decides. "Oda, that's yours. Pell, you get the pipeline step and the plugin."
 
-  You brace yourself for a week of delays. Instead, by the time the lunch trays are cleared, all three exist. Whether that's elven work ethic or a little help from the Otherworld, you decide not to ask.
+  You brace yourself for a week of delays. Instead, by the time the lunch trays are cleared, all three exist.
 
-  The pipeline has written a bill of materials for everything it builds, and Oda has loaded those into the registry alongside every one that a workshop filed for its toy. The pipeline writes the list of targets now, too — one target for each toy in the registry. Only two days ago, Pell was typing that list by hand.
+  The pipeline has written a bill of materials for every part it builds, and Oda has loaded those into the registry alongside every one that a workshop filed for its toy. The pipeline writes the list of targets now, too — one target for each toy in the registry. Only two days ago, Pell was typing that list by hand.
 
   "One sweep," Pell announces, and starts the run with a flourish.
 
   It comes back with Evaluation Logs for 974 toys.
 
-  Amka frowns. "My thousand was a round number." She pulls up the workshops' assembly orders and counts them properly this time: 1,012 kinds of toy with software in them.
+  Amka smiles. "My estimate of a thousand was close." She pulls up the workshops' assembly orders and counts them properly this time: 1,012 kinds of toy with software in them.
 
   She writes the difference on the whiteboard in large numerals: 38.
 
@@ -81,9 +81,9 @@ story: |
 
   {% include "missing-toy-multiple-choice.yaml" %}
 
-  You walk them through what happened. The sweep's targets came from the registry, and the registry's toys came from the bills of materials that the workshops filed. Thirty-eight workshops never filed one. So those toys were never targets… and a toy that isn't a target doesn't get a failing log. It gets no log at all.
+  You walk them through what happened. The sweep's targets came from the registry, and the registry's toys came from the bills of materials that the workshops filed. Thirty-eight workshops never filed one. So those toys were never targets… and a toy that isn't a target doesn't get a failing log. It gets no log at all. Oda saw it coming yesterday, when she said that nobody had checked that every kind of toy filed a bill of materials.
 
-  "A check never covers more than its list of targets," you tell them. "And nothing in the results will ever tell you that the list is short. The only way to know is to count it against a second list."
+  "It's what I warned you about yesterday," you tell them. "A check never covers more than its list of targets, and nothing in the results will ever tell you that the list is short. The only way to know is to count it against a second list."
 
   Amka's heavy brow sinks even lower. "Then our list comes from the wrong place. It should say which toys exist. Right now it says which workshops remembered their paperwork."
 
@@ -98,6 +98,8 @@ story: |
   "It only ever looked at toys that did," Amka replies.
 
   The room goes quiet while that settles in. After the second sweep, thirty-eight runs are red, and each one calls an elf. This morning, those same toys weren't on anyone's screen at all.
+
+  On the fourth of December, the elves picked three risks they couldn't leave until January. One was an inventory of delivered toys that is incomplete and can't be rebuilt later. Until today, it was only a line in their Risk Catalog.
 
   Amka returns to the two question marks she left on the whiteboard yesterday: how many different components, and how many of them come back with a finding?
 
