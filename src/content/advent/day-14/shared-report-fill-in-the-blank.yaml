@@ -1,4 +1,5 @@
-# The bear's log against north-pole-controls after Pell's loader change, cut down to one evidence item on
+# Pell's hand-edited sketch of the bear's log against north-pole-controls as the plugin should write it once the
+# database exists (it is built overnight, so the times are tomorrow's), cut down to one evidence item on
 # NP-VULN-01.01. Teaches how a log cites evidence that lives elsewhere: `source.reference-id` names a source
 # declared in the log's metadata, `coordinate` says where in it, `digest` says which bytes, and `collected-at`
 # says when the report was gathered (here, before the run started).
@@ -36,12 +37,12 @@ text: |
             entry-id: NP-VULN-01.01
           result: Passed
           # ... description, message, applicability, steps ...
-          start: 2026-12-14T10:15:02Z
-          end: 2026-12-14T10:15:02Z
+          start: 2026-12-15T10:15:02Z
+          end: 2026-12-15T10:15:02Z
           {evidence}:
             - id: trivy-font-library
               type: scanner-report
-              {collected-at}: 2026-12-14T09:41:07Z
+              {collected-at}: 2026-12-15T09:41:07Z
               {source}:
                 reference-id: {bom-database}
                 coordinate: components/font-library/2.4.1/trivy.json
@@ -49,8 +50,8 @@ text: |
             # ... 23 more items, one for each scanner and each of the bear’s 12 components ...
 decoys:
   steps: The steps are the functions Pell wrote. This list holds what those functions looked at.
-  start: That’s already in the log, and it says when this assessment began. The report was gathered half an hour earlier, and the item has its own field for that.
+  start: That’s already in the log, and it says when this assessment begins. The report is gathered half an hour earlier, and the item has its own field for that.
   payload: A payload carries the evidence itself, inside the log. This report stays in the database, and the item only says where to find it.
   talking-bear: The report isn’t the bear’s any more. A source’s `reference-id` has to name one of the references declared at the top of the log.
-correct: The bear’s log now rests on a report that was gathered half an hour before the run and belongs to no toy. The item says where the report lives and exactly which bytes the plugin read, and its `reference-id` works because the database is declared at the top of the log.
+correct: In Pell’s sketch, the bear’s log rests on a report that was gathered half an hour before the run and belongs to no toy. The item says where the report lives and exactly which bytes the plugin read, and its `reference-id` works because the database is declared at the top of the log.
 hint: Some words are in the wrong blanks. An evidence item says when it was gathered and where it came from. Where it came from has to be one of the references in the log’s metadata, and the long `sha256` value is a fingerprint of the file.

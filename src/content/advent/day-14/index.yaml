@@ -16,6 +16,9 @@
 #   Fewer deliveries meant elves got back less energy; a full cancellation would be worse.
 # - Amka's count: 300,000 toys waiting, about a thousand different kinds (the rest are copies).
 # - The elf with the tray is atmosphere only.
+# - The database is a big build, so it happens overnight, not between paragraphs: today the team designs it on
+#   the whiteboard, and Pell builds it tonight, over the hour limit again, with Amka's leave. The log in the
+#   first exercise is Pell's hand-edited sketch of what the plugin should write, not a run.
 # - The Gemara lesson is shared evidence (pulled forward from the plan's Day 16). Recursion into components
 #   that have a bill of materials of their own is Day 15's.
 #
@@ -115,25 +118,25 @@ story: |
 
   "That font library isn't only in the bear," Pell says. "Anything with a screen has to draw letters, and the story tablet has a screen. How many of the thousand carry it?"
 
-  Nobody knows. Every kind of toy is supposed to have a bill of materials in the record store, but the record store is still a shared folder, and nobody can ask a folder which toys carry a component. Sandabütz's first policy asked for a central inventory two weeks ago. Today is the first time anyone has needed to ask it a question.
+  Nobody knows. Every kind of toy is supposed to have a bill of materials in the record store, but the record store is still a shared folder, and nobody can ask a folder which toys carry a component. Sandabütz's first policy asked for a central inventory two weeks ago. Today is the first time anyone has actually needed it.
 
-  So Pell builds something they can ask. By lunch, every bill of materials is loaded into one database, with a row for each component of each toy. He asks it for the font library, and the list of toys runs off the bottom of his screen.
+  So they need something they can ask. Pell draws it on the whiteboard, under Amka's number: one database, every bill of materials loaded into it, a row for each component of each toy.
 
   "Then we've been pointing the scanners at the wrong thing," Amka says. "Point them at the components. Look each one up once, and keep the report next to it."
 
-  Pell changes the plugin's loader to do that. For each component on a toy's bill of materials, it looks in the database first. If a report is there, the loader takes it. If there isn't one, it runs the scanners on that one component and files what they say.
+  Pell adds the plugin's loader to the drawing. For each component on a toy's bill of materials, it will look in the database first. If a report is there, the loader takes it. If there isn't one, it runs the scanners on that one component and files what they say.
 
   "A report from last week doesn't know about a vulnerability published this morning," Oda says.
 
-  "Every report is filed with the time it was collected," Pell says. "Anything older than a day gets looked up again."
+  "Then every report gets filed with the time it was collected," Pell says. "Anything older than a day gets looked up again."
 
-  Each toy still gets its own Evaluation Logs. What changes is the evidence under each result. On Saturday the bear's log pointed at two reports made for the bear. Now each evidence item points at a report that belongs to no toy. Its `source` names the database, gives the report's place in it, and carries a digest, which is a fingerprint of the file's contents.
+  Each toy will still get its own Evaluation Logs. What changes is the evidence under each result. On Saturday the bear's log pointed at two reports made for the bear. In Pell's drawing, each evidence item points at a report that belongs to no toy. Its `source` names the database, gives the report's place in it, and carries a digest, which is a fingerprint of the file's contents.
 
-  Pell runs the bear again and opens its log.
+  Pell opens Saturday's log for the bear and edits it by hand into what the plugin should write once all of this exists.
 
   {% include "shared-report-fill-in-the-blank.yaml" %}
 
-  "Tomorrow the tablet gets its turn," Pell says. "Same font library, same version. The loader will find the reports waiting and run nothing."
+  "The tablet goes right after the bear," Pell says. "Same font library, same version. The loader will find the reports waiting and run nothing."
 
   "Whether the tablet is affected is still the tablet's question," Oda says. "My statement is about the bear."
 
@@ -149,8 +152,14 @@ story: |
 
   "A thousand kinds of toy," she says. "How many different components? And how many of those come back with a finding? That's how many quarter hours we owe."
 
-  "The database can count the components tonight," Pell says. "The findings take a run over all of it."
+  "The database can count the components," Pell says. "The findings take a run over all of it."
 
   "And it can only count what's in it," Oda says. "Nobody has checked that every kind of toy filed a bill of materials."
 
-  Amka writes a second question mark beside the first. "Tomorrow, then."
+  Amka writes a second question mark beside the first.
+
+  "And none of it exists," Oda says. "A database, something to load a thousand bills of materials into it, and a new loader for the plugin. That isn't an hour's work."
+
+  "It's a night's," Pell says.
+
+  Amka looks at the drawing, then at the circled number, then at Pell. "Fifty-five hours against two hundred and fifty," she says. "One night. And every hour of it goes on your sheet."

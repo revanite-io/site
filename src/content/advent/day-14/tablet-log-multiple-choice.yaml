@@ -1,10 +1,10 @@
 # Teaches what two logs can share: an evidence id names an item only inside its own log, so each log carries
 # its own item, and the items meet at the source (same coordinate, same digest).
 # Checked against Gemara main (879a71c): "id identifies this evidence item within its log" (#Evidence).
-# The tablet is one of Day 13's three config targets. Its run is tomorrow's on purpose: no new toy is run today.
+# The tablet is one of Day 13's three config targets. Its run is in the future on purpose: no new toy is run today, and the database isn't built yet.
 # Options render in file order, so the answer is not first.
 type: multiple-choice
-question: "Tomorrow the story tablet gets its first run. It carries the same font library as the bear, in the same version, and Trivy’s report on it is already in the database. What will the tablet’s log hold for that report?"
+question: "Once the database is built, the story tablet gets its first run, right after the bear’s. It carries the same font library as the bear, in the same version, so Trivy’s report on it is already in the database. What will the tablet’s log hold for that report?"
 options:
   - text: Nothing. The bear’s log already cites the report.
     hint: Someone reading the tablet’s log has to find what its results rest on without knowing the bear exists. Every log carries its own evidence.
