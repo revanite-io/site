@@ -2,21 +2,17 @@
 # registry exists (it isn't built yet, so the times are in the future), cut down to one evidence item on
 # NP-VULN-01.01. Teaches how a log cites evidence that lives elsewhere: `source.reference-id` names a source
 # declared in the log's metadata, `coordinate` says where in it, `digest` says which bytes, and `collected-at`
-# says when the summary was put together (here, just before the run started).
+# says when the report was collected (here, seconds before the assessment started).
+# The file name says "shared" from an earlier cut; it's kept because a challenge's file name is the id readers'
+# saved progress uses.
 # Filled in, with the elisions restored from Day 12's log, it passes `cue vet -c -d '#EvaluationLog'` against
 # Gemara main (879a71c, 2026-12-14); with `talking-bear` as the reference-id it fails (source not declared).
 # Not checked against the published v1.6.0, so it stays out of `vet=` blocks.
 # The reports are in the record store, not the registry: the registry is the inventory and holds only bills of
 # materials (Eddie, 2026-12-14).
-# Evidence shape (Eddie, 2026-12-14): a Passed result cites one per-toy summary per scanner, which lists the
-# shared per-component reports (coordinate, digest, collected-at). Reports are cited one by one only under a
-# result that isn't Passed: if it passed, no single report decided anything. So NP-VULN-01.01 here holds two
-# items, the Trivy and Grype summaries, and the font library's finding is not spotlighted. Rejected the same day:
-# one item per component per scanner (hundreds, with transitive bills of materials), and a separate item for
-# each report with a finding under a Passed result (it hinted at a problem without saying what).
-# The scanners' raw reports are what's stored per component; they are not Gemara Evaluation Logs (Eddie).
-# Made up, change freely: the record store's id, title and version, the summary's path and type, the times
-# and the digest. The catalog is still 1.1.0.
+# Evidence shape (Eddie, 2026-12-14): one report per scanner per toy, as on Day 12, now filed in the record
+# store. No shared or per-component reports, no summaries: a scan covers one toy's artifact (see index.yaml).
+# Made up, change freely: the record store's id, title and version, the report path, the times and the digest. The catalog is still 1.1.0.
 type: fill-in-the-blank
 layout: code
 text: |
@@ -50,18 +46,18 @@ text: |
           start: 2026-12-15T10:15:02Z
           end: 2026-12-15T10:15:02Z
           {evidence}:
-            - id: trivy-summary
-              type: scan-summary
-              {collected-at}: 2026-12-15T10:14:58Z
+            - id: trivy-report
+              type: scanner-report
+              {collected-at}: 2026-12-15T10:14:51Z
               {source}:
                 reference-id: {record-store}
-                coordinate: toys/talking-bear/3.2.0/trivy-summary.json
+                coordinate: toys/talking-bear/3.2.0/trivy.json
                 {digest}: sha256:b0230dbed0e1bdba275717e49689d011c818ba8081eea1cd9bc843149d913152
-            # ... and Grype’s summary, the same way ...
+            # ... and Grype’s report, the same way ...
 decoys:
   steps: The steps are the functions Pell wrote. This list holds what those functions looked at.
-  start: That’s already in the log, and it says when this assessment begins. The loader put the summary together a few seconds earlier, and the item has its own field for that.
-  payload: A payload carries the evidence itself, inside the log. This summary stays in the record store, and the item only says where to find it.
+  start: That’s already in the log, and it says when this assessment begins. Trivy finished a few seconds earlier, and the item has its own field for that.
+  payload: A payload carries the evidence itself, inside the log. This report stays in the record store, and the item only says where to find it.
   talking-bear: That’s the toy this log is about, not a place where files are kept. A source’s `reference-id` has to name one of the references declared at the top of the log.
-correct: In Pell’s sketch, the bear passed, so its log doesn’t single out any one report. It cites a summary from each scanner, and each summary lists the reports for all twelve components, which belong to no toy. The item says where the summary lives and exactly which bytes the plugin read, and its `reference-id` works because the record store is declared at the top of the log.
+correct: In Pell’s sketch, the bear’s log cites the same two reports as on Saturday, but now they’re filed in the record store. The item says when Trivy’s report was collected, where it lives and exactly which bytes the plugin read, and its `reference-id` works because the record store is declared at the top of the log.
 hint: Some words are in the wrong blanks. An evidence item says when it was gathered and where it came from. Where it came from has to be one of the references in the log’s metadata, and the long `sha256` value is a fingerprint of the file.

@@ -1,8 +1,8 @@
 # Opening scene by Eddie; the rest written by Claude in Eddie's style (2026-12-14).
 #
 # Goal: the team needs an asset inventory (a bill of materials registry) that is separate from its system of
-# record (the record store). With one, each component is looked up once, and every toy's Evaluation Log cites
-# the stored report as evidence, by source and digest.
+# record (the record store). With one, an elf reads each finding once and asks the inventory which other toys
+# carry that component, and every toy's Evaluation Log cites its own stored reports by source and digest.
 #
 # Rewritten in place the day it went live (Eddie, 2026-12-14). The first cut, "Checks in the Repos", added a
 # `software-repos` applicability group so the plugin could run in the toy software repos. Eddie threw it out:
@@ -23,7 +23,7 @@
 #   as the evidence the logs cite, so nothing that was found sits in the inventory.
 # - The day opens its SD scene with a plain introduction to the asset inventory (Eddie: without it he couldn't
 #   tell what the day taught). The bill of materials registry IS the asset inventory, one thing, not two.
-#   Everything else stays: one lookup per component, the evidence fields and the digest.
+#   Everything else stays: the evidence fields and the digest.
 # - Bills of materials could live in a custom system of record (Eddie), but they are handled differently from
 #   Gemara documents (different formats, different middleware). Eddie, later the same day: the page splits them
 #   by topic, not by how they're built. Today the team agrees how each will be used (which questions go where);
@@ -36,17 +36,22 @@
 #   (which questions go to it), and Day 15 opens with the team deciding how to build it (Eddie; this replaced an
 #   earlier ruling the same day that Pell builds it overnight). Nothing is built tonight. The hour-a-day limit is not mentioned anywhere today (Eddie: it's worn out). The log in the
 #   first exercise is Pell's hand-edited sketch of what the plugin should write, not a run.
-# - The Gemara lesson is shared evidence (pulled forward from the plan's Day 16).
-# - Evidence shape (Eddie): a Passed result cites one per-toy summary per scanner, listing every component's
-#   report; reports are cited one by one only under a result that isn't Passed. Not one item per component
-#   (hundreds, transitively). The stored scanner output is the raw reports, not Gemara Evaluation Logs.
+# - The Gemara lesson is citing evidence that lives elsewhere, by source and digest (pulled forward from the
+#   plan's Day 16).
+# - No shared reports (Eddie, later on 2026-12-14). An earlier cut had the scanners run per component and every
+#   toy's log cite the same component reports (then per-toy summaries of them). Thrown out: a scanner scans an
+#   artifact, so its report covers one toy's components and gives no other toy full coverage. Scans stay per
+#   toy and take seconds; what's done once is an elf reading a finding, and the inventory says who else carries
+#   the component. The stored scanner output is the raw reports, not Gemara Evaluation Logs. The tablet
+#   challenge (same report cited by two logs) was removed with it. Don't bring back shared or per-component
+#   reports.
 #
 # Claude's reading, not a ruling: Amka's quarter of an hour per toy is an elf reading what the scanners found
 # (Day 11: the scanners take seconds; Day 10: Pell spent a quarter of an hour on the font library).
 # The need for an inventory is only observed here (Eddie, 2026-12-14): the folder can't be queried, and nobody
 # has checked that every kind of toy filed a bill of materials. Day 15 tackles it.
 # Made up, change freely: that every kind of toy is supposed to have a bill of materials in the record store, that the story
-# tablet carries the font library, and that a report older than a day is looked up again. No count of
+# tablet carries the font library, and that a toy whose reports are older than a day is scanned again. No count of
 # components is given, so Day 15's sweep can set it.
 # VEX statements stay per toy (Oda's is about the bear); only the lookup and its report are shared.
 
@@ -159,31 +164,29 @@ story: |
 
   {% include "inventory-or-record-sort.yaml" %}
 
-  "Then we've been pointing the scanners at the wrong thing," Amka says. "Point them at the components. Look each one up once, and keep the report next to it."
+  "Then the scanners aren't what's slow," Amka says. "We are. Read each finding once, then ask the registry which other toys carry that component, and go to them while it's fresh."
 
-  Pell adds the plugin's loader to the drawing. It will ask the registry for everything under a toy, at every level. For each component, it looks in the record store for a report. If a report is there, the loader takes it. If there isn't one, it runs the scanners on that one component and files what they say.
+  Pell adds the plugin to the drawing. It will keep scanning each toy whole, because that takes seconds. What changes is where the reports go. On Saturday they stayed wherever the scanners left them. In the drawing, each one is filed in the record store under its toy.
 
   "A report from last week doesn't know about a vulnerability published this morning," Oda says.
 
-  "Then every report gets filed with the time it was collected," Pell says. "Anything older than a day gets looked up again."
+  "Then every report gets filed with the time it was collected," Pell says. "Anything older than a day, the toy gets scanned again."
 
-  Each toy will still get its own Evaluation Logs. What changes is the evidence under each result. On Saturday the bear's log pointed at two reports made for the bear. In Pell's drawing, the reports belong to no toy. A result that passes cites one short summary from each scanner, listing the report for every component the toy carries. Only a result that doesn't pass points at a report on its own. Each item's `source` names the record store, gives the file's place in it, and carries a digest, which is a fingerprint of the file's contents.
+  The bear's log will still cite one report from each scanner, as it did on Saturday. What changes is where they point. Each evidence item's `source` names the record store, gives the report's place in it, and carries a digest, which is a fingerprint of the file's contents. Anyone who opens the log next year can find the exact report it rested on.
 
   Pell opens Saturday's log for the bear and edits it by hand into what the plugin should write once all of this exists.
 
   {% include "shared-report-fill-in-the-blank.yaml" %}
 
-  "The tablet goes right after the bear," Pell says. "Same font library, same version. The loader will find the reports waiting and run nothing."
+  "The tablet carries the same font library," Pell says. "Same version. When its run comes back, it'll have the same finding."
 
-  "Whether the tablet is affected is still the tablet's question," Oda says. "My statement is about the bear."
-
-  {% include "tablet-log-multiple-choice.yaml" %}
+  "And I'll already know what it is," Oda says. "But whether the tablet is affected is still the tablet's question. My statement is about the bear."
 
   Pell leans back in his chair. "And the digest proves the report is right."
 
   {% include "digest-proves-true-false.yaml" %}
 
-  "It proves the report is the same one," Oda says. "If somebody edits that file next week, the digest in the bear's summary stops matching, and whoever opens it knows. What the report says is still ours to read."
+  "It proves the report is the same one," Oda says. "If somebody edits that file next week, the digest in the bear's log stops matching, and whoever opens it knows. What the report says is still ours to read."
 
   Amka goes back to the whiteboard and writes a question mark under the 300,000.
 
@@ -195,7 +198,7 @@ story: |
 
   Amka writes a second question mark beside the first.
 
-  "And none of it exists," Oda says. "A registry, a pipeline job that writes a bill of materials for everything we build, and a new loader for the plugin."
+  "And none of it exists," Oda says. "A registry, a pipeline job that writes a bill of materials for everything we build, and a plugin that files its reports in the record store."
 
   "Tonight," Pell says.
 
