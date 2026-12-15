@@ -1,5 +1,5 @@
 # Pell's hand-edited sketch of the bear's log against north-pole-controls as the plugin should write it once the
-# registry exists (it is built overnight, so the times are tomorrow's), cut down to one evidence item on
+# registry exists (it isn't built yet, so the times are in the future), cut down to one evidence item on
 # NP-VULN-01.01. Teaches how a log cites evidence that lives elsewhere: `source.reference-id` names a source
 # declared in the log's metadata, `coordinate` says where in it, `digest` says which bytes, and `collected-at`
 # says when the report was gathered (here, before the run started).

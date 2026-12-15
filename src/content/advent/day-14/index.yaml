@@ -32,8 +32,9 @@
 # - Targets and depth (Eddie): the asset inventory targets the toys (products with digital elements); the
 #   thousand is how many unique ones are waiting to be packed. The registry also holds a bill of materials for
 #   every transitive dependency, mostly written by the North Pole's own CI/CD.
-# - The registry is a big build, so it happens overnight, not between paragraphs: today the team designs it on
-#   the whiteboard, and Pell builds it tonight. The hour-a-day limit is not mentioned anywhere today (Eddie: it's worn out). The log in the
+# - The registry is a big build, so it isn't built between paragraphs: today the team agrees how it will be used
+#   (which questions go to it), and Day 15 opens with the team deciding how to build it (Eddie; this replaced an
+#   earlier ruling the same day that Pell builds it overnight). Nothing is built tonight. The hour-a-day limit is not mentioned anywhere today (Eddie: it's worn out). The log in the
 #   first exercise is Pell's hand-edited sketch of what the plugin should write, not a run.
 # - The Gemara lesson is shared evidence (pulled forward from the plan's Day 16).
 #
@@ -191,8 +192,8 @@ story: |
 
   Amka writes a second question mark beside the first.
 
-  "And none of it exists," Oda says. "A registry, a pipeline job that writes a bill of materials for everything we build, and a new loader for the plugin. That isn't an afternoon's work."
+  "And none of it exists," Oda says. "A registry, a pipeline job that writes a bill of materials for everything we build, and a new loader for the plugin."
 
-  "It's a night's," Pell says.
+  "Tonight," Pell says.
 
-  Amka looks at the drawing, then at the circled number. "Then it's yours," she says. "Show us in the morning."
+  "Tomorrow," Amka says. "We know what we'll ask it. Tomorrow we decide how it gets built, all of us, before anyone writes a line."
