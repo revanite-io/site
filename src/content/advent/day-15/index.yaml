@@ -78,7 +78,11 @@ story: |
 
   </aside>
 
-  Oda's box was ticked first. There was nothing to build, only something to install. Then Pell's pipeline step wrote a bill of materials for everything the pipeline builds, toys and parts alike, and Oda loaded every one of them into the asset inventory.
+  Oda's part started fastest. There was nothing to build, only something to install, and she had an asset inventory running before the breakfast trays were cleared.
+
+  It was empty.
+
+  It stayed empty until Pell's pipeline step wrote a bill of materials for everything the pipeline builds, toys and parts alike. Oda loaded every one of them into the asset inventory, and only then ticked her box.
 
   The pipeline writes the list of targets now, too — one target for each toy in the asset inventory. Only two days ago, Pell was typing that list by hand.
 
