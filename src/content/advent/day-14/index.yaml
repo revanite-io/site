@@ -37,8 +37,9 @@
 #   earlier ruling the same day that Pell builds it overnight). Nothing is built tonight. The hour-a-day limit is not mentioned anywhere today (Eddie: it's worn out). The log in the
 #   first exercise is Pell's hand-edited sketch of what the plugin should write, not a run.
 # - The Gemara lesson is shared evidence (pulled forward from the plan's Day 16).
-# - Evidence shape (Eddie): a report with a finding is its own evidence item; clean components are covered by
-#   one per-toy summary per scanner listing their reports. Not one item per component (hundreds, transitively).
+# - Evidence shape (Eddie): a Passed result cites one per-toy summary per scanner, listing every component's
+#   report; reports are cited one by one only under a result that isn't Passed. Not one item per component
+#   (hundreds, transitively). The stored scanner output is the raw reports, not Gemara Evaluation Logs.
 #
 # Claude's reading, not a ruling: Amka's quarter of an hour per toy is an elf reading what the scanners found
 # (Day 11: the scanners take seconds; Day 10: Pell spent a quarter of an hour on the font library).
@@ -166,7 +167,7 @@ story: |
 
   "Then every report gets filed with the time it was collected," Pell says. "Anything older than a day gets looked up again."
 
-  Each toy will still get its own Evaluation Logs. What changes is the evidence under each result. On Saturday the bear's log pointed at two reports made for the bear. In Pell's drawing, a report that found something gets an evidence item of its own, pointing at a report that belongs to no toy. The components that came back clean share one item per scanner: a short summary that lists their reports. Each item's `source` names the record store, gives the file's place in it, and carries a digest, which is a fingerprint of the file's contents.
+  Each toy will still get its own Evaluation Logs. What changes is the evidence under each result. On Saturday the bear's log pointed at two reports made for the bear. In Pell's drawing, the reports belong to no toy. A result that passes cites one short summary from each scanner, listing the report for every component the toy carries. Only a result that doesn't pass points at a report on its own. Each item's `source` names the record store, gives the file's place in it, and carries a digest, which is a fingerprint of the file's contents.
 
   Pell opens Saturday's log for the bear and edits it by hand into what the plugin should write once all of this exists.
 
@@ -182,7 +183,7 @@ story: |
 
   {% include "digest-proves-true-false.yaml" %}
 
-  "It proves the report is the same one," Oda says. "If somebody edits that file next week, the digest in the bear's log stops matching, and whoever opens it knows. What the report says is still ours to read."
+  "It proves the report is the same one," Oda says. "If somebody edits that file next week, the digest in the bear's summary stops matching, and whoever opens it knows. What the report says is still ours to read."
 
   Amka goes back to the whiteboard and writes a question mark under the 300,000.
 
