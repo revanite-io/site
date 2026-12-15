@@ -1,0 +1,18 @@
+# Teaches the split between an asset inventory and the Gemara system of record (Eddie, 2026-12-14): bills of
+# materials live in a standalone registry, Evaluation Logs live in the record store. The terms are questions,
+# not objects, so nobody has to argue about where a thing belongs: a question about what exists goes to the
+# inventory, a question about a check goes to the records.
+# Two bins, six terms, one axis. No question needs both (e.g. "which toys were never checked" is left out).
+type: sort
+prompt: Six questions the team will want answered before the sleigh leaves. Put each one where its answer lives.
+bins:
+  "Asset inventory: the registry":
+    - "Which toys carry the font library?"
+    - "Which components is the story tablet built from?"
+    - "How many kinds of toy are there?"
+  "System of record: the record store":
+    - "What result did the bear get on Saturday?"
+    - "Which requirements was the bear checked against?"
+    - "Has the story tablet been checked yet?"
+correct: The registry answers for what exists, and the record store answers for what was checked and what came of it. Neither can stand in for the other. A toy can be in the registry with no log to its name.
+hint: The ones that went back were in the wrong place. Would the answer be the same if nobody had ever run a check? If so, it’s a question about what exists.

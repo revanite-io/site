@@ -1,7 +1,8 @@
 # Opening scene by Eddie; the rest written by Claude in Eddie's style (2026-12-14).
 #
-# Goal: each component is looked up once and its report kept in a bill of materials database; every toy's
-# Evaluation Log cites that stored report as evidence, by source and digest.
+# Goal: the team needs an asset inventory (a bill of materials registry) that is separate from its system of
+# record (the record store). With one, each component is looked up once, and every toy's Evaluation Log cites
+# the stored report as evidence, by source and digest.
 #
 # Rewritten in place the day it went live (Eddie, 2026-12-14). The first cut, "Checks in the Repos", added a
 # `software-repos` applicability group so the plugin could run in the toy software repos. Eddie threw it out:
@@ -16,7 +17,11 @@
 #   Fewer deliveries meant elves got back less energy; a full cancellation would be worse.
 # - Amka's count: 300,000 toys waiting, about a thousand different kinds (the rest are copies).
 # - The elf with the tray is atmosphere only.
-# - The database is a big build, so it happens overnight, not between paragraphs: today the team designs it on
+# - Firm split (Eddie): bills of materials live in a standalone registry, which is the asset inventory. Evaluation
+#   Logs live in the Gemara system of record, which in the story is the record store. A log's `target` is the
+#   only link between the two. Claude's choice, not ruled: the scanners' reports stay in the record store too,
+#   as the evidence the logs cite, so nothing that was found sits in the inventory.
+# - The registry is a big build, so it happens overnight, not between paragraphs: today the team designs it on
 #   the whiteboard, and Pell builds it tonight. The hour-a-day limit is not mentioned anywhere today (Eddie: it's worn out). The log in the
 #   first exercise is Pell's hand-edited sketch of what the plugin should write, not a run.
 # - The Gemara lesson is shared evidence (pulled forward from the plan's Day 16). Recursion into components
@@ -120,17 +125,23 @@ story: |
 
   Nobody knows. Every kind of toy is supposed to have a bill of materials in the record store, but the record store is still a shared folder, and nobody can ask a folder which toys carry a component. Sandabütz's first policy asked for a central inventory two weeks ago. Today is the first time anyone has actually needed it.
 
-  So they need something they can ask. Pell draws it on the whiteboard, under Amka's number: one database, every bill of materials loaded into it, a row for each component of each toy.
+  So they need something they can ask. Pell draws it on the whiteboard, under Amka's number: a registry that holds every bill of materials and nothing else, with a row for each component of each toy.
+
+  "Why not keep it all in the record store, and make that a database?" Oda asks.
+
+  You tell her they're two different things. The registry is an asset inventory: it says what exists and what it's made of, whether or not anyone has ever checked it. The record store is the system of record: it holds what was required and what was found, which for this team means the Evaluation Logs and the evidence under them. A log's `target` names something in the inventory, and that's the only place the two meet.
+
+  {% include "inventory-or-record-sort.yaml" %}
 
   "Then we've been pointing the scanners at the wrong thing," Amka says. "Point them at the components. Look each one up once, and keep the report next to it."
 
-  Pell adds the plugin's loader to the drawing. For each component on a toy's bill of materials, it will look in the database first. If a report is there, the loader takes it. If there isn't one, it runs the scanners on that one component and files what they say.
+  Pell adds the plugin's loader to the drawing. It will ask the registry which components a toy is built from. For each one, it looks in the record store for a report. If a report is there, the loader takes it. If there isn't one, it runs the scanners on that one component and files what they say.
 
   "A report from last week doesn't know about a vulnerability published this morning," Oda says.
 
   "Then every report gets filed with the time it was collected," Pell says. "Anything older than a day gets looked up again."
 
-  Each toy will still get its own Evaluation Logs. What changes is the evidence under each result. On Saturday the bear's log pointed at two reports made for the bear. In Pell's drawing, each evidence item points at a report that belongs to no toy. Its `source` names the database, gives the report's place in it, and carries a digest, which is a fingerprint of the file's contents.
+  Each toy will still get its own Evaluation Logs. What changes is the evidence under each result. On Saturday the bear's log pointed at two reports made for the bear. In Pell's drawing, each evidence item points at a report that belongs to no toy. Its `source` names the record store, gives the report's place in it, and carries a digest, which is a fingerprint of the file's contents.
 
   Pell opens Saturday's log for the bear and edits it by hand into what the plugin should write once all of this exists.
 
@@ -152,13 +163,13 @@ story: |
 
   "A thousand kinds of toy," she says. "How many different components? And how many of those come back with a finding? That's how many quarter hours we owe."
 
-  "The database can count the components," Pell says. "The findings take a run over all of it."
+  "The registry can count the components," Pell says. "The findings take a run over all of it."
 
   "And it can only count what's in it," Oda says. "Nobody has checked that every kind of toy filed a bill of materials."
 
   Amka writes a second question mark beside the first.
 
-  "And none of it exists," Oda says. "A database, something to load a thousand bills of materials into it, and a new loader for the plugin. That isn't an afternoon's work."
+  "And none of it exists," Oda says. "A registry, something to load a thousand bills of materials into it, and a new loader for the plugin. That isn't an afternoon's work."
 
   "It's a night's," Pell says.
 

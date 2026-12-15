@@ -1,10 +1,10 @@
 # Teaches what two logs can share: an evidence id names an item only inside its own log, so each log carries
 # its own item, and the items meet at the source (same coordinate, same digest).
 # Checked against Gemara main (879a71c): "id identifies this evidence item within its log" (#Evidence).
-# The tablet is one of Day 13's three config targets. Its run is in the future on purpose: no new toy is run today, and the database isn't built yet.
+# The tablet is one of Day 13's three config targets. Its run is in the future on purpose: no new toy is run today, and the registry isn't built yet.
 # Options render in file order, so the answer is not first.
 type: multiple-choice
-question: "Once the database is built, the story tablet gets its first run, right after the bear’s. It carries the same font library as the bear, in the same version, so Trivy’s report on it is already in the database. What will the tablet’s log hold for that report?"
+question: "Once the registry is built, the story tablet gets its first run, right after the bear’s. It carries the same font library as the bear, in the same version, so Trivy’s report on it is already in the record store. What will the tablet’s log hold for that report?"
 options:
   - text: Nothing. The bear’s log already cites the report.
     hint: Someone reading the tablet’s log has to find what its results rest on without knowing the bear exists. Every log carries its own evidence.
@@ -14,4 +14,4 @@ options:
     hint: That puts a copy of the report in the log of every toy that carries the font library. The report already has a home, so the item only needs to say where it is.
   - text: The bear’s evidence item, cited by its `id`
     hint: An evidence id only means something inside the log that carries it. Another log can’t reach it.
-correct: The two logs don’t know about each other. Each has its own evidence item, and both items point at one file in the database. The matching digest tells a reader that both toys’ results rest on the very same report.
+correct: The two logs don’t know about each other. Each has its own evidence item, and both items point at one file in the record store. The matching digest tells a reader that both toys’ results rest on the very same report.

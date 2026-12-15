@@ -106,17 +106,18 @@ in this directory, with Eddie's rulings of 2026-12-13 applied, then revised the 
 ### Day 14 (Mon): Each Component, Once
 - Santa wakes you and shows you the toys held back in a final assembly workshop. He explains his own bargain and the elves' small Christmas (reduced deliveries after the licensing incident).
 - Amka's arithmetic: 300,000 toys waiting, about a thousand kinds, a quarter of an hour each, which is half of every elf's day until the sleigh. The hour-a-day limit is not mentioned (Eddie, 2026-12-14: it's worn out).
-- The quarter hour is an elf reading a finding, and the same components sit in many toys. The team designs one database holding every bill of materials. It is a big build, so Pell builds it overnight.
+- The quarter hour is an elf reading a finding, and the same components sit in many toys. The team designs a standalone bill of materials registry. It is a big build, so Pell builds it overnight.
+- **Asset inventory versus system of record** (Eddie, 2026-12-14): the registry is the inventory and holds only bills of materials. Evaluation Logs live in the Gemara system of record, the record store, with the reports they cite. A log's `target` is the only link.
 - In the design, the scanners are pointed at components: each is looked up once and its report kept. A report older than a day is looked up again.
 - Each toy still gets its own Evaluation Logs. Their evidence now cites the stored report by `source`: reference-id, coordinate and digest.
-- Exercises: the evidence item in the bear's log, what the tablet's log will hold for the same report, and a true/false on what a digest shows.
+- Exercises: a sort of six questions between the inventory and the record store, the evidence item in the bear's log, what the tablet's log will hold for the same report, and a true/false on what a digest shows.
 - First published as "Checks in the Repos" (a `software-repos` applicability group). Eddie threw that out the same day; the repo check is gone from the series.
 
 ### Day 15 (Tue): The Registry Sweep (proposed)
 - The bear is the only toy that has been through the pipeline (Day 13). Every other finished toy is waiting for Distribution and has never been checked.
-- Day 14 designed a database of every bill of materials, and Pell built it overnight. The first runs store one report per component. Amka's open question from Day 14: how many different components, and how many with a finding.
-- **The inventory lesson lands here** (Eddie, 2026-12-14; Day 14 only observes the need). The sweep can only write a log for a toy the database lists, so a toy with no bill of materials on file doesn't come back Failed; it doesn't come back at all. Coverage is never wider than the list of targets. Proposed, not ruled: the sweep's count of logs falls short of Amka's thousand kinds.
-- One sweep runs over the database and gives every toy a log.
+- Day 14 designed a registry of every bill of materials, and Pell built it overnight. The first runs store one report per component. Amka's open question from Day 14: how many different components, and how many with a finding.
+- **The inventory lesson lands here** (Eddie, 2026-12-14; Day 14 only observes the need). The sweep can only write a log for a toy the registry lists, so a toy with no bill of materials on file doesn't come back Failed; it doesn't come back at all. Coverage is never wider than the list of targets. Proposed, not ruled: the sweep's count of logs falls short of Amka's thousand kinds.
+- One sweep runs over the registry and gives every toy a log.
 - It may show how deep the scanners look into nested bills of materials (to be checked first).
 - The sweep ends with a count of red toys. That number is the answer to Day 13's "All of them", and it comes back on Days 18, 22 and 24.
 - Oda picks one red result and you trace it up: log, requirement, control, threat, risk, appetite.
@@ -131,7 +132,7 @@ in this directory, with Eddie's rulings of 2026-12-13 applied, then revised the 
 - Exercises: the parked build-or-buy sort, inline versus source for a 4 MB report, and one evidence id shared by two assessments. (Writing an evidence item and the true/false on whether Gemara checks reports moved to Day 14.)
 
 ### Day 17 (Thu): The Weekly Review (proposed)
-- Amka unfolds Pell's sheet of hours. His all-nighter blew the hour-a-day limit, and so did his second night, building the database after Day 14 (Day 14 itself doesn't mention the limit).
+- Amka unfolds Pell's sheet of hours. His all-nighter blew the hour-a-day limit, and so did his second night, building the registry after Day 14 (Day 14 itself doesn't mention the limit).
 - She writes a hand-made Evaluation Log: NP-TIME-01.01, Failed. Its target is the team's process, not a toy.
 - Pell asks for Not Run. Oda explains why not.
 - A recommendation is added. Nothing goes red, because this check gates no toy.
