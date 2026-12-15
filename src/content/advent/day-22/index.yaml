@@ -27,7 +27,9 @@ image: /images/advent-of-gemara-og-v2.png
 story: |
   On Tuesday the whiteboard says 4, and you stop looking at it. The team has its work, and you have yours.
 
-  You go down the evidence one more time, asking of each thing only what it shows. By mid-morning there are four statements on the table, and each is about something everyone in the room watched happen.
+  You go down the evidence one more time, asking of each thing only what it shows.
+
+  It takes until mid-morning. By then there are four statements on the table, and each is about something everyone in the room watched happen.
 
   {% include "results-to-types-match-pairs.yaml" %}
 

@@ -62,9 +62,17 @@ story: |
 
   "We run one," Amka decides. "Oda, that's yours. Pell, you get the pipeline step and the plugin."
 
-  You brace yourself for a week of delays. Instead, by the time the lunch trays are cleared, all three exist.
+  You brace yourself for a week of delays.
 
-  The pipeline has written a bill of materials for everything it builds, toys and parts alike, and Oda has loaded every one of them into the asset inventory. The pipeline writes the list of targets now, too — one target for each toy in the asset inventory. Only two days ago, Pell was typing that list by hand.
+  It takes one morning.
+
+  By the time the lunch trays are cleared, all three things on Amka's list exist.
+
+  1. Oda has an open source asset inventory running. There was nothing to build, only something to install.
+  2. Pell's pipeline step has written a bill of materials for everything the pipeline builds, toys and parts alike. Oda has loaded every one of them into the asset inventory.
+  3. Pell's plugin files each scanner's report in the record store.
+
+  The pipeline writes the list of targets now, too — one target for each toy in the asset inventory. Only two days ago, Pell was typing that list by hand.
 
   "One sweep," Pell announces, and starts the run with a flourish.
 
