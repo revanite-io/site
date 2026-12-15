@@ -152,7 +152,7 @@ story: |
 
   "Every check needs something to point at," you continue, "and the inventory is where those things come from. A toy that isn't on the list never gets checked, and nothing tells you it was missed."
 
-  Pell hops up to draw theirs on the whiteboard, just beneath Amka's number: a registry of bills of materials. At the top are the toys, one entry for each of the thousand kinds. Under each toy is its bill of materials, and under each component is a bill of materials of its own, all the way down.
+  Pell hops up to draw theirs on the whiteboard, just beneath Amka's number. At the top are the toys, one entry for each of the thousand kinds. Under each toy is its bill of materials, and under each component is a bill of materials of its own, all the way down.
 
   "Most of those don't exist," Oda points out. "We write one for a toy when somebody remembers. Nobody writes one for the font library."
 
@@ -166,7 +166,7 @@ story: |
 
   {% include "inventory-or-record-sort.yaml" %}
 
-  Amka taps the 300,000 with her marker. "Then the scanners aren't what's slow. We are. Read each finding once, then ask the registry which other toys carry that component, and go to them while it's fresh."
+  Amka taps the 300,000 with her marker. "Then the scanners aren't what's slow. We are. Read each finding once, then ask the asset inventory which other toys carry that component, and go to them while it's fresh."
 
   Pell adds the plugin to his drawing. It will keep scanning each toy whole, since that only takes seconds. What changes is where the reports go. On Saturday they stayed wherever the scanners happened to leave them. In the drawing, each one is filed in the record store under its toy.
 
@@ -194,13 +194,13 @@ story: |
 
   "A thousand kinds of toy," she says, thinking aloud. "How many different components? And how many of those come back with a finding? That's how many quarter hours we owe."
 
-  "The registry can count the components," Pell offers. "The findings take a run over all of it."
+  "The asset inventory can count the components," Pell offers. "The findings take a run over all of it."
 
   "And it can only count what's in it," Oda adds. "Nobody has checked that every toy's software actually goes through the pipeline."
 
   Amka sighs, and writes a second question mark beside the first.
 
-  "And none of it exists," Oda continues, counting on her long fingers. "A registry, a pipeline job that writes a bill of materials for everything we build, and a plugin that files its reports in the record store."
+  "And none of it exists," Oda continues, counting on her long fingers. "An asset inventory, a pipeline job that writes a bill of materials for everything we build, and a plugin that files its reports in the record store."
 
   "Tonight," Pell says, with a gleam in his eye.
 

@@ -32,9 +32,9 @@
 # - The singing snow globe, the one named toy among the thirty-eight.
 # - The prose: rewritten 2026-12-15 in the voice of the prologue and Day 1 (Eddie's request); facts and exercises unchanged.
 # - A toy with an unanswered finding comes back Failed on NP-VULN-01.02 (Day 13's note), so it is red.
-title: "December 15: The Registry Sweep"
-description: "The team builds its registry, checks every toy in one run, and finds out which toys the run never saw."
-summary: "Sweeps every product in the asset inventory and shows that automated checks never cover more than their list of targets: reconciling the registry against assembly orders, logging missing products as failures of the inventory control, and tracing one failed result up through requirement, control, threat and risk to risk appetite."
+title: "December 15: The Inventory Sweep"
+description: "The team builds its asset inventory, checks every toy in one run, and finds out which toys the run never saw."
+summary: "Sweeps every product in the asset inventory and shows that automated checks never cover more than their list of targets: reconciling the asset inventory against assembly orders, logging missing products as failures of the inventory control, and tracing one failed result up through requirement, control, threat and risk to risk appetite."
 date: 2026-12-15
 draft: false
 authors: [eddie]
@@ -46,7 +46,7 @@ story: |
 
   You eat quickly and head down to the SD building, where Amka is already standing at the whiteboard. Yesterday's drawing is still there, and beside it she has listed the three things in it that don't exist yet.
 
-  1. A registry that holds every bill of materials.
+  1. An asset inventory that holds every bill of materials.
   2. A pipeline step that writes a bill of materials for everything built here.
   3. A plugin that files each scanner's report in the record store.
 
@@ -54,9 +54,9 @@ story: |
 
   "First we decide who builds what," Amka says, tapping her marker against the list. "Then we get to work."
 
-  "I can write the registry by Thursday," Pell offers, a little too quickly.
+  "I can build the asset inventory by Thursday," Pell offers, a little too quickly.
 
-  Oda doesn't look up from her laptop. "Or we don't write it. A bill of materials is a standard format. There are open source registries that already store them, and they answer every question we sorted yesterday. We run one of those."
+  Oda doesn't look up from her laptop. "Or we don't build it. A bill of materials is a standard format. There are open source registries that already store them, and they answer every question we sorted yesterday. We run one of those."
 
   Pell has the look of an elf who's just had a toy taken away from him, but he doesn't argue.
 
@@ -64,7 +64,7 @@ story: |
 
   You brace yourself for a week of delays. Instead, by the time the lunch trays are cleared, all three exist.
 
-  The pipeline has written a bill of materials for everything it builds, toys and parts alike, and Oda has loaded every one of them into the registry. The pipeline writes the list of targets now, too — one target for each toy in the registry. Only two days ago, Pell was typing that list by hand.
+  The pipeline has written a bill of materials for everything it builds, toys and parts alike, and Oda has loaded every one of them into the asset inventory. The pipeline writes the list of targets now, too — one target for each toy in the asset inventory. Only two days ago, Pell was typing that list by hand.
 
   "One sweep," Pell announces, and starts the run with a flourish.
 
@@ -82,13 +82,13 @@ story: |
 
   {% include "missing-toy-multiple-choice.yaml" %}
 
-  You walk them through what happened. The sweep's targets came from the registry, and the registry's toys came from the bills of materials that the pipeline wrote. The software for thirty-eight toys never goes through the pipeline. It's still built by hand, or by old jobs that nobody ever moved over. So those toys were never targets… and a toy that isn't a target doesn't get a failing log. It gets no log at all. Oda saw it coming yesterday, when she said that nobody had checked that every toy's software actually goes through the pipeline.
+  You walk them through what happened. The sweep's targets came from the asset inventory, and its toys came from the bills of materials that the pipeline wrote. The software for thirty-eight toys never goes through the pipeline. It's still built by hand, or by old jobs that nobody ever moved over. So those toys were never targets… and a toy that isn't a target doesn't get a failing log. It gets no log at all. Oda saw it coming yesterday, when she said that nobody had checked that every toy's software actually goes through the pipeline.
 
   "It's what I warned you about yesterday," you tell them. "A check never covers more than its list of targets, and nothing in the results will ever tell you that the list is short. The only way to know is to count it against a second list."
 
   Amka's heavy brow sinks even lower. "Then our list comes from the wrong place. It should say which toys exist. Right now it says which builds happened to go through the pipeline."
 
-  Without a word, Oda loads the assembly orders into the registry. Now it lists all 1,012 toys, and thirty-eight of them have nothing underneath.
+  Without a word, Oda loads the assembly orders into the asset inventory. Now it lists all 1,012 toys, and thirty-eight of them have nothing underneath.
 
   Pell runs the sweep again, with noticeably less ceremony. This time 1,012 toys come back. He opens one of the thirty-eight — a singing snow globe.
 
@@ -102,7 +102,7 @@ story: |
 
   Amka returns to the two question marks she left on the whiteboard yesterday: how many different components, and how many of them come back with a finding?
 
-  "The registry has 4,318 components," Oda reads from her screen. "Sixty of them came back with a finding."
+  "The asset inventory has 4,318 components," Oda reads from her screen. "Sixty of them came back with a finding."
 
   Amka does the sum out loud. "Sixty components, a quarter of an hour to read each… fifteen hours. Not two hundred and fifty."
 
@@ -122,7 +122,7 @@ story: |
 
   At the top of the walk sits a risk that the team wrote down on its first Friday, `incomplete-inventory`: once a toy leaves, nobody can go back and record which software it carries. The appetite for it is `Low`, so the snow globe waits.
 
-  "We wrote that before we even knew what a registry was," Amka says, shaking her head.
+  "We wrote that before we even knew what an asset inventory was," Amka says, shaking her head.
 
   Oda gets up from her desk. Thirty-eight toys are still built outside the pipeline, and now she can tell whoever builds each one exactly why that has to change.
 

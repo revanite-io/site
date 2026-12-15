@@ -29,13 +29,13 @@ text: |
             reference-id: north-pole-controls
             entry-id: {NP-INV-01.01}
           result: {Failed}
-          message: The registry lists this toy, with no bill of materials under it.
+          message: The asset inventory lists this toy, with no bill of materials under it.
           {recommendation}: Move the snow globe’s build into the pipeline so it writes the bill of materials, then run the toy again.
           # ... description, applicability, steps, start, end ...
 decoys:
   inventory: The inventory is where this entry came from. A log has its own word for the thing that was checked, and it’s the word the pipeline’s list uses too.
   NP-VULN-01.01: That’s a vulnerability requirement, the lookup of every component. This blank wants the inventory one, which asks whether the list of components was recorded at all.
-  Not Run: The check ran. It looked in the registry and found the toy with nothing under it. `Not Run` is for a check that was skipped.
+  Not Run: The check ran. It looked in the asset inventory and found the toy with nothing under it. `Not Run` is for a check that was skipped.
   Not Applicable: The snow globe carries software, so it’s in the `digital-toys` group and the requirement applies to it.
   evidence: Evidence is what a check looked at. This line says what should happen next.
 correct: Now the snow globe has a log. It names the toy as its target, says which requirement wasn’t met, and says what to do about it. The run goes red and an elf is called, which is exactly what didn’t happen the first time.

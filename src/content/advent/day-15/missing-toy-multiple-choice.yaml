@@ -12,8 +12,8 @@ options:
     hint: A skipped check would still be written down, as a result about a target. Where did the sweep’s list of targets come from?
   - text: The results flagged them, but nobody scrolled far enough to see
     hint: Oda scrolled through twice. Every log names its target. Could any log name a toy that was never a target?
-  - text: The sweep’s targets came from the registry, and these toys were never in it
+  - text: The sweep’s targets came from the asset inventory, and these toys were never in it
     answer: true
   - text: The scanners crashed on them, so their runs never finished
     hint: A crash would leave a run that ended badly, for a target. Did a run ever start for these toys?
-correct: A run writes logs for its targets and for nothing else. The targets came from the registry, and these toys never made it in, so nothing ran for them. There’s no log, no red run, and no elf called. The only way to find them was to count against a second list.
+correct: A run writes logs for its targets and for nothing else. The targets came from the asset inventory, and these toys never made it in, so nothing ran for them. There’s no log, no red run, and no elf called. The only way to find them was to count against a second list.
