@@ -105,8 +105,8 @@ in this directory, with Eddie's rulings of 2026-12-13 applied, then revised the 
 
 ### Day 14 (Mon): Each Component, Once
 - Santa wakes you and shows you the toys held back in a final assembly workshop. He explains his own bargain and the elves' small Christmas (reduced deliveries after the licensing incident).
-- Amka's arithmetic: 300,000 toys waiting, about a thousand kinds, a quarter of an hour each, and fifty-five elf-hours before the sleigh.
-- The quarter hour is an elf reading a finding, and the same components sit in many toys. The team designs one database holding every bill of materials. It is a big build, so Pell builds it overnight, over the hour limit again, with Amka's leave.
+- Amka's arithmetic: 300,000 toys waiting, about a thousand kinds, a quarter of an hour each, which is half of every elf's day until the sleigh. The hour-a-day limit is not mentioned (Eddie, 2026-12-14: it's worn out).
+- The quarter hour is an elf reading a finding, and the same components sit in many toys. The team designs one database holding every bill of materials. It is a big build, so Pell builds it overnight.
 - In the design, the scanners are pointed at components: each is looked up once and its report kept. A report older than a day is looked up again.
 - Each toy still gets its own Evaluation Logs. Their evidence now cites the stored report by `source`: reference-id, coordinate and digest.
 - Exercises: the evidence item in the bear's log, what the tablet's log will hold for the same report, and a true/false on what a digest shows.
@@ -131,7 +131,7 @@ in this directory, with Eddie's rulings of 2026-12-13 applied, then revised the 
 - Exercises: the parked build-or-buy sort, inline versus source for a 4 MB report, and one evidence id shared by two assessments. (Writing an evidence item and the true/false on whether Gemara checks reports moved to Day 14.)
 
 ### Day 17 (Thu): The Weekly Review (proposed)
-- Amka unfolds Pell's sheet of hours. His all-nighter blew the hour-a-day limit, and so did his second night, building the database after Day 14 (that one with Amka's leave).
+- Amka unfolds Pell's sheet of hours. His all-nighter blew the hour-a-day limit, and so did his second night, building the database after Day 14 (Day 14 itself doesn't mention the limit).
 - She writes a hand-made Evaluation Log: NP-TIME-01.01, Failed. Its target is the team's process, not a toy.
 - Pell asks for Not Run. Oda explains why not.
 - A recommendation is added. Nothing goes red, because this check gates no toy.
