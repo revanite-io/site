@@ -1,7 +1,8 @@
-# Gemara treats evidence as opaque (evidence.cue, Gemara main 879a71c): a digest "says what the content was
-# when cited", and nothing in the schema reads the report.
+# An evidence item describes a file, it doesn't vouch for it (evidence.cue, Gemara main 879a71c): a digest
+# "says what the content was when cited". Don't write "Gemara reads/doesn't read" anything: Gemara is a model,
+# specs and SDKs, so of course it reads nothing (Eddie, 2026-12-14). Talk about what the log or digest says.
 type: true-false
 statement: The digest in an evidence item shows that what the scanner’s report says is correct.
 answer: false
-correct: Gemara never reads the evidence. The digest shows only that the file a reader opens is, byte for byte, the one the plugin read. What the report says is still for an elf to read and judge.
+correct: The digest shows only that the file a reader opens is, byte for byte, the one the plugin read. Nothing in the log vouches for what the report says. That’s still for an elf to read and judge.
 hint: A digest is worked out from the bytes of the file, whatever they say. Would a report with a mistake in it have no digest?

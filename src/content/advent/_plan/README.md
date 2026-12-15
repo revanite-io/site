@@ -113,7 +113,7 @@ Plot points:
 - The parked build-or-buy scene, as written in `_parked/build-or-buy/README.md`.
 - The scanner reports are too big to paste into a log. A log carries small evidence inline and points
   at large evidence where it lives, with a digest so a reader knows it's the same file.
-- Gemara doesn't read the evidence. It only makes the trail followable.
+- A log doesn't vouch for its evidence. It only makes the trail followable: where the file is, and which bytes.
 - Decision on build or buy: Eddie's call (see open questions).
 
 Exercises:
@@ -122,8 +122,8 @@ Exercises:
 2. `multiple-choice`: a 4 MB scanner report. Inline `payload`, or `source`? (Source, with a digest.)
 3. `fill-in-the-blank`, `layout: code`: one evidence item on an assessment: `id`, `type`,
    `collected-at`, `source.reference-id`, `source.digest`.
-4. `true-false`: Gemara checks that a scanner report is correct. (False: evidence is opaque; Gemara
-   checks that the reference resolves and the digest is well formed.)
+4. `true-false`: the digest shows that a scanner report is correct. (False: it pins the bytes, not what they
+   say; validating the log against the schema checks only that the source is declared and the digest well formed.)
 5. `multiple-choice`: two assessments rest on the same report. How does the log say so? (The same
    evidence `id` in both lists; one id names one item.)
 

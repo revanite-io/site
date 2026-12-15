@@ -129,8 +129,8 @@ in this directory, with Eddie's rulings of 2026-12-13 applied, then revised the 
 - Thousands of logs sit in a shared folder, and nobody can find the bear's. The team's own NP-REC-01.01 requires a searchable store.
 - Day 10 planned a daily check that every record can be found in the record store. The story has to say who was meant to run it.
 - Build or buy is a new scene for readers: the parked one was never published. The team **buys** a Gemara-native record store.
-- Evidence by source and digest, and that Gemara doesn't read it, were taught on Day 14. What is left here is inline `payload` for small items.
-- Exercises: the parked build-or-buy sort, inline versus source for a 4 MB report, and one evidence id shared by two assessments. (Writing an evidence item and the true/false on whether Gemara checks reports moved to Day 14.)
+- Evidence by source and digest, and that a digest pins the bytes without vouching for what they say, were taught on Day 14. What is left here is inline `payload` for small items.
+- Exercises: the parked build-or-buy sort, inline versus source for a 4 MB report, and one evidence id shared by two assessments. (Writing an evidence item and the true/false on whether a digest shows a report is correct moved to Day 14.)
 
 ### Day 17 (Thu): The Weekly Review (proposed)
 - Amka unfolds Pell's sheet of hours. His all-nighter blew the hour-a-day limit. (Day 14 no longer has him build the registry overnight.)
