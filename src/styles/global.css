@@ -618,6 +618,15 @@
   font-style: italic;
   transform: rotate(-0.4deg);
 }
+/* A ticked list in a note (Markdown `- [x]`): the box replaces the bullet. */
+.prose .elf-note .contains-task-list {
+  list-style: none;
+  padding-left: 0;
+}
+.prose .elf-note .task-list-item input {
+  margin-right: 0.4em;
+  accent-color: var(--advent-green);
+}
 .prose .elf-note > :first-child {
   margin-top: 0;
 }

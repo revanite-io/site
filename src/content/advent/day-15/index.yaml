@@ -66,11 +66,19 @@ story: |
 
   It takes one morning.
 
-  By the time the lunch trays are cleared, all three things on Amka's list exist.
+  By the time the lunch trays are cleared, Amka has copied her list onto a sheet of paper and pinned it beside the whiteboard. Every box on it is ticked.
 
-  1. Oda has an open source asset inventory running. There was nothing to build, only something to install.
-  2. Pell's pipeline step has written a bill of materials for everything the pipeline builds, toys and parts alike. Oda has loaded every one of them into the asset inventory.
-  3. Pell's plugin files each scanner's report in the record store.
+  <aside class="elf-note">
+
+  **Before the sweep**
+
+  - [x] An asset inventory that holds every bill of materials. **Oda**
+  - [x] A pipeline step that writes a bill of materials for everything built here. **Pell**
+  - [x] A plugin that files each scanner's report in the record store. **Pell**
+
+  </aside>
+
+  Oda's box was ticked first. There was nothing to build, only something to install. Then Pell's pipeline step wrote a bill of materials for everything the pipeline builds, toys and parts alike, and Oda loaded every one of them into the asset inventory.
 
   The pipeline writes the list of targets now, too — one target for each toy in the asset inventory. Only two days ago, Pell was typing that list by hand.
 
