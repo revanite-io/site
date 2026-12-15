@@ -140,7 +140,7 @@ story: |
 
   {% include "trace-up-match-pairs.yaml" %}
 
-  At the top of the walk sits a risk that the team wrote down on its first Friday, `incomplete-inventory`: once a toy leaves, nobody can go back and record which software it carries. The appetite for it is `Low`, so the snow globe waits.
+  At the top of the walk sits a risk that the team wrote down on its first Friday, `incomplete-inventory`. Once a toy leaves, nobody can go back and record which software it carries. The risk appetite for it is `Low`: the North Pole will accept very little of this risk, so the snow globe is held back.
 
   "We wrote that before we even knew what an asset inventory was," Amka says, shaking her head.
 

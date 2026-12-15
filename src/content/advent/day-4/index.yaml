@@ -50,6 +50,8 @@ story: |
   
   {% include "where-appetite-lives-multiple-choice.yaml" %}
   
+  An appetite says how much of a risk the North Pole is willing to accept. The higher the appetite, the more of that risk the elves will let slide; the lower it is, the less they'll put up with.
+
   You pull up a template risk catalog and fill in the details, focusing on the risks that the elves won't accept.
   
   {% include "risk-catalog-fill-in-the-blank.yaml" %}
