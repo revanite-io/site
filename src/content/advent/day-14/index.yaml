@@ -21,11 +21,13 @@
 #   Logs live in the Gemara system of record, which in the story is the record store. A log's `target` is the
 #   only link between the two. Claude's choice, not ruled: the scanners' reports stay in the record store too,
 #   as the evidence the logs cite, so nothing that was found sits in the inventory.
+# - Targets and depth (Eddie): the asset inventory targets the toys (products with digital elements); the
+#   thousand is how many unique ones are waiting to be packed. The registry also holds a bill of materials for
+#   every transitive dependency, mostly written by the North Pole's own CI/CD.
 # - The registry is a big build, so it happens overnight, not between paragraphs: today the team designs it on
 #   the whiteboard, and Pell builds it tonight. The hour-a-day limit is not mentioned anywhere today (Eddie: it's worn out). The log in the
 #   first exercise is Pell's hand-edited sketch of what the plugin should write, not a run.
-# - The Gemara lesson is shared evidence (pulled forward from the plan's Day 16). Recursion into components
-#   that have a bill of materials of their own is Day 15's.
+# - The Gemara lesson is shared evidence (pulled forward from the plan's Day 16).
 #
 # Claude's reading, not a ruling: Amka's quarter of an hour per toy is an elf reading what the scanners found
 # (Day 11: the scanners take seconds; Day 10: Pell spent a quarter of an hour on the font library).
@@ -109,7 +111,7 @@ story: |
   
   Amka has written a single number on the whiteboard and circled it twice: 300,000.
 
-  "Toys waiting for a go or a no-go," she says. "About a thousand different kinds; the rest are copies. At a quarter of an hour each, that's two hundred and fifty hours of checking. With five of us and eleven days until the sleigh leaves, that's every one of us checking for half of each day, and nobody left to fix what we find."
+  "Toys waiting for a go or a no-go," she says. "Every one has software in it, and every one is waiting to be packed. About a thousand different kinds; the rest are copies. At a quarter of an hour each, that's two hundred and fifty hours of checking. With five of us and eleven days until the sleigh leaves, that's every one of us checking for half of each day, and nobody left to fix what we find."
 
   Pell opens his mouth, and Amka cuts him off. "And no, we're not checking a sample. Every kind of toy gets looked at."
 
@@ -125,17 +127,21 @@ story: |
 
   Nobody knows. Every kind of toy is supposed to have a bill of materials in the record store, but the record store is still a shared folder, and nobody can ask a folder which toys carry a component. Sandabütz's first policy asked for a central inventory two weeks ago. Today is the first time anyone has actually needed it.
 
-  So they need something they can ask. Pell draws it on the whiteboard, under Amka's number: a registry that holds every bill of materials and nothing else, with a row for each component of each toy.
+  So they need something they can ask. Pell draws it on the whiteboard, under Amka's number: a registry that holds bills of materials and nothing else. At the top are the toys, one entry for each of the thousand kinds. Under each toy is its bill of materials, and under each component is a bill of materials of its own, all the way down.
+
+  "Most of those don't exist," Oda says. "A workshop files one for the toy. Nobody files one for the font library."
+
+  "Then the pipeline writes them," Pell says. "Nearly everything in a toy is built here, and everything built here goes through it."
 
   "Why not keep it all in the record store, and make that a database?" Oda asks.
 
-  You tell her they're two different things. The registry is an asset inventory: it says what exists and what it's made of, whether or not anyone has ever checked it. The record store is the system of record: it holds what was required and what was found, which for this team means the Evaluation Logs and the evidence under them. A log's `target` names something in the inventory, and that's the only place the two meet.
+  You tell her they're two different things. The registry is an asset inventory: it says what exists and what it's made of, whether or not anyone has ever checked it. The toys at the top are the targets, the things an evaluation is about. Everything underneath is there so that a toy's check can see all the way into it. The record store is the system of record: it holds what was required and what was found, which for this team means the Evaluation Logs and the evidence under them. A log's `target` names a toy in the inventory, and that's the only place the two meet.
 
   {% include "inventory-or-record-sort.yaml" %}
 
   "Then we've been pointing the scanners at the wrong thing," Amka says. "Point them at the components. Look each one up once, and keep the report next to it."
 
-  Pell adds the plugin's loader to the drawing. It will ask the registry which components a toy is built from. For each one, it looks in the record store for a report. If a report is there, the loader takes it. If there isn't one, it runs the scanners on that one component and files what they say.
+  Pell adds the plugin's loader to the drawing. It will ask the registry for everything under a toy, at every level. For each component, it looks in the record store for a report. If a report is there, the loader takes it. If there isn't one, it runs the scanners on that one component and files what they say.
 
   "A report from last week doesn't know about a vulnerability published this morning," Oda says.
 
@@ -169,7 +175,7 @@ story: |
 
   Amka writes a second question mark beside the first.
 
-  "And none of it exists," Oda says. "A registry, something to load a thousand bills of materials into it, and a new loader for the plugin. That isn't an afternoon's work."
+  "And none of it exists," Oda says. "A registry, a pipeline job that writes a bill of materials for everything we build, and a new loader for the plugin. That isn't an afternoon's work."
 
   "It's a night's," Pell says.
 

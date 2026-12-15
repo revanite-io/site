@@ -9,7 +9,7 @@ bins:
   "Asset inventory: the registry":
     - "Which toys carry the font library?"
     - "Which components is the story tablet built from?"
-    - "How many kinds of toy are there?"
+    - "What is the font library itself built from?"
   "System of record: the record store":
     - "What result did the bear get on Saturday?"
     - "Which requirements was the bear checked against?"
