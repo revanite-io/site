@@ -65,6 +65,14 @@ const jsonLd: object[] = [
     author: authors.map((a) => ({ '@type': 'Person', name: a.data.name, ...(a.data.url && { url: a.data.url }) })),
     publisher: { '@type': 'Organization', name: 'Revanite', url: 'https://revanite.io' },
     ...(data.image && { image: new URL(data.image, Astro.site).toString() }),
+    // Advent descriptions are story hooks, so say here what the series teaches, for search and AI agents.
+    ...(advent && {
+      learningResourceType: 'Tutorial',
+      about: ['Automated governance', 'EU Cyber Resilience Act (CRA) compliance', 'Gemara', 'GRC engineering'],
+    }),
+    ...(series && {
+      isPartOf: { '@type': 'CreativeWorkSeries', name: series.data.title, url: new URL(section.href, Astro.site).toString() },
+    }),
   },
   {
     '@context': 'https://schema.org',
