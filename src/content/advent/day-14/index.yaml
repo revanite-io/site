@@ -1,4 +1,5 @@
 # Opening scene by Eddie; the rest written by Claude in Eddie's style (2026-12-14).
+# Prose reworked 2026-12-15 into the voice of the prologue and Day 1 (Eddie's request); facts and exercises unchanged.
 #
 # Goal: the team needs an asset inventory (a bill of materials registry) that is separate from its system of
 # record (the record store). With one, an elf reads each finding once and asks the inventory which other toys
@@ -126,55 +127,55 @@ story: |
 
   You eat quickly, then make your way down to the SD building.
   
-  Amka has written a single number on the whiteboard and circled it twice: 300,000.
+  Amka is waiting at the whiteboard when you arrive. She has written a single number on it and circled it twice: 300,000.
 
-  "Toys waiting for a go or a no-go," she says. "Every one has software in it, and every one is waiting to be packed. About a thousand different kinds; the rest are copies. At a quarter of an hour each, that's two hundred and fifty hours of checking. With five of us and eleven days until the sleigh leaves, that's every one of us checking for half of each day, and nobody left to fix what we find."
+  "Toys waiting for a go or a no-go," she says, without bothering with a greeting. "Every one has software in it, and every one is waiting to be packed. About a thousand different kinds; the rest are copies. At a quarter of an hour each, that's two hundred and fifty hours of checking. With five of us and eleven days until the sleigh leaves, that's every one of us checking for half of each day, and nobody left to fix what we find."
 
-  Pell opens his mouth, and Amka cuts him off. "And no, we're not checking a sample. Every kind of toy gets looked at."
+  Pell opens his mouth, and Amka cuts him off before a single word escapes. "And no, we're not checking a sample. Every kind of toy gets looked at."
 
   {% if santa-walk-choice %}
-  You think back to Santa on the ice this morning, warning you that the elves might try to cut corners.
+  You think back to Santa on the ice this morning, warning you that the elves might try to cut corners. Perhaps he doesn't know this particular elf very well.
   {% endif %}
 
   "Where does the quarter of an hour go?" you ask. "The scanners finish in seconds."
 
-  "Into the reading," Oda says. "A scanner finds something, the run goes red, and somebody has to understand what it found. Pell spent a quarter of an hour in my font library on Thursday."
+  "Into the reading," Oda answers. "A scanner finds something, the run goes red, and somebody has to understand what it found. Pell spent a quarter of an hour in my font library on Thursday."
 
-  "That font library isn't only in the bear," Pell says. "Anything with a screen has to draw letters, and the story tablet has a screen. How many of the thousand carry it?"
+  "That font library isn't only in the bear," Pell says, finally getting a word in. "Anything with a screen has to draw letters, and the story tablet has a screen. How many of the thousand carry it?"
 
-  Nobody knows. Every kind of toy is supposed to have a bill of materials in the record store, but the record store is still a shared folder, and nobody can ask a folder which toys carry a component. Sandabütz's first policy asked for a central inventory two weeks ago. Today is the first time anyone has actually needed it.
+  The three elves look at one another. Nobody knows. Every kind of toy is supposed to have a bill of materials in the record store, but the record store is still just a shared folder… and nobody can ask a folder which toys carry a component. Sandabütz's first policy asked for a central inventory two weeks ago. Today is the first time that anyone has actually needed it.
 
-  "What is a central inventory, though?" Pell asks. "Sandabütz's policy never said."
+  "What is a central inventory, though?" Pell asks, scratching his head with one long finger. "Sandabütz's policy never said."
 
-  You tell him it's a plain thing. An asset inventory is a list of the things you answer for. For this team, that's every kind of toy with software in it: about a thousand lines. It doesn't say whether a toy is safe. It says that the toy exists, and what it's made of.
+  You tell him that it's a plainer thing than it sounds. An asset inventory is a list of the things you answer for. For this team, that means every kind of toy with software in it — about a thousand lines. It doesn't say whether a toy is safe. It only says that the toy exists, and what it's made of.
 
-  Every check needs something to point at, and the inventory is where those things come from. A toy that isn't on the list never gets checked, and nothing tells you it was missed.
+  "Every check needs something to point at," you continue, "and the inventory is where those things come from. A toy that isn't on the list never gets checked, and nothing tells you it was missed."
 
-  Pell draws theirs on the whiteboard, under Amka's number: a registry of bills of materials. At the top are the toys, one entry for each of the thousand kinds. Under each toy is its bill of materials, and under each component is a bill of materials of its own, all the way down.
+  Pell hops up to draw theirs on the whiteboard, just beneath Amka's number: a registry of bills of materials. At the top are the toys, one entry for each of the thousand kinds. Under each toy is its bill of materials, and under each component is a bill of materials of its own, all the way down.
 
-  "Most of those don't exist," Oda says. "A workshop files one for the toy. Nobody files one for the font library."
+  "Most of those don't exist," Oda points out. "A workshop files one for the toy. Nobody files one for the font library."
 
-  "Then the pipeline writes them," Pell says. "Nearly everything in a toy is built here, and everything built here goes through it."
+  "Then the pipeline writes them," Pell says with a shrug. "Nearly everything in a toy is built here, and everything built here goes through it."
 
-  "Isn't that the record store?" Oda asks.
+  Oda narrows her eyes at the drawing. "Isn't that the record store?"
 
-  You tell her it's a different kind of question. The inventory talks about toys: what exists, and what it's made of. It would read the same if nobody had ever run a check. The record store talks about checks: what was required, and what was found. That's the Evaluation Logs and the evidence under them.
+  You tell her that it's a different kind of question. The inventory talks about toys: what exists, and what it's made of. It would read exactly the same if nobody had ever run a check. The record store talks about checks: what was required, and what was found. That's the Evaluation Logs, and the evidence beneath them.
 
-  How the two get built can wait. What matters today is that everyone asks the right one. A log's `target` names a toy in the inventory, and that's where the two meet.
+  How the two get built can wait for another day. What matters today is that everyone asks the right one. A log's `target` names a toy in the inventory, and that's the one place where the two meet.
 
   {% include "inventory-or-record-sort.yaml" %}
 
-  "Then the scanners aren't what's slow," Amka says. "We are. Read each finding once, then ask the registry which other toys carry that component, and go to them while it's fresh."
+  Amka taps the 300,000 with her marker. "Then the scanners aren't what's slow. We are. Read each finding once, then ask the registry which other toys carry that component, and go to them while it's fresh."
 
-  Pell adds the plugin to the drawing. It will keep scanning each toy whole, because that takes seconds. What changes is where the reports go. On Saturday they stayed wherever the scanners left them. In the drawing, each one is filed in the record store under its toy.
+  Pell adds the plugin to his drawing. It will keep scanning each toy whole, since that only takes seconds. What changes is where the reports go. On Saturday they stayed wherever the scanners happened to leave them. In the drawing, each one is filed in the record store under its toy.
 
-  "A report from last week doesn't know about a vulnerability published this morning," Oda says.
+  "A report from last week doesn't know about a vulnerability published this morning," Oda objects.
 
-  "Then every report gets filed with the time it was collected," Pell says. "Anything older than a day, the toy gets scanned again."
+  "Then every report gets filed with the time it was collected," Pell replies without missing a beat. "Anything older than a day, the toy gets scanned again."
 
-  The bear's log will still cite one report from each scanner, as it did on Saturday. What changes is where they point. Each evidence item's `source` names the record store, gives the report's place in it, and carries a digest, which is a fingerprint of the file's contents. Anyone who opens the log next year can find the exact report it rested on.
+  The bear's log will still cite one report from each scanner, just as it did on Saturday. What changes is where they point. Each evidence item's `source` names the record store, gives the report's place in it, and carries a digest — a fingerprint of the file's contents. Anyone who opens the log next year will be able to find the exact report that it rested on.
 
-  Pell opens Saturday's log for the bear and edits it by hand into what the plugin should write once all of this exists.
+  Pell sits back down, opens Saturday's log for the bear, and begins editing it by hand into what the plugin should write once all of this exists.
 
   {% include "shared-report-fill-in-the-blank.yaml" %}
 
@@ -182,24 +183,24 @@ story: |
 
   "And I'll already know what it is," Oda says. "But whether the tablet is affected is still the tablet's question. My statement is about the bear."
 
-  Pell leans back in his chair. "And the digest proves the report is right."
+  Pell leans back in his chair, looking rather pleased with himself. "And the digest proves the report is right."
 
   {% include "digest-proves-true-false.yaml" %}
 
-  "It proves the report is the same one," Oda says. "If somebody edits that file next week, the digest in the bear's log stops matching, and whoever opens it knows. What the report says is still ours to read."
+  "It proves the report is the same one," Oda corrects him. "If somebody edits that file next week, the digest in the bear's log stops matching, and whoever opens it knows. What the report says is still ours to read."
 
-  Amka goes back to the whiteboard and writes a question mark under the 300,000.
+  Amka returns to the whiteboard and writes a question mark beneath the 300,000.
 
-  "A thousand kinds of toy," she says. "How many different components? And how many of those come back with a finding? That's how many quarter hours we owe."
+  "A thousand kinds of toy," she says, thinking aloud. "How many different components? And how many of those come back with a finding? That's how many quarter hours we owe."
 
-  "The registry can count the components," Pell says. "The findings take a run over all of it."
+  "The registry can count the components," Pell offers. "The findings take a run over all of it."
 
-  "And it can only count what's in it," Oda says. "Nobody has checked that every kind of toy filed a bill of materials."
+  "And it can only count what's in it," Oda adds. "Nobody has checked that every kind of toy filed a bill of materials."
 
-  Amka writes a second question mark beside the first.
+  Amka sighs, and writes a second question mark beside the first.
 
-  "And none of it exists," Oda says. "A registry, a pipeline job that writes a bill of materials for everything we build, and a plugin that files its reports in the record store."
+  "And none of it exists," Oda continues, counting on her long fingers. "A registry, a pipeline job that writes a bill of materials for everything we build, and a plugin that files its reports in the record store."
 
-  "Tonight," Pell says.
+  "Tonight," Pell says, with a gleam in his eye.
 
-  "Tomorrow," Amka says. "We know what we'll ask it. Tomorrow we decide how it gets built, all of us, before anyone writes a line."
+  "Tomorrow," Amka says firmly. "We know what we'll ask it. Tomorrow we decide how it gets built — all of us, before anyone writes a line."

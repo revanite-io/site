@@ -196,9 +196,9 @@ story: |
 
   </details>
 
-  Oda runs a finger down the printout and stops at her own control. Three requirements, each one short, each with a single MUST.
+  Oda runs a long finger down the printout and stops at her own control. It has three requirements, each one short, and each with a single MUST.
 
-  "Every one of these passes or fails on its own," she says. "If a requirement asks for two things, the log can only say it failed, not which half."
+  "Every one of these passes or fails on its own," she says, with a hint of pride. "If a requirement asks for two things, the log can only say it failed, not which half."
 
   Pell pulls Tuesday's Control Catalog from the pile and reads NP-VULN-01.01 aloud.
 
@@ -206,27 +206,27 @@ story: |
 
   {% include "requirement-idioms-sort.yaml" %}
 
-  Pell crosses out the second half of NP-VULN-01.01 and writes it underneath as NP-VULN-01.03, so a log can fail the recording without failing the lookup.
+  With a satisfied nod, Pell crosses out the second half of NP-VULN-01.01 and writes it underneath as NP-VULN-01.03, so that a log can fail the recording without failing the lookup.
 
-  Then the policy. Amka reads it from the top, and most of it goes quickly. The maturity model comes out and Wednesday's Guidance Catalog goes in. The new Control Catalog is imported beside Tuesday's.
+  With the controls settled, the team finally turns to the policy. Amka reads it aloud from the top, and most of it goes quickly. The maturity model comes out, and Wednesday's Guidance Catalog goes in. The new Control Catalog is imported right beside Tuesday's.
 
-  The gate takes no time at all. It has said the same thing since Sunday: a toy with a known vulnerability stays back until it's patched, or until a VEX statement shows the toy isn't affected. Oda adds one clause, that anything on CISA's Known Exploited Vulnerabilities list gets patched first. Amka writes down the risk the gate has been answering all week, a toy shipping with a vulnerability that can be exploited in it, and the policy lists it as mitigated.
+  The gate takes no time at all, since it has said the same thing since Sunday: a toy with a known vulnerability stays back until it's patched, or until a VEX statement shows that the toy isn't affected. Oda adds a single clause, that anything on CISA's Known Exploited Vulnerabilities list gets patched first. Then Amka writes down the risk that the gate has been answering all week — a toy shipping with a vulnerability that can be exploited in it — and the policy lists it as mitigated.
 
-  She stops at the adherence section. "This is the part we never finished."
+  Amka's reading slows to a halt at the adherence section. "This is the part we never finished."
 
-  The policy imports two Control Catalogs with fourteen requirements between them, and it says how exactly one of them gets checked. That's Tuesday's assessment plan for the lookup, and it still reads *By hand, until the elves automate it.*
+  She isn't exaggerating. The policy imports two Control Catalogs with fourteen requirements between them, and it says how exactly one of them gets checked. That's Tuesday's assessment plan for the lookup, which still reads *By hand, until the elves automate it.*
 
   "Monday was for finding out what a scan is," Pell says. "We found out. Five elves aren't looking up every component of every toy by hand."
 
-  You tell them an assessment plan is where a policy says so. Each plan names one requirement, how often it gets checked, and whether the check is `Manual` or `Automated`. The mode describes the check, not the work being checked.
+  You tell them that an assessment plan is exactly where a policy says so. Each plan names one requirement, how often it gets checked, and whether the check is `Manual` or `Automated`. Keep in mind, you add, that the mode describes the check… not the work being checked.
 
   {% include "assessment-plans-sort.yaml" %}
 
-  Two requirements in the new catalog lean on the policy for a number. NP-RESP-01.01 wants a response "within the time the policy sets," and NP-TIME-01.01 wants a review "against the limit the policy sets." The policy has never set either one.
+  As the team works down the list, you notice that two requirements in the new catalog lean on the policy for a number. NP-RESP-01.01 wants a response "within the time the policy sets," and NP-TIME-01.01 wants a review "against the limit the policy sets." The policy has never set either one.
 
-  "One day for a response," Amka says. "And no elf on this team spends more than an hour a day on any of it."
+  "One day for a response," Amka decides on the spot. "And no elf on this team spends more than an hour a day on any of it."
 
-  A Gemara policy can attach a `constraint` to a catalog it imports, so the numbers go there, each pointing at the requirement it completes.
+  Thankfully, a Gemara policy can attach a `constraint` to a catalog that it imports. So the numbers go there, each one pointing at the requirement it completes.
 
   {% include "policy-pass-fill-in-the-blank.yaml" %}
 
@@ -522,7 +522,7 @@ story: |
 
   </details>
 
-  While Amka saves the policy, Oda turns her laptop around. She has been in the font library's source since Tuesday, and she's done.
+  While Amka saves the policy, Oda turns her laptop around with the smallest of smiles. She has been buried in the font library's source since Tuesday, and she's finally done.
 
   <aside class="elf-note">
 
@@ -536,12 +536,12 @@ story: |
 
   </aside>
 
-  Pell reads the reason, then opens the font library's source and reads that too. It takes him a quarter of an hour. Then he signs on the line.
+  Pell reads the reason, then opens the font library's source and reads that too. It takes him a quarter of an hour, and nobody says a word while he does it. Then he signs on the line.
 
-  "NP-RESP-02.02 and .03," he says. "First ones."
+  "NP-RESP-02.02 and .03," he says with a grin. "First ones."
 
-  Amka counts down the assessment plans. Twelve say Automated, two say Manual.
+  Amka counts her way down the assessment plans. Twelve say Automated, and two say Manual.
 
   "Policy's locked," she says, and caps her pen. "And twelve of these are waiting on something that can run them. Nothing in this building can."
 
-  On your way out you pass the talking bear, still on its shelf by the door, with a signed VEX statement tucked under one arm. Tomorrow it gets scanned again, and this time it won't take time away from any elf.
+  On your way out, you pass the talking bear. It's still sitting on its shelf by the door, now with a signed VEX statement tucked under one arm. Tomorrow it gets scanned again… and this time, it won't take time away from any elf.
