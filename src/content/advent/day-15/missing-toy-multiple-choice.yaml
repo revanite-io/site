@@ -1,17 +1,19 @@
 # The day's one lesson (Eddie, 2026-12-14): a sweep writes a log only for a toy on its list of targets, so a toy
 # the registry doesn't list doesn't come back Failed; it doesn't come back at all.
 # Day 14 foreshadows it ("A toy that isn't on the list never gets checked, and nothing tells you it was missed").
-# Pell's line just before this plants the tempting wrong answer on purpose.
+# Asks why nothing flagged the toys, not what the sweep wrote (Eddie, 2026-12-15): the story has already shown
+# 974 logs, so "what was written" was a trick question. Each wrong option is a belief about checks that leaves a trace.
+# Kept the file name: it is the id readers' saved progress uses.
 # Options render in file order, so the answer is not first.
 type: multiple-choice
-question: "Thirty-eight kinds of toy are on the workshops’ assembly orders but not in the registry. What did the sweep write for each of them?"
+question: "Nothing in the sweep’s results pointed to these thirty-eight toys. Why not?"
 options:
-  - text: An Evaluation Log with `Failed` on NP-INV-01.01, the requirement to record a bill of materials
-    hint: That’s the log the team would want. But the plugin only checks a requirement for a toy it was pointed at. Were these thirty-eight among the targets?
-  - text: An Evaluation Log with `Not Run` on every requirement
-    hint: "`Not Run` is still a result, written into a log about a target. Were these toys targets?"
-  - text: Nothing. No log for any of them
+  - text: The plugin skips any toy that has no bill of materials
+    hint: A skipped check would still be written down, as a result about a target. Where did the sweep’s list of targets come from?
+  - text: The results flagged them, but nobody scrolled far enough to see
+    hint: Oda scrolled through twice. Every log names its target. Could any log name a toy that was never a target?
+  - text: The sweep’s targets came from the registry, and these toys were never in it
     answer: true
-  - text: An Evaluation Log with `Unknown` at the top
-    hint: "`Unknown` is what a check writes when it ran against a target and nobody can tell what happened. Did a check ever start for these toys?"
-correct: A run writes logs for its targets and for nothing else. These toys were never targets, so nothing ran for them. There’s no log, no red run, and no elf called. The only way to find them was to count against a second list.
+  - text: The scanners crashed on them, so their runs never finished
+    hint: A crash would leave a run that ended badly, for a target. Did a run ever start for these toys?
+correct: A run writes logs for its targets and for nothing else. The targets came from the registry, and these toys never made it in, so nothing ran for them. There’s no log, no red run, and no elf called. The only way to find them was to count against a second list.
