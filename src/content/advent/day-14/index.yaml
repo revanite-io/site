@@ -21,6 +21,9 @@
 #   Logs live in the Gemara system of record, which in the story is the record store. A log's `target` is the
 #   only link between the two. Claude's choice, not ruled: the scanners' reports stay in the record store too,
 #   as the evidence the logs cite, so nothing that was found sits in the inventory.
+# - The day opens its SD scene with a plain introduction to the asset inventory (Eddie: without it he couldn't
+#   tell what the day taught). The bill of materials registry IS the asset inventory, one thing, not two.
+#   Everything else stays: one lookup per component, the evidence fields and the digest.
 # - Targets and depth (Eddie): the asset inventory targets the toys (products with digital elements); the
 #   thousand is how many unique ones are waiting to be packed. The registry also holds a bill of materials for
 #   every transitive dependency, mostly written by the North Pole's own CI/CD.
@@ -127,7 +130,13 @@ story: |
 
   Nobody knows. Every kind of toy is supposed to have a bill of materials in the record store, but the record store is still a shared folder, and nobody can ask a folder which toys carry a component. Sandabütz's first policy asked for a central inventory two weeks ago. Today is the first time anyone has actually needed it.
 
-  So they need something they can ask. Pell draws it on the whiteboard, under Amka's number: a registry that holds bills of materials and nothing else. At the top are the toys, one entry for each of the thousand kinds. Under each toy is its bill of materials, and under each component is a bill of materials of its own, all the way down.
+  "What is a central inventory, though?" Pell asks. "Sandabütz's policy never said."
+
+  You tell him it's a plain thing. An asset inventory is a list of the things you answer for. For this team, that's every kind of toy with software in it: about a thousand lines. It doesn't say whether a toy is safe. It says that the toy exists, and what it's made of.
+
+  Every check needs something to point at, and the inventory is where those things come from. A toy that isn't on the list never gets checked, and nothing tells you it was missed.
+
+  Pell draws theirs on the whiteboard, under Amka's number: a registry of bills of materials. At the top are the toys, one entry for each of the thousand kinds. Under each toy is its bill of materials, and under each component is a bill of materials of its own, all the way down.
 
   "Most of those don't exist," Oda says. "A workshop files one for the toy. Nobody files one for the font library."
 
@@ -135,7 +144,7 @@ story: |
 
   "Why not keep it all in the record store, and make that a database?" Oda asks.
 
-  You tell her they're two different things. The registry is an asset inventory: it says what exists and what it's made of, whether or not anyone has ever checked it. The toys at the top are the targets, the things an evaluation is about. Everything underneath is there so that a toy's check can see all the way into it. The record store is the system of record: it holds what was required and what was found, which for this team means the Evaluation Logs and the evidence under them. A log's `target` names a toy in the inventory, and that's the only place the two meet.
+  You tell her the two do different jobs. The inventory says what exists, whether or not anyone has ever checked it. The record store is the system of record: it holds what was required and what was found, which for this team means the Evaluation Logs and the evidence under them. A log's `target` names a toy in the inventory, and that's the only place the two meet.
 
   {% include "inventory-or-record-sort.yaml" %}
 
