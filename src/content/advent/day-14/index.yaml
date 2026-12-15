@@ -21,7 +21,9 @@
 #
 # Claude's reading, not a ruling: Amka's quarter of an hour per toy is an elf reading what the scanners found
 # (Day 11: the scanners take seconds; Day 10: Pell spent a quarter of an hour on the font library).
-# Made up, change freely: that every kind of toy has a bill of materials in the record store, that the story
+# The need for an inventory is only observed here (Eddie, 2026-12-14): the folder can't be queried, and nobody
+# has checked that every kind of toy filed a bill of materials. Day 15 tackles it.
+# Made up, change freely: that every kind of toy is supposed to have a bill of materials in the record store, that the story
 # tablet carries the font library, and that a report older than a day is looked up again. No count of
 # components is given, so Day 15's sweep can set it.
 # VEX statements stay per toy (Oda's is about the bear); only the lookup and its report are shared.
@@ -113,7 +115,7 @@ story: |
 
   "That font library isn't only in the bear," Pell says. "Anything with a screen has to draw letters, and the story tablet has a screen. How many of the thousand carry it?"
 
-  Nobody knows. Every kind of toy has a bill of materials in the record store, but the record store is still a shared folder, and nobody can ask a folder which toys carry a component.
+  Nobody knows. Every kind of toy is supposed to have a bill of materials in the record store, but the record store is still a shared folder, and nobody can ask a folder which toys carry a component. Sandabütz's first policy asked for a central inventory two weeks ago. Today is the first time anyone has needed to ask it a question.
 
   So Pell builds something they can ask. By lunch, every bill of materials is loaded into one database, with a row for each component of each toy. He asks it for the font library, and the list of toys runs off the bottom of his screen.
 
@@ -149,4 +151,6 @@ story: |
 
   "The database can count the components tonight," Pell says. "The findings take a run over all of it."
 
-  "Tomorrow, then," Amka says.
+  "And it can only count what's in it," Oda says. "Nobody has checked that every kind of toy filed a bill of materials."
+
+  Amka writes a second question mark beside the first. "Tomorrow, then."

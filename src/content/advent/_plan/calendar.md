@@ -115,6 +115,7 @@ in this directory, with Eddie's rulings of 2026-12-13 applied, then revised the 
 ### Day 15 (Tue): The Registry Sweep (proposed)
 - The bear is the only toy that has been through the pipeline (Day 13). Every other finished toy is waiting for Distribution and has never been checked.
 - Day 14 loaded every bill of materials into a database and stored one report per component. Amka's open question from Day 14: how many different components, and how many with a finding.
+- **The inventory lesson lands here** (Eddie, 2026-12-14; Day 14 only observes the need). The sweep can only write a log for a toy the database lists, so a toy with no bill of materials on file doesn't come back Failed; it doesn't come back at all. Coverage is never wider than the list of targets. Proposed, not ruled: the sweep's count of logs falls short of Amka's thousand kinds.
 - One sweep runs over the database and gives every toy a log.
 - It may show how deep the scanners look into nested bills of materials (to be checked first).
 - The sweep ends with a count of red toys. That number is the answer to Day 13's "All of them", and it comes back on Days 18, 22 and 24.
