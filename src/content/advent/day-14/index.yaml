@@ -24,6 +24,8 @@
 # - The day opens its SD scene with a plain introduction to the asset inventory (Eddie: without it he couldn't
 #   tell what the day taught). The bill of materials registry IS the asset inventory, one thing, not two.
 #   Everything else stays: one lookup per component, the evidence fields and the digest.
+# - Bills of materials could live in a custom system of record (Eddie), but they are handled differently from
+#   Gemara documents: those link to each other by id, and a bill of materials is searched by its contents.
 # - Targets and depth (Eddie): the asset inventory targets the toys (products with digital elements); the
 #   thousand is how many unique ones are waiting to be packed. The registry also holds a bill of materials for
 #   every transitive dependency, mostly written by the North Pole's own CI/CD.
@@ -144,7 +146,13 @@ story: |
 
   "Why not keep it all in the record store, and make that a database?" Oda asks.
 
-  You tell her the two do different jobs. The inventory says what exists, whether or not anyone has ever checked it. The record store is the system of record: it holds what was required and what was found, which for this team means the Evaluation Logs and the evidence under them. A log's `target` names a toy in the inventory, and that's the only place the two meet.
+  You tell her they could. A system of record built for the job could hold the bills of materials too. They would still be handled differently inside it.
+
+  The record store is the team's system of record: it holds what was required and what was found, which for this team means the Evaluation Logs and the evidence under them. Gemara documents link to each other by id. A log names the catalog and the requirement it answers, so a reader gets from one document to the next by following ids.
+
+  A bill of materials has no ids like that to follow. It gets searched by what's inside it: which toys carry this component, and in which version. It also says what exists whether or not anyone has ever checked it. A log's `target` names a toy in the inventory, and that's the only place the two meet.
+
+  "So the registry stands by itself for now," Pell says, and draws a box around it.
 
   {% include "inventory-or-record-sort.yaml" %}
 

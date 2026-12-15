@@ -14,5 +14,5 @@ bins:
     - "What result did the bear get on Saturday?"
     - "Which requirements was the bear checked against?"
     - "Has the story tablet been checked yet?"
-correct: The registry answers for what exists, and the record store answers for what was checked and what came of it. Neither can stand in for the other. A toy can be in the registry with no log to its name.
+correct: The registry answers for what exists, and the record store answers for what was checked and what came of it. One store could hold both, and they would still be two kinds of question. A toy can be in the registry with no log to its name.
 hint: The ones that went back were in the wrong place. Would the answer be the same if nobody had ever run a check? If so, it’s a question about what exists.
