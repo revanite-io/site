@@ -1,0 +1,17 @@
+# The day's one lesson (Eddie, 2026-12-14): a sweep writes a log only for a toy on its list of targets, so a toy
+# the registry doesn't list doesn't come back Failed; it doesn't come back at all.
+# Day 14 foreshadows it ("A toy that isn't on the list never gets checked, and nothing tells you it was missed").
+# Pell's line just before this plants the tempting wrong answer on purpose.
+# Options render in file order, so the answer is not first.
+type: multiple-choice
+question: "Thirty-eight kinds of toy are on the workshops’ assembly orders but not in the registry. What did the sweep write for each of them?"
+options:
+  - text: An Evaluation Log with `Failed` on NP-INV-01.01, the requirement to record a bill of materials
+    hint: That’s the log the team would want. But the plugin only checks a requirement for a toy it was pointed at. Were these thirty-eight among the targets?
+  - text: An Evaluation Log with `Not Run` on every requirement
+    hint: "`Not Run` is still a result, written into a log about a target. Were these toys targets?"
+  - text: Nothing. No log for any of them
+    answer: true
+  - text: An Evaluation Log with `Unknown` at the top
+    hint: "`Unknown` is what a check writes when it ran against a target and nobody can tell what happened. Did a check ever start for these toys?"
+correct: A run writes logs for its targets and for nothing else. These toys were never targets, so nothing ran for them. There’s no log, no red run, and no elf called. The only way to find them was to count against a second list.

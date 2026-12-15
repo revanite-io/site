@@ -1,0 +1,42 @@
+# The snow globe's log against north-pole-controls from the second sweep, cut down to the one assessment that
+# matters. Teaches that once a toy is a target, a missing bill of materials is a `Failed` on NP-INV-01.01 (Day 8)
+# with a `recommendation` (Day 7), which is a result somebody can act on.
+# Only one `result` is shown as a blank and the others are elided, so the answer isn't printed nearby.
+# Made up, change freely: the singing snow globe (the story needed one named toy among the thirty-eight; Day 13's
+# toy robot and story tablet both have a bill of materials), its version, and the wording of the message.
+# Not shown, and not decided: what the plugin writes for NP-VULN-01 when there is no bill of materials to look up.
+type: fill-in-the-blank
+layout: code
+text: |
+  metadata:
+    id: singing-snow-globe_north-pole-controls
+    type: EvaluationLog
+    # ... gemara-version, description, author, mapping-references ...
+  {target}:
+    id: singing-snow-globe
+    name: Singing Snow Globe
+    type: Software
+    version: 1.4.0
+  # ... the top-level result, and one more evaluation, for NP-VULN-01 ...
+  evaluations:
+    - name: Every toy’s software is recorded
+      # ... result, message ...
+      control:
+        reference-id: north-pole-controls
+        entry-id: NP-INV-01
+      assessment-logs:
+        - requirement:
+            reference-id: north-pole-controls
+            entry-id: {NP-INV-01.01}
+          result: {Failed}
+          message: The registry lists this toy, with no bill of materials under it.
+          {recommendation}: The workshop files the snow globe’s bill of materials, and the pipeline runs the toy again.
+          # ... description, applicability, steps, start, end ...
+decoys:
+  inventory: The inventory is where this entry came from. A log has its own word for the thing that was checked, and it’s the word the pipeline’s list uses too.
+  NP-VULN-01.01: That’s a vulnerability requirement, the lookup of every component. This blank wants the inventory one, which asks whether the list of components was recorded at all.
+  Not Run: The check ran. It looked in the registry and found the toy with nothing under it. `Not Run` is for a check that was skipped.
+  Not Applicable: The snow globe carries software, so it’s in the `digital-toys` group and the requirement applies to it.
+  evidence: Evidence is what a check looked at. This line says what should happen next.
+correct: Now the snow globe has a log. It names the toy as its target, says which requirement wasn’t met, and says what to do about it. The run goes red and an elf is called, which is exactly what didn’t happen the first time.
+hint: Some words are in the wrong blanks. The first blank is what every log calls the thing it checked. The requirement is the inventory one, about recording a bill of materials. The check did run, and the message says what it found. The last blank is a suggested next step.

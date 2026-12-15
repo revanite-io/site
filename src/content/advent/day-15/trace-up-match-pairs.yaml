@@ -1,0 +1,14 @@
+# Traces one result up through the artifacts the team has already written, one field per step. Every field was
+# taught earlier: `requirement` (Day 12), `objective` (Day 8), `risks.mitigated` (Day 4, Day 10's policy),
+# `appetite` (Day 4). Each right side names its document, so no two can swap, and each question stands alone.
+# Left out to keep it to four: the log's `target`, control to guideline (`guidelines`), control to threat (`threats`).
+# "Not all of those are right" is the house line after a wrong check (Day 13); it shows only then.
+type: match-pairs
+prompt: Oda asks why the snow globe’s red result matters. Each step of the answer lives in one document. Match each question to the place that answers it.
+pairs:
+  - ["Which requirement did the snow globe fail?", "The Evaluation Log’s `requirement`"]
+  - ["What is NP-INV-01 there to achieve?", "The Control Catalog’s `objective`"]
+  - ["Which risk is the team guarding against?", "The policy’s `risks.mitigated`"]
+  - ["How much of a risk will the North Pole accept?", "The Risk Catalog’s `appetite`"]
+correct: The log names the requirement. The Control Catalog says what it’s for. The policy names the risk. The Risk Catalog says how much of it the North Pole will accept. Nobody had to remember why the check exists.
+hint: Not all of those are right. Start from the log and go up, to the Control Catalog, then the policy, then the Risk Catalog.

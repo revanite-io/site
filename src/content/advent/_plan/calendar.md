@@ -113,7 +113,8 @@ in this directory, with Eddie's rulings of 2026-12-13 applied, then revised the 
 - Exercises: a sort of six questions between the inventory and the record store, the evidence item in the bear's log, what the tablet's log will hold for the same report, and a true/false on what a digest shows.
 - First published as "Checks in the Repos" (a `software-repos` applicability group). Eddie threw that out the same day; the repo check is gone from the series.
 
-### Day 15 (Tue): The Registry Sweep (proposed)
+### Day 15 (Tue): The Registry Sweep
+- **Written 2026-12-14, kept simple** (one lesson, three exercises); `day-15/index.yaml` is the source of truth and lists what was made up. As written: the team runs an existing open source registry; the first sweep covers 974 toys against 1,012 on the assembly orders, so 38 got no log at all; the registry's toys are then loaded from the assembly orders and the 38 come back `Failed` on NP-INV-01.01; 60 components have a finding, in 187 toys; **225 red**. Exercises: what the sweep wrote for a missing toy, the snow globe's log, and a four-step trace from the log to the risk appetite. Not used from the proposal below: the targets config exercise, the build-or-buy sort, the older-toy question, the control-to-threat step.
 - The bear is the only toy that has been through the pipeline (Day 13). Every other finished toy is waiting for Distribution and has never been checked.
 - **Opens with the build decision** (Eddie, 2026-12-14). Day 14 agreed how the registry will be used (which questions go to it, which go to the record store) and left how it's built to today. The team decides together; the parked build-or-buy sort may fit here. Then the registry is built.
 - Day 14 designed a registry of every bill of materials. Each toy's reports are filed in the record store. Amka's open question from Day 14: how many different components, and how many with a finding.

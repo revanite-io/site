@@ -1,0 +1,126 @@
+# Written by Claude from `_plan/calendar.md` (2026-12-14), kept simple at Eddie's request: one lesson, three exercises.
+#
+# Goal: a sweep can only check what the inventory lists. A toy missing from the registry gets no log at all, so
+# the list of targets has to come from what exists (the workshops' assembly orders), not from what was filed.
+# Once every toy is a target, a missing bill of materials is a `Failed` somebody can act on, and that result
+# traces up to the inventory risk the team wrote down on Day 4.
+#
+# Rulings this follows (Eddie, 2026-12-14, in day-14/index.yaml and the calendar):
+# - Opens with the build decision, all of the team, before anyone writes a line. Then the registry is built.
+# - The inventory lesson lands here: the sweep doesn't come back Failed for an unlisted toy, it doesn't come
+#   back at all. The second list to compare against is Amka's thousand.
+# - Depth is the registry's job: it holds a bill of materials for every level, mostly written by the pipeline.
+# - Scans stay per toy. What's done once is an elf reading a finding.
+# - The sweep ends with a count of red toys, which comes back on later days.
+# - The registry and the record store stay two things. The record store is still a shared folder (Day 16).
+# - The hour-a-day limit isn't mentioned.
+#
+# Left out to keep the day simple (the calendar proposed them): the generated targets config exercise, the
+# parked build-or-buy sort (it stays with the record store on Day 16), and the multiple-choice on what the sweep
+# writes for an older toy.
+#
+# Claude's choices, not ruled. Change freely:
+# - The build decision: the team runs an existing open source registry and doesn't write one. No product named.
+#   Oda runs the registry; Pell adds the pipeline step and changes the plugin.
+# - Why toys are missing: Day 14 said a workshop files the bill of materials for its toy, and that nobody had
+#   checked every workshop did. Thirty-eight didn't.
+# - The fix: the registry's list of toys is loaded from the workshops' assembly orders.
+# - Every number: 1,012 kinds of toy on the assembly orders, 974 in the registry at first, 38 missing, 4,318
+#   different components, 60 of them with a finding (15 hours of reading against Day 14's 250), 187 toys carrying one,
+#   so 225 red (787 green, not stated).
+# - The singing snow globe, the one named toy among the thirty-eight.
+# - A toy with an unanswered finding comes back Failed on NP-VULN-01.02 (Day 13's note), so it is red.
+title: "December 15: The Registry Sweep"
+description: "The team builds its registry, checks every toy in one run, and finds out which toys the run never saw."
+date: 2026-12-15
+draft: false
+authors: [eddie]
+tags: [gemara]
+image: /images/advent-of-gemara-og-v2.png
+
+story: |
+  Tuesday. Nobody knocks, and the tray is back outside your door.
+
+  In the SD building, Amka has written the three things from yesterday's drawing that don't exist yet. A bill of materials is the list of software parts inside one toy.
+
+  1. A registry that holds every bill of materials.
+  2. A pipeline step that writes a bill of materials for everything built here.
+  3. A plugin that files each scanner's report in the record store.
+
+  "Who builds what," she says. "Then we build it."
+
+  "I can write the registry by Thursday," Pell says.
+
+  "Or we don't write it," Oda says. "A bill of materials is a standard format. There are open source registries that already store them, and they answer every question we sorted yesterday. We run one of those."
+
+  "We run one," Amka says. "Oda, that's yours. Pell, the pipeline step and the plugin."
+
+  **By the time the lunch trays are cleared, all three exist.**
+
+  The pipeline has written a bill of materials for everything it builds. Oda has loaded those into the registry, with every one a workshop has filed for its toy.
+
+  The pipeline also writes the list of targets now: one target for each toy in the registry. On Sunday, Pell typed that list by hand.
+
+  "One sweep," Pell says, and starts the run.
+
+  It comes back with Evaluation Logs for 974 toys.
+
+  Amka frowns at the whiteboard. "My thousand was a round number." She counts the workshops' assembly orders properly: 1,012 kinds of toy with software in them.
+
+  She writes the difference on the whiteboard: **38**.
+
+  "So thirty-eight failed," Pell says.
+
+  Oda scrolls through the results. "Where does it say that?"
+
+  {% include "missing-toy-multiple-choice.yaml" %}
+
+  You tell them what happened. The sweep's targets came from the registry. The registry's toys came from the bills of materials the workshops filed. Thirty-eight workshops never filed one.
+
+  So those toys weren't targets, and a toy that isn't a target gets no log.
+
+  **A check never covers more than its list of targets.** And nothing in the results will tell you the list is short. You have to count it against a second list.
+
+  "Then our list comes from the wrong place," Amka says. "It should say which toys exist. Right now it says which workshops remembered their paperwork."
+
+  Oda loads the assembly orders into the registry. Now it lists 1,012 toys, and thirty-eight of them have nothing underneath.
+
+  Pell runs the sweep again. This time 1,012 toys come back. He opens one of the thirty-eight, the singing snow globe.
+
+  {% include "snow-globe-log-fill-in-the-blank.yaml" %}
+
+  "That requirement has passed every time we've run it," Oda says. "The bear always had a bill of materials."
+
+  "It only ever looked at toys that did," Amka says.
+
+  After the second sweep, thirty-eight runs are red, and each one calls an elf. This morning those toys weren't on anyone's screen at all.
+
+  Amka goes back to yesterday's two question marks: how many different components, and how many with a finding?
+
+  "The registry has 4,318 components," Oda says. "Sixty of them came back with a finding."
+
+  Amka does the sum out loud. "Sixty components, a quarter of an hour to read each. **Fifteen hours, not two hundred and fifty.**"
+
+  "That's only the reading," Oda says. "Those sixty components sit inside 187 toys. Every one of those toys still needs a patch, or a VEX statement of its own."
+
+  Amka rubs out the question marks and writes the day's result in their place:
+
+  **225 toys red:** 187 with a finding to answer, and 38 with no bill of materials.
+
+  Oda is still looking at the snow globe's log. "Before I walk across the ice and tell a workshop its snow globe is held up over a missing file, tell me why it matters."
+
+  You don't answer from memory. The answer is already written down, in documents this team wrote. You start at the log and walk up.
+
+  {% include "trace-up-match-pairs.yaml" %}
+
+  At the top of the walk is a risk the team wrote on its first Friday, `incomplete-inventory`: once a toy leaves, nobody can go back and record which software it carries. The appetite for it is `Low`, so the snow globe waits.
+
+  "We wrote that before we knew what a registry was," Amka says.
+
+  Oda puts on her coat. She has thirty-eight workshops to visit, and now she can tell each of them why.
+
+  Amka circles the 225. "That's what stands between us and the sleigh."
+
+  Pell isn't listening. He's looking at the shared folder that still passes for a record store. The second sweep left two Evaluation Logs in it for every one of the 1,012 toys.
+
+  "Nobody ask me to find the bear's," he says.
