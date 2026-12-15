@@ -6,13 +6,13 @@
 type: sort
 prompt: Six questions the team will want answered before the sleigh leaves. Put each one where its answer lives.
 bins:
-  "Asset inventory: the registry":
+  "Asset inventory (SBOM registry)":
     - "Which toys carry the font library?"
     - "Which components is the story tablet built from?"
     - "What is the font library itself built from?"
-  "System of record: the record store":
+  "System of record (Gemara registry)":
     - "What result did the bear get on Saturday?"
     - "Which requirements was the bear checked against?"
     - "Has the story tablet been checked yet?"
-correct: The registry answers for what exists, and the record store answers for what was checked and what came of it. A toy can be in the registry with no log to its name.
+correct: The asset inventory answers for what exists, and the system of record answers for what was checked and what came of it. A toy can be in the registry with no log to its name.
 hint: The ones that went back were in the wrong place. Would the answer be the same if nobody had ever run a check? If so, it’s a question about what exists.
