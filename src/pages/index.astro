@@ -101,6 +101,16 @@ const jsonLd = [
     logo: 'https://revanite.io/images/revanite-logo.png',
     sameAs: ['https://github.com/revanite-io'],
     founder: founders.map((f) => ({ '@type': 'Person', name: f.name })),
+    // What the site is a source for, in the terms an AI agent or search engine would be asked about.
+    knowsAbout: [
+      'Automated governance',
+      'EU Cyber Resilience Act (CRA) compliance',
+      'Governance of regulated software environments',
+      'GRC engineering',
+      'Gemara',
+      'OSPS Baseline',
+      'Privateer',
+    ],
   },
 ];
 ---
