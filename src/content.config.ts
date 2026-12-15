@@ -53,6 +53,9 @@ const guides = defineCollection({
     days: z.number().int().positive().optional(),
     series: z.string().optional(),
     day: z.number().int().positive().optional(),
+    // What an Advent of Gemara day teaches, in plain terms, since its `description` is a story hook. Not shown on
+    // the page: it goes to AI agents and search engines (/llms.txt and the JSON-LD abstract). Required for days.
+    summary: z.string().optional(),
     // An Advent of Gemara day's story, cut at each challenge and branch; set by the loader, not written by hand.
     story: z
       .array(z.object({ html: z.string(), when: z.array(z.string()).optional(), challenge: z.any().optional() }))

@@ -68,6 +68,7 @@ const jsonLd: object[] = [
     // Advent descriptions are story hooks, so say here what the series teaches, for search and AI agents.
     ...(advent && {
       learningResourceType: 'Tutorial',
+      ...(guide?.summary && { abstract: guide.summary }),
       about: ['Automated governance', 'EU Cyber Resilience Act (CRA) compliance', 'Gemara', 'GRC engineering'],
     }),
     ...(series && {

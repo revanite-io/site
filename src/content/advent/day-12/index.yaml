@@ -25,6 +25,7 @@
 #   there or later.
 title: "December 12: The First Machine-Written Log"
 description: "Pell builds the team's first Privateer plugin overnight, and over breakfast you take it apart to see how it writes an Evaluation Log."
+summary: "Takes apart a first Privateer plugin and the Gemara Evaluation Logs it writes: the plugin's six parts and the three a team writes itself, steps that fetch data versus steps that ask a question, one log per control catalog, where steps stop, and why a Needs Review result leaves the release decision to a person."
 date: 2026-12-12
 draft: false
 authors: [eddie]

@@ -33,6 +33,7 @@
 # - A toy with an unanswered finding comes back Failed on NP-VULN-01.02 (Day 13's note), so it is red.
 title: "December 15: The Registry Sweep"
 description: "The team builds its registry, checks every toy in one run, and finds out which toys the run never saw."
+summary: "Sweeps every product in the asset inventory and shows that automated checks never cover more than their list of targets: reconciling the registry against assembly orders, logging missing products as failures of the inventory control, and tracing one failed result up through requirement, control, threat and risk to risk appetite."
 date: 2026-12-15
 draft: false
 authors: [eddie]

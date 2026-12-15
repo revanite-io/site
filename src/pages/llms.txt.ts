@@ -25,7 +25,7 @@ ${topics.map((t) => line(t.data.title, `/topics/${t.id}`, t.data.description)).j
 
 A 24-day, story-driven tutorial in automated governance, one day released each day of December 2026. Santa's Workshop is put on notice under the EU Cyber Resilience Act, and the reader helps the elves write their policy, risks, controls and evidence in Gemara and automate the checks with Privateer before Christmas. Each day is a short story with interactive challenges that teach Gemara concepts.
 
-${[...guides.filter((g) => g.data.days), ...days].map((e) => line(e.data.title, href(e), e.data.description)).join('\n')}
+${[...guides.filter((g) => g.data.days), ...days].map((e) => line(e.data.title, href(e), e.data.summary ?? e.data.description)).join('\n')}
 
 ## Guides and posts
 

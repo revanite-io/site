@@ -116,6 +116,7 @@ async function loadDay(ctx: LoaderContext, name: string) {
     throw new AdventError(index, `src/content/guides/${id}.md has the same URL; keep one of the two`);
   }
   const day = Number(/^day-(\d+)$/.exec(name)?.[1]) || undefined;
+  if (day && typeof meta.summary !== 'string') throw new AdventError(index, 'needs a `summary:` saying what the day teaches (for AI agents and search engines)');
   const data = await ctx.parseData({
     id,
     filePath: index,

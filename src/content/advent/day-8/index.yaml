@@ -1,5 +1,6 @@
 title: "December 8: What Good Looks Like"
 description: "Two elves disagreed about the same bear, so the team writes down what a scan checks, as the North Pole’s first Control Catalog."
+summary: "Writes a first Gemara Control Catalog: why controls belong in a catalog rather than inside a scanner, control objectives, testable requirements, how controls differ from policy, tying each control to CRA clauses, applicability groups, and importing the catalog into a policy with an assessment plan."
 date: 2026-12-08
 draft: false
 authors: [eddie]

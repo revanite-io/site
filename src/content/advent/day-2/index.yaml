@@ -1,5 +1,6 @@
 title: "December 2: Audit Groundwork"
 description: "Morning at the North Pole gives you time to brush up on the basics."
+summary: "Plans an automated governance program for CRA readiness layer by layer (the CRA with the OpenSSF Concise Guide for Evaluating Open Source Software, the OSPS Baseline, a custom risk catalog, Privateer evaluations, CI gates and audits), explains why to start from the audit at Layer 7, and reviews a weak hand-written security policy against what a good policy needs."
 date: 2026-12-02
 authors: [eddie]
 tags: [gemara]

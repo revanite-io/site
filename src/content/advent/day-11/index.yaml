@@ -26,6 +26,7 @@
 #   log can cite its `plan`. Adding the second method revises Day 10's locked policy, so Amka only pencils it in.
 title: "December 11: Choosing Evaluation Tools"
 description: "The SD team finds out what its scanners already do, what they can't, and which evaluation tool is worth writing."
+summary: "Chooses evaluation tooling for automated compliance checks: what vulnerability scanners such as Trivy and Grype report and what they leave out (requirements, and checks on the VEX files they accept), why to keep existing scanners, and what a Privateer plugin does with a Gemara Control Catalog."
 date: 2026-12-11
 draft: false
 authors: [eddie]

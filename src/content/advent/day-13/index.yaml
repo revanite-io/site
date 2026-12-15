@@ -44,6 +44,7 @@
 # - The parked build-or-buy sort (_parked/build-or-buy/) stays parked; the registry day is its likely home.
 title: "December 13: What Stops a Bad Delivery"
 description: "By the fire on Sunday, the team gives up on a log for the gate and builds a pipeline that runs the plugin for every toy and sends the open questions to an elf."
+summary: "Builds automated enforcement in a CI pipeline instead of a separate Enforcement Log: a targets config with one entry per product, why an exit code cannot tell a failure from an open question while the Evaluation Log's result can, and which of Gemara's six results stop a release (Failed, Needs Review, Unknown) or let it go (Passed, Not Applicable, Not Run)."
 date: 2026-12-13
 authors: [eddie]
 tags: [gemara]
