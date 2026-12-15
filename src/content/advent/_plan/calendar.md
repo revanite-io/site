@@ -130,6 +130,7 @@ in this directory, with Eddie's rulings of 2026-12-13 applied, then revised the 
 - Thousands of logs sit in a shared folder, and nobody can find the bear's. The team's own NP-REC-01.01 requires a searchable store.
 - Day 10 planned a daily check that every record can be found in the record store. The story has to say who was meant to run it.
 - Build or buy is a new scene for readers: the parked one was never published. The team **buys** a Gemara-native record store.
+- **The store is named: Purser by Revanite** (Eddie, 2026-12-15). The story has to give the reason, so it doesn't read as an ad after Day 15 ran an open source registry: Purser comes from the creator of Gemara, and the open source community doesn't maintain a free system of record, because that codebase is too much to keep up alongside the open source projects it already offers. The free (not open source) grc.store has the same backing and is also run privately to keep costs down. The parked sort's rule still holds: the Revanite option is never a challenge's answer.
 - Evidence by source and digest, and that a digest pins the bytes without vouching for what they say, were taught on Day 14. What is left here is inline `payload` for small items.
 - Exercises: the parked build-or-buy sort, inline versus source for a 4 MB report, and one evidence id shared by two assessments. (Writing an evidence item and the true/false on whether a digest shows a report is correct moved to Day 14.)
 
