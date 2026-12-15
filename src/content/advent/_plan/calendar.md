@@ -136,8 +136,10 @@ source of truth and lists what was made up. Eddie's rulings of 2026-12-15 that c
 - **Day 22's Finding is the thirty-eight toys** with no bill of materials (Day 15), not the broken hour limit.
 - **Santa reads the audit on Day 23.** Day 24 is a celebratory recap ("we would not want to do final checks
   literally while trying to leave").
+- **Confirmed the same day:** the calver reading below, the sample audit's result retyped `Observation` to `Gap`
+  (the puzzle file's bad value is now `Gaps`), and four kinds of toy held back at the end.
 - **The four audit result types** use the draft meanings in `README.md`.
-- **Versions are calendar versions** ("just use calver"). Claude's reading, to confirm: Day 10's policy is
+- **Versions are calendar versions** ("just use calver"). Day 10's policy is
   `2026.12.10` after the fact, Day 18's revision is `2026.12.18`.
 
 | Day | Title | Goal | Exercises |
@@ -158,9 +160,8 @@ The red count across the drafts (all made up): 225 (Day 15), 171, 96, 31, 4. Fou
 
 Still open:
 
-- Day 12 ends with Amka pocketing Pell's sheet of hours "for the weekly review"; with Day 17 changed, nothing pays it off.
-- The sample audit's one result was retyped `Observation` to `Gap` to fit the accepted meanings (and the puzzle
-  file's bad value is now `Gaps`). Eddie to confirm.
+- Day 12's ending no longer mentions the sheet of hours (Eddie, 2026-12-15). Its setup is still there: Day 11's
+  "write down the hours", and Day 12's Amka asking for the sheet and tucking it away.
 - Day 16's sort has three bins and seven terms, over the house limit for sorts.
 - Day 17: how Privateer steps can read an earlier, hand-written log from the record store is unchecked.
 - Day 18: CRA Article 14's deadlines against the regulation text.
