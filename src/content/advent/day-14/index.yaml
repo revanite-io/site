@@ -45,7 +45,7 @@ story: |
 
   {% if santa-walk-choice %}
 
-  His voice could be stern, or it could be friendly, but you're hesitant to refuse.
+  His voice might be stern, or it could be friendly, but either way you're hesitant to refuse his request.
 
   There is no breakfast waiting outside your door, and there is no movement in the lodge aside from the large man walking ahead of you.
 
@@ -95,7 +95,9 @@ story: |
 
   {% endif %}
 
-  You eat quickly, then make your way down to the SD building. Amka has written a single number on the whiteboard and circled it twice: 300,000.
+  You eat quickly, then make your way down to the SD building.
+  
+  Amka has written a single number on the whiteboard and circled it twice: 300,000.
 
   "Toys waiting for a go or a no-go," she says. "About a thousand different kinds; the rest are copies. At a quarter of an hour each, that's two hundred and fifty hours of checking. Five elves, an hour a day, eleven days until the sleigh leaves: we have fifty-five."
 
@@ -107,7 +109,7 @@ story: |
 
   "Where does the quarter of an hour go?" you ask. "The scanners finish in seconds."
 
-  "Into an elf," Oda says. "A scanner finds something, the run goes red, and somebody has to read what it found. Pell spent a quarter of an hour in my font library on Thursday."
+  "Into the reading," Oda says. "A scanner finds something, the run goes red, and somebody has to understand what it found. Pell spent a quarter of an hour in my font library on Thursday."
 
   "It isn't only your font library," Pell says. "Anything with a screen has to draw letters. The story tablet has one. How many of the thousand carry it?"
 
