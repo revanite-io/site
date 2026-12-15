@@ -30,7 +30,7 @@ text: |
             entry-id: {NP-INV-01.01}
           result: {Failed}
           message: The registry lists this toy, with no bill of materials under it.
-          {recommendation}: The workshop files the snow globe’s bill of materials, and the pipeline runs the toy again.
+          {recommendation}: Move the snow globe’s build into the pipeline so it writes the bill of materials, then run the toy again.
           # ... description, applicability, steps, start, end ...
 decoys:
   inventory: The inventory is where this entry came from. A log has its own word for the thing that was checked, and it’s the word the pipeline’s list uses too.

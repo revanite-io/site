@@ -22,8 +22,9 @@
 # Claude's choices, not ruled. Change freely:
 # - The build decision: the team runs an existing open source registry and doesn't write one. No product named.
 #   Oda runs the registry; Pell adds the pipeline step and changes the plugin.
-# - Why toys are missing: Day 14 said a workshop files the bill of materials for its toy, and that nobody had
-#   checked every workshop did. Thirty-eight didn't.
+# - Why toys are missing (Eddie, 2026-12-15): SD writes all toy software and workshops only assemble, so the pipeline
+#   writes every toy's bill of materials. Thirty-eight toys' software is still built outside the pipeline (by hand,
+#   or by old jobs nobody moved over), so they never got one. Day 14's Oda warns nobody checked.
 # - The fix: the registry's list of toys is loaded from the workshops' assembly orders.
 # - Every number: 1,012 kinds of toy on the assembly orders, 974 in the registry at first, 38 missing, 4,318
 #   different components, 60 of them with a finding (15 hours of reading against Day 14's 250), 187 toys carrying one,
@@ -63,7 +64,7 @@ story: |
 
   You brace yourself for a week of delays. Instead, by the time the lunch trays are cleared, all three exist.
 
-  The pipeline has written a bill of materials for every part it builds, and Oda has loaded those into the registry alongside every one that a workshop filed for its toy. The pipeline writes the list of targets now, too — one target for each toy in the registry. Only two days ago, Pell was typing that list by hand.
+  The pipeline has written a bill of materials for everything it builds, toys and parts alike, and Oda has loaded every one of them into the registry. The pipeline writes the list of targets now, too — one target for each toy in the registry. Only two days ago, Pell was typing that list by hand.
 
   "One sweep," Pell announces, and starts the run with a flourish.
 
@@ -81,11 +82,11 @@ story: |
 
   {% include "missing-toy-multiple-choice.yaml" %}
 
-  You walk them through what happened. The sweep's targets came from the registry, and the registry's toys came from the bills of materials that the workshops filed. Thirty-eight workshops never filed one. So those toys were never targets… and a toy that isn't a target doesn't get a failing log. It gets no log at all. Oda saw it coming yesterday, when she said that nobody had checked that every kind of toy filed a bill of materials.
+  You walk them through what happened. The sweep's targets came from the registry, and the registry's toys came from the bills of materials that the pipeline wrote. The software for thirty-eight toys never goes through the pipeline. It's still built by hand, or by old jobs that nobody ever moved over. So those toys were never targets… and a toy that isn't a target doesn't get a failing log. It gets no log at all. Oda saw it coming yesterday, when she said that nobody had checked that every toy's software actually goes through the pipeline.
 
   "It's what I warned you about yesterday," you tell them. "A check never covers more than its list of targets, and nothing in the results will ever tell you that the list is short. The only way to know is to count it against a second list."
 
-  Amka's heavy brow sinks even lower. "Then our list comes from the wrong place. It should say which toys exist. Right now it says which workshops remembered their paperwork."
+  Amka's heavy brow sinks even lower. "Then our list comes from the wrong place. It should say which toys exist. Right now it says which builds happened to go through the pipeline."
 
   Without a word, Oda loads the assembly orders into the registry. Now it lists all 1,012 toys, and thirty-eight of them have nothing underneath.
 
@@ -98,8 +99,6 @@ story: |
   "It only ever looked at toys that did," Amka replies.
 
   The room goes quiet while that settles in. After the second sweep, thirty-eight runs are red, and each one calls an elf. This morning, those same toys weren't on anyone's screen at all.
-
-  On the fourth of December, the elves picked three risks they couldn't leave until January. One was an inventory of delivered toys that is incomplete and can't be rebuilt later. Until today, it was only a line in their Risk Catalog.
 
   Amka returns to the two question marks she left on the whiteboard yesterday: how many different components, and how many of them come back with a finding?
 
@@ -115,7 +114,7 @@ story: |
 
   > 225 toys red: 187 with a finding to answer, and 38 with no bill of materials.
 
-  Oda is still staring at the snow globe's log. "Before I walk across the ice and tell a workshop that its snow globe is held up over a missing file," she says slowly, "tell me why it matters."
+  Oda is still staring at the snow globe's log. "Before I tell whoever builds the snow globe that it's held up over a missing file," she says slowly, "tell me why it matters."
 
   You could try to answer from memory… but you don't need to. The answer is already written down, in documents that this very team wrote. You start at the log and walk your way up.
 
@@ -125,7 +124,7 @@ story: |
 
   "We wrote that before we even knew what a registry was," Amka says, shaking her head.
 
-  Oda pulls on her coat. She has thirty-eight workshops to visit, and now she can tell each one of them exactly why.
+  Oda gets up from her desk. Thirty-eight toys are still built outside the pipeline, and now she can tell whoever builds each one exactly why that has to change.
 
   Amka circles the 225 on the whiteboard. "That's what stands between us and the sleigh."
 

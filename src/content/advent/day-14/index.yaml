@@ -154,7 +154,7 @@ story: |
 
   Pell hops up to draw theirs on the whiteboard, just beneath Amka's number: a registry of bills of materials. At the top are the toys, one entry for each of the thousand kinds. Under each toy is its bill of materials, and under each component is a bill of materials of its own, all the way down.
 
-  "Most of those don't exist," Oda points out. "A workshop files one for the toy. Nobody files one for the font library."
+  "Most of those don't exist," Oda points out. "We write one for a toy when somebody remembers. Nobody writes one for the font library."
 
   "Then the pipeline writes them," Pell says with a shrug. "Nearly everything in a toy is built here, and everything built here goes through it."
 
@@ -196,7 +196,7 @@ story: |
 
   "The registry can count the components," Pell offers. "The findings take a run over all of it."
 
-  "And it can only count what's in it," Oda adds. "Nobody has checked that every kind of toy filed a bill of materials."
+  "And it can only count what's in it," Oda adds. "Nobody has checked that every toy's software actually goes through the pipeline."
 
   Amka sighs, and writes a second question mark beside the first.
 
