@@ -8,6 +8,10 @@
 # Not checked against the published v1.6.0, so it stays out of `vet=` blocks.
 # The reports are in the record store, not the registry: the registry is the inventory and holds only bills of
 # materials (Eddie, 2026-12-14).
+# Evidence shape (Eddie, 2026-12-14): each report with a finding is its own item; the clean components are
+# covered by one per-toy summary per scanner, which lists their shared reports by digest. The bear's log holds
+# 4 items: Trivy's and Grype's font-library reports, and the two summaries. One item per component per scanner
+# was thrown out: with transitive bills of materials, a log would cite hundreds.
 # Made up, change freely: the record store's id, title and version, the font library's version, the report path,
 # the times and the digest. The catalog is still 1.1.0.
 type: fill-in-the-blank
@@ -49,7 +53,7 @@ text: |
                 reference-id: {record-store}
                 coordinate: components/font-library/2.4.1/trivy.json
                 {digest}: sha256:b0230dbed0e1bdba275717e49689d011c818ba8081eea1cd9bc843149d913152
-            # ... 23 more items, one for each scanner and each of the bear’s 12 components ...
+            # ... Grype’s report on the font library, and one summary per scanner of the 11 clean components ...
 decoys:
   steps: The steps are the functions Pell wrote. This list holds what those functions looked at.
   start: That’s already in the log, and it says when this assessment begins. The report is gathered half an hour earlier, and the item has its own field for that.
