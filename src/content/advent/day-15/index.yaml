@@ -29,6 +29,7 @@
 #   different components, 60 of them with a finding (15 hours of reading against Day 14's 250), 187 toys carrying one,
 #   so 225 red (787 green, not stated).
 # - The singing snow globe, the one named toy among the thirty-eight.
+# - The prose: rewritten 2026-12-15 in the voice of the prologue and Day 1 (Eddie's request); facts and exercises unchanged.
 # - A toy with an unanswered finding comes back Failed on NP-VULN-01.02 (Day 13's note), so it is red.
 title: "December 15: The Registry Sweep"
 description: "The team builds its registry, checks every toy in one run, and finds out which toys the run never saw."
@@ -39,88 +40,92 @@ tags: [gemara]
 image: /images/advent-of-gemara-og-v2.png
 
 story: |
-  Tuesday. Nobody knocks, and the tray is back outside your door.
+  Tuesday begins the way a morning at the North Pole is supposed to: nobody pounds on your door, and the tray of warm food is waiting outside it. After the way yesterday started, you're grateful for a dull routine.
 
-  In the SD building, Amka has written the three things from yesterday's drawing that don't exist yet. A bill of materials is the list of software parts inside one toy.
+  You eat quickly and head down to the SD building, where Amka is already standing at the whiteboard. Yesterday's drawing is still there, and beside it she has listed the three things in it that don't exist yet.
 
   1. A registry that holds every bill of materials.
   2. A pipeline step that writes a bill of materials for everything built here.
   3. A plugin that files each scanner's report in the record store.
 
-  "Who builds what," she says. "Then we build it."
+  A bill of materials, you remind yourself, is nothing more than the list of software parts inside one toy. It's strange how much of Christmas now hangs on it.
 
-  "I can write the registry by Thursday," Pell says.
+  "Who builds what," Amka says, tapping her marker against the list. "Then we build it."
 
-  "Or we don't write it," Oda says. "A bill of materials is a standard format. There are open source registries that already store them, and they answer every question we sorted yesterday. We run one of those."
+  "I can write the registry by Thursday," Pell offers, a little too quickly.
 
-  "We run one," Amka says. "Oda, that's yours. Pell, the pipeline step and the plugin."
+  Oda doesn't look up from her laptop. "Or we don't write it. A bill of materials is a standard format. There are open source registries that already store them, and they answer every question we sorted yesterday. We run one of those."
 
-  **By the time the lunch trays are cleared, all three exist.**
+  Pell has the look of an elf who's just had a toy taken away from him, but he doesn't argue.
 
-  The pipeline has written a bill of materials for everything it builds. Oda has loaded those into the registry, with every one a workshop has filed for its toy.
+  "We run one," Amka decides. "Oda, that's yours. Pell, you get the pipeline step and the plugin."
 
-  The pipeline also writes the list of targets now: one target for each toy in the registry. On Sunday, Pell typed that list by hand.
+  You brace yourself for a week of delays. Instead, by the time the lunch trays are cleared, all three exist. Whether that's elven work ethic or a little help from the Otherworld, you decide not to ask.
 
-  "One sweep," Pell says, and starts the run.
+  The pipeline has written a bill of materials for everything it builds, and Oda has loaded those into the registry alongside every one that a workshop filed for its toy. The pipeline writes the list of targets now, too — one target for each toy in the registry. Only two days ago, Pell was typing that list by hand.
+
+  "One sweep," Pell announces, and starts the run with a flourish.
 
   It comes back with Evaluation Logs for 974 toys.
 
-  Amka frowns at the whiteboard. "My thousand was a round number." She counts the workshops' assembly orders properly: 1,012 kinds of toy with software in them.
+  Amka frowns. "My thousand was a round number." She pulls up the workshops' assembly orders and counts them properly this time: 1,012 kinds of toy with software in them.
 
-  She writes the difference on the whiteboard: **38**.
+  She writes the difference on the whiteboard in large numerals: 38.
 
-  "So thirty-eight failed," Pell says.
+  "So thirty-eight failed," Pell shrugs.
 
-  Oda scrolls through the results. "Where does it say that?"
+  Oda scrolls through the results, then scrolls through them again. "Where does it say that?"
+
+  One by one, the three elves turn to look at you.
 
   {% include "missing-toy-multiple-choice.yaml" %}
 
-  You tell them what happened. The sweep's targets came from the registry. The registry's toys came from the bills of materials the workshops filed. Thirty-eight workshops never filed one.
+  You walk them through what happened. The sweep's targets came from the registry, and the registry's toys came from the bills of materials that the workshops filed. Thirty-eight workshops never filed one. So those toys were never targets… and a toy that isn't a target doesn't get a failing log. It gets no log at all.
 
-  So those toys weren't targets, and a toy that isn't a target gets no log.
+  "A check never covers more than its list of targets," you tell them. "And nothing in the results will ever tell you that the list is short. The only way to know is to count it against a second list."
 
-  **A check never covers more than its list of targets.** And nothing in the results will tell you the list is short. You have to count it against a second list.
+  Amka's heavy brow sinks even lower. "Then our list comes from the wrong place. It should say which toys exist. Right now it says which workshops remembered their paperwork."
 
-  "Then our list comes from the wrong place," Amka says. "It should say which toys exist. Right now it says which workshops remembered their paperwork."
+  Without a word, Oda loads the assembly orders into the registry. Now it lists all 1,012 toys, and thirty-eight of them have nothing underneath.
 
-  Oda loads the assembly orders into the registry. Now it lists 1,012 toys, and thirty-eight of them have nothing underneath.
-
-  Pell runs the sweep again. This time 1,012 toys come back. He opens one of the thirty-eight, the singing snow globe.
+  Pell runs the sweep again, with noticeably less ceremony. This time 1,012 toys come back. He opens one of the thirty-eight — a singing snow globe.
 
   {% include "snow-globe-log-fill-in-the-blank.yaml" %}
 
-  "That requirement has passed every time we've run it," Oda says. "The bear always had a bill of materials."
+  "That requirement has passed every single time we've run it," Oda says, incredulous. "The bear always had a bill of materials."
 
-  "It only ever looked at toys that did," Amka says.
+  "It only ever looked at toys that did," Amka replies.
 
-  After the second sweep, thirty-eight runs are red, and each one calls an elf. This morning those toys weren't on anyone's screen at all.
+  The room goes quiet while that settles in. After the second sweep, thirty-eight runs are red, and each one calls an elf. This morning, those same toys weren't on anyone's screen at all.
 
-  Amka goes back to yesterday's two question marks: how many different components, and how many with a finding?
+  Amka returns to the two question marks she left on the whiteboard yesterday: how many different components, and how many of them come back with a finding?
 
-  "The registry has 4,318 components," Oda says. "Sixty of them came back with a finding."
+  "The registry has 4,318 components," Oda reads from her screen. "Sixty of them came back with a finding."
 
-  Amka does the sum out loud. "Sixty components, a quarter of an hour to read each. **Fifteen hours, not two hundred and fifty.**"
+  Amka does the sum out loud. "Sixty components, a quarter of an hour to read each… fifteen hours. Not two hundred and fifty."
 
-  "That's only the reading," Oda says. "Those sixty components sit inside 187 toys. Every one of those toys still needs a patch, or a VEX statement of its own."
+  For a brief moment, something like relief crosses her face. Oda doesn't let it linger.
 
-  Amka rubs out the question marks and writes the day's result in their place:
+  "That's only the reading. Those sixty components sit inside 187 toys. Every one of those toys still needs a patch, or a VEX statement of its own."
 
-  **225 toys red:** 187 with a finding to answer, and 38 with no bill of materials.
+  Amka rubs out the question marks and writes the day's result in their place.
 
-  Oda is still looking at the snow globe's log. "Before I walk across the ice and tell a workshop its snow globe is held up over a missing file, tell me why it matters."
+  > 225 toys red: 187 with a finding to answer, and 38 with no bill of materials.
 
-  You don't answer from memory. The answer is already written down, in documents this team wrote. You start at the log and walk up.
+  Oda is still staring at the snow globe's log. "Before I walk across the ice and tell a workshop that its snow globe is held up over a missing file," she says slowly, "tell me why it matters."
+
+  You could try to answer from memory… but you don't need to. The answer is already written down, in documents that this very team wrote. You start at the log and walk your way up.
 
   {% include "trace-up-match-pairs.yaml" %}
 
-  At the top of the walk is a risk the team wrote on its first Friday, `incomplete-inventory`: once a toy leaves, nobody can go back and record which software it carries. The appetite for it is `Low`, so the snow globe waits.
+  At the top of the walk sits a risk that the team wrote down on its first Friday, `incomplete-inventory`: once a toy leaves, nobody can go back and record which software it carries. The appetite for it is `Low`, so the snow globe waits.
 
-  "We wrote that before we knew what a registry was," Amka says.
+  "We wrote that before we even knew what a registry was," Amka says, shaking her head.
 
-  Oda puts on her coat. She has thirty-eight workshops to visit, and now she can tell each of them why.
+  Oda pulls on her coat. She has thirty-eight workshops to visit, and now she can tell each one of them exactly why.
 
-  Amka circles the 225. "That's what stands between us and the sleigh."
+  Amka circles the 225 on the whiteboard. "That's what stands between us and the sleigh."
 
-  Pell isn't listening. He's looking at the shared folder that still passes for a record store. The second sweep left two Evaluation Logs in it for every one of the 1,012 toys.
+  Pell isn't listening. He's squinting at the shared folder that still passes for a record store. The second sweep left two Evaluation Logs in it for every one of the 1,012 toys.
 
-  "Nobody ask me to find the bear's," he says.
+  "Nobody ask me to find the bear's," he groans.
