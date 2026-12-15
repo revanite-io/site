@@ -25,9 +25,10 @@
 #   tell what the day taught). The bill of materials registry IS the asset inventory, one thing, not two.
 #   Everything else stays: one lookup per component, the evidence fields and the digest.
 # - Bills of materials could live in a custom system of record (Eddie), but they are handled differently from
-#   Gemara documents. Eddie's framing: they are formatted differently (SPDX, CycloneDX) and need different
-#   middleware and API logic, so the registry can run in tandem with the Gemara system of record but is
-#   functionally independent. Don't claim a bill of materials lacks ids: SPDX and CycloneDX both link by id.
+#   Gemara documents (different formats, different middleware). Eddie, later the same day: the page splits them
+#   by topic, not by how they're built. Today the team agrees how each will be used (which questions go where);
+#   how they're built is decided later. Don't claim a bill of materials lacks ids: SPDX and CycloneDX both link
+#   by id.
 # - Targets and depth (Eddie): the asset inventory targets the toys (products with digital elements); the
 #   thousand is how many unique ones are waiting to be packed. The registry also holds a bill of materials for
 #   every transitive dependency, mostly written by the North Pole's own CI/CD.
@@ -146,13 +147,11 @@ story: |
 
   "Then the pipeline writes them," Pell says. "Nearly everything in a toy is built here, and everything built here goes through it."
 
-  "Why not keep it all in the record store, and make that a database?" Oda asks.
+  "Isn't that the record store?" Oda asks.
 
-  You tell her they could sit side by side, but they'd still work on their own. A bill of materials comes in its own formats, and the tools that read and search one are different from the ones that read Gemara. The registry needs its own code to load and answer questions about bills of materials. The record store needs its own code for the Evaluation Logs and the evidence under them.
+  You tell her it's a different kind of question. The inventory talks about toys: what exists, and what it's made of. It would read the same if nobody had ever run a check. The record store talks about checks: what was required, and what was found. That's the Evaluation Logs and the evidence under them.
 
-  The two only meet at a log's `target`, which names a toy in the inventory. Either one could be rebuilt without touching the other.
-
-  "So the registry stands by itself for now," Pell says, and draws a box around it.
+  How the two get built can wait. What matters today is that everyone asks the right one. A log's `target` names a toy in the inventory, and that's where the two meet.
 
   {% include "inventory-or-record-sort.yaml" %}
 
