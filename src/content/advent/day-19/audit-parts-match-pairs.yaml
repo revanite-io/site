@@ -1,0 +1,13 @@
+# Teaches the five parts of an #AuditLog a reader meets (auditlog.cue): `summary`, `criteria`, `results`, and
+# under each result its `evidence` and `recommendations`. Criteria and evidence are only named here; Day 21
+# teaches them. Each right side is worded so no two can swap.
+type: match-pairs
+prompt: Sandabütz has the sample audit open. Match each part of it to what it holds.
+pairs:
+  - ["`summary`", "The auditor’s conclusion, short enough to read first"]
+  - ["`criteria`", "The documents the project was held to"]
+  - ["`results`", "The auditor’s judgments, one at a time"]
+  - ["`evidence`", "What one judgment rests on, and where to find it"]
+  - ["`recommendations`", "What the auditor says should be done about a judgment"]
+correct: An audit is one person’s opinion over many data points. The summary is the opinion. The criteria say what it was measured against. Each result is one judgment, with the evidence under it and, where something should change, a recommendation.
+hint: Not all of those are right. Start with the part Santa will read first, then the part that says what “good” was.

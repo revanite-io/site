@@ -1,0 +1,17 @@
+# Teaches why an artifact carries a version: anything that cites it (a #MappingReference: id, title, version,
+# all required) says which text it means. Evaluation Logs cite the catalogs, not the policy; the first document
+# to cite the policy by version will be the audit (Day 21).
+# `version` is optional in metadata (Day 10's policy passed without one), so "Gemara rejects it" is wrong.
+# Options render in file order, so the answer is not first.
+type: multiple-choice
+question: "Last week’s policy never had a version, so the team names it `2026.12.10` after the day it was locked. Why does each revision need a name of its own?"
+options:
+  - text: So the new policy replaces the old one in every record already written
+    hint: Nothing rewrites a record. A log keeps saying what it said on the day it was written. How would a reader know which rules applied that day?
+  - text: Because Gemara rejects a policy that has no version
+    hint: The policy locked on the 10th had none, and it passed. The field is optional. Who needs it?
+  - text: So a document that cites the policy can say which text it means
+    answer: true
+  - text: So the scanners know which rules to run
+    hint: The scanners never read the policy. The plugin reads the Control Catalogs. Think about a person opening these files next December.
+correct: Every reference in a Gemara document carries the `version` of what it cites. A log written on the 12th names the catalog version it was checked against. Next week’s audit will name the policy the same way, and a reader a year from now can tell which rules were in force on any given day.

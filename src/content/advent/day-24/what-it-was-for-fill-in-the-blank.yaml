@@ -1,0 +1,19 @@
+# The last recap: every artifact the North Pole wrote, named by what it did in the story. Day 10's recap put the
+# artifact types on their layers; this one asks which document did which job.
+# Decoys: the Enforcement Log (the team kept pipeline history instead, Day 13) and the Capability Catalog (what
+# the SD team does for the workshops, Day 9), each with its reason.
+type: fill-in-the-blank
+layout: table
+text: |
+  What Santa read on Wednesday | {Audit Log}
+  What every check of a toy left behind | {Evaluation Log}
+  The rules by the door, and who answers for them | {Policy}
+  What could stop Christmas, and how much of that is acceptable | {Risk Catalog}
+  What a check has to find, one MUST at a time | {Control Catalog}
+  What could go wrong in the team’s own work | {Threat Catalog}
+  December’s goals, tied back to the law | {Guidance Catalog}
+decoys:
+  Enforcement Log: The team never wrote one. The pipeline held the toys back, and its run history was the record.
+  Capability Catalog: That one lists what the SD team does for the workshops. It’s on the shelf, but it isn’t the answer to any of these.
+correct: Seven documents, and each one answers a question the one above it would otherwise have to take on trust. That’s all of it.
+hint: Some words are in the wrong rows. Logs say what happened. Catalogs say what to look for, or what to worry about. The policy says who does what, and when.

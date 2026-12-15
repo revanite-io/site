@@ -1,0 +1,37 @@
+# An evidence item for one pipeline run, in the audit. Teaches that evidence need not be Gemara (evidence.cue,
+# #EvidenceType): a non-Gemara item takes a short plain label as its `type`, names a `source` declared in
+# `mapping-references`, and gives a `download-url` when the reference is a system, not the file itself.
+# This is Day 13's choice holding up: the run history is the enforcement record, and the audit can cite it.
+# Not vetted with cue yet. Made up, change freely: the pipeline's id, title, version and address, the run
+# number, the times.
+type: fill-in-the-blank
+layout: code
+text: |
+  metadata:
+    id: north-pole-audit-2026-12
+    type: AuditLog
+    # ...
+    mapping-references:
+      - id: sd-toy-software-policy
+        title: Policy for Toys with Software Built or Assembled at the North Pole
+        version: "2026.12.18"
+      - id: sd-pipeline
+        title: SD Build Pipeline
+        version: "2026.12"
+        url: https://pipeline.sd.northpole.example
+  # ... further down, under one result ...
+      evidence:
+        - id: talking-bear-run
+          type: {pipeline-run}
+          collected-at: 2026-12-21T10:02:00Z
+          description: The run that cleared the talking bear for Distribution on December 13, approved by Pell.
+          {source}:
+            reference-id: {sd-pipeline}
+            coordinate: runs/talking-bear/41
+            {download-url}: https://pipeline.sd.northpole.example/runs/talking-bear/41.json
+decoys:
+  EnforcementLog: That’s a Gemara artifact type, and the team chose not to write one. This item is a page of pipeline history, so it gets a plain label.
+  talking-bear: That’s the toy the run was about. A source has to be one of the references declared at the top of the audit.
+  payload: A payload would carry the run’s record inside the audit. This item points at where the record lives.
+correct: Evidence doesn’t have to be Gemara. It needs an id, a type a reader can understand, a time, and a source the audit has declared, with enough of an address to fetch the same thing again.
+hint: Some words are in the wrong blanks. The run isn’t a Gemara artifact, so its type is a plain label. Where it came from has to match a reference at the top, and the address goes in the field that says where to fetch it.

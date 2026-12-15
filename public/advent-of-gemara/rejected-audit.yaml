@@ -44,7 +44,7 @@ results:
           entry-id: OSPS-AC-03
   - id: RES-02
     title: Secret scanning could not be confirmed
-    type: Observations
+    type: Gaps
     description: The evaluator could not observe secret scanning with its token, and the project does not declare it in Security Insights.
     criteria-reference:
       reference-id: osps-baseline-2026-08
@@ -77,4 +77,5 @@ results:
           reference-id: strimzi-evaluation
           entry-id: OSPS-QA-03.01
     recommendations:
-      - text: Mark the checks that must pass as required in the branch ruleset.
+      - id: REC-02
+        text: Mark the checks that must pass as required in the branch ruleset.

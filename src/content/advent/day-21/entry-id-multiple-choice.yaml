@@ -1,0 +1,16 @@
+# Teaches `source.entry-id` (evidence.cue, #EvidenceMapping and #_EvidenceStrict): it selects what a Gemara
+# artifact recorded for a control or requirement, so it is rejected when the evidence's `type` is not a Gemara
+# artifact type. It may be combined with `coordinate`.
+# Options render in file order, so the answer is not first.
+type: multiple-choice
+question: "In the audit, the snow globe’s Evaluation Log is cited with `entry-id: NP-INV-01.01`. The pipeline run’s item has no `entry-id`. Why?"
+options:
+  - text: A pipeline run is weaker evidence than a log, so it gets fewer fields
+    hint: Gemara doesn’t rank evidence. It only makes the trail followable. What does `entry-id` point at inside the log?
+  - text: The run already has a `coordinate`, and an item can’t have both
+    hint: An item can have both. A coordinate is a path. What kind of thing is NP-INV-01.01?
+  - text: "`entry-id` names a control or requirement inside a Gemara artifact, and a pipeline run isn’t one"
+    answer: true
+  - text: An audit may only cite one Gemara artifact as evidence
+    hint: This audit will cite hundreds of logs. Look at what NP-INV-01.01 is an id of.
+correct: "`entry-id` says “look at what this artifact recorded for this requirement”. That only means something when the evidence is a Gemara artifact with requirements in it. A pipeline run has a path and an address, and that’s enough."

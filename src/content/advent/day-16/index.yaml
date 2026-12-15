@@ -1,0 +1,86 @@
+# FIRST DRAFT by Claude (2026-12-15) from `_plan/calendar.md`. The prose is placeholder: plot beats only, to be
+# rewritten in the series voice. `draft: true` until Eddie has been through it.
+#
+# Goal: the records need a real home. The team's own NP-REC-01.01 asks for a searchable store, and a shared folder
+# isn't one. Moving in teaches the last evidence rules: small evidence inline as `payload`, and one evidence id
+# for one item however many assessments rest on it.
+#
+# Rulings this follows:
+# - The team buys a Gemara-native record store (Eddie, 2026-12-13), and it is named: Purser by Revanite (Eddie,
+#   2026-12-15). The story gives the reason so it doesn't read as an ad after Day 15 ran an open source asset
+#   inventory: Purser comes from the creator of Gemara; the open source community doesn't maintain a free system
+#   of record, because that codebase is too much to keep up alongside the open source projects it already offers;
+#   the free (not open source) grc.store has the same backing and is also run privately to keep costs down.
+# - The Revanite option is never a challenge's answer.
+# - The asset inventory and the record store stay two things (Eddie, 2026-12-14).
+# - Source and digest were taught on Day 14. Only inline `payload` and the shared id are new here.
+#
+# Claude's choices, not ruled. Change freely:
+# - Who was meant to run Day 10's daily "every record can be found" check: the pipeline, and it never ran because
+#   a folder can't be asked anything. Pell adds the job once the store exists.
+# - Pell's question about getting records back out in the open format (from the parked prose) is tied to NP-REC-01.02.
+# - Why grc.store isn't the pick: it's the public one; the North Pole's records stay private. Check with Eddie.
+# - The closing count of statements waiting for a second read (Day 17's hook): 61.
+title: "December 16: Where the Records Live"
+description: "Sandabütz asks for one log, nobody can find it, and the team decides where two thousand records should live."
+summary: "Moves Evaluation Logs out of a shared folder into a system of record: why evaluation, enforcement and storage are separate jobs that can each be built or bought, carrying small evidence inline as a payload while large evidence is cited by source and digest, and reusing one evidence id when several assessments rest on the same item."
+date: 2026-12-16
+draft: true
+authors: [eddie]
+tags: [gemara]
+image: /images/advent-of-gemara-og-v2.png
+
+story: |
+  Sandabütz is already in the SD building when you arrive on Wednesday, standing behind Pell’s chair with his little mug.
+
+  “The bear,” he says. “The first toy you cleared. Show me its log.”
+
+  Pell opens the shared folder. Yesterday’s second sweep left two Evaluation Logs in it for each of 1,012 toys, on top of everything from the week before. He scrolls. He sorts by name, then by date. Sandabütz’s tea goes cold.
+
+  Amka doesn’t wait for him to find it. She reads the team’s own requirement off the framed scroll by the door: NP-REC-01.01, *every record MUST be kept in a searchable store.* The policy even plans a daily check that every record written that day can be found. The pipeline was meant to run it, and never has. There’s nothing to ask a folder.
+
+  “We’ve been calling this a record store for two weeks,” Oda says. “It’s a folder.”
+
+  Amka turns the whiteboard around. “Something scans the toys, something stops them, and something keeps the records. We have the first two. Before we pick the third, make sure we all mean the same three jobs.”
+
+  {% include "build-or-buy-sort.yaml" %}
+
+  The scanners and the gate are settled. The record store is the open choice. It has to stay private, be searchable, and read Gemara without a translator.
+
+  “I could build it,” Pell says. “A bucket, a search index, the Gemara schemas.”
+
+  “You said that about the asset inventory,” Oda says. “We ran an open source one instead, and it took a morning. Is there one for this?”
+
+  You tell them there isn’t, and why. A bill of materials is an old, settled format, and the open source community keeps registries for it. A system of record for Gemara is a much larger thing to keep running, and the people who maintain Gemara, Privateer and the rest already have their hands full with those. What exists is grc.store, which is free but not open source, and public. For records that have to stay private there is Purser, from Revanite, the company started by Gemara’s creator. Both are run privately, which is what keeps them affordable.
+
+  “If we buy it, can we get every record back out, in the open format?” Pell asks. It’s NP-REC-01.02, the requirement right under the one Amka just read.
+
+  “That’s the first thing I’d ask,” Oda says.
+
+  You tell them the records are Gemara files going in and Gemara files coming out. The store adds search. It doesn’t change the format.
+
+  Amka looks at the calendar, then at Pell. “Eight days. We buy it.”
+
+  By lunch the folder is empty and Purser holds every log, with each toy’s scanner reports filed beside them. Pell changes the plugin while the import runs. A report is megabytes long, so the log keeps pointing at it. But some of what the plugin looks at is tiny, like the asset inventory’s answer when it’s asked whether the bear has a bill of materials on file.
+
+  “That doesn’t need a file,” Pell says. “It can ride along.”
+
+  {% include "inline-or-source-fill-in-the-blank.yaml" %}
+
+  Oda reads the bear’s new log from the top and stops at the Trivy report. Two different assessments read it: the lookup of every component, and the check that every finding was recorded.
+
+  “One report, two results,” she says. “How should the log say that?”
+
+  {% include "shared-evidence-multiple-choice.yaml" %}
+
+  Sandabütz comes back after lunch and asks for the bear’s log again. Pell types the bear’s name and has it on screen before the mug reaches the desk. Then, without being asked, he shows the daily job he has just added to the pipeline: it asks the store for every record written that day, and goes red if one can’t be found.
+
+  Sandabütz grunts, which nobody mistakes for an objection.
+
+  A store that can be searched can also be asked things nobody could ask the folder. Amka asks it the one she cares about: of the toys still red, how many are waiting on nothing but a second elf’s read of a VEX statement?
+
+  Sixty-one.
+
+  “Those are already written,” Pell says. “Somebody just has to read them.”
+
+  “Somebody other than whoever wrote them,” Oda says, and looks at him until he looks away.

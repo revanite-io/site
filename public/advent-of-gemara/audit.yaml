@@ -28,7 +28,7 @@ criteria:
 results:
   - id: RES-01
     title: Secret scanning could not be confirmed
-    type: Observation
+    type: Gap
     description: The evaluator could not observe secret scanning with its token, and the project does not declare it in Security Insights.
     criteria-reference:
       reference-id: osps-baseline-2026-08

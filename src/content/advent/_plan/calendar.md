@@ -126,81 +126,43 @@ in this directory, with Eddie's rulings of 2026-12-13 applied, then revised the 
 - This answers Day 4's inventory risk.
 - Exercises: a targets config for the registry, matching each link in the chain to its field, which risk a failed NP-INV-01.01 points at, and what the sweep writes for an older toy.
 
-### Day 16 (Wed): Where the Records Live (proposed)
-- Thousands of logs sit in a shared folder, and nobody can find the bear's. The team's own NP-REC-01.01 requires a searchable store.
-- Day 10 planned a daily check that every record can be found in the record store. The story has to say who was meant to run it.
-- Build or buy is a new scene for readers: the parked one was never published. The team **buys** a Gemara-native record store.
-- **The store is named: Purser by Revanite** (Eddie, 2026-12-15). The story has to give the reason, so it doesn't read as an ad after Day 15 ran an open source registry: Purser comes from the creator of Gemara, and the open source community doesn't maintain a free system of record, because that codebase is too much to keep up alongside the open source projects it already offers. The free (not open source) grc.store has the same backing and is also run privately to keep costs down. The parked sort's rule still holds: the Revanite option is never a challenge's answer.
-- Evidence by source and digest, and that a digest pins the bytes without vouching for what they say, were taught on Day 14. What is left here is inline `payload` for small items.
-- Exercises: the parked build-or-buy sort, inline versus source for a 4 MB report, and one evidence id shared by two assessments. (Writing an evidence item and the true/false on whether a digest shows a report is correct moved to Day 14.)
+### Days 16 to 24: first drafts (2026-12-15)
 
-### Day 17 (Thu): The Weekly Review (proposed)
-- Amka unfolds Pell's sheet of hours. His all-nighter blew the hour-a-day limit. (Day 14 no longer has him build the registry overnight.)
-- She writes a hand-made Evaluation Log: NP-TIME-01.01, Failed. Its target is the team's process, not a toy.
-- Pell asks for Not Run. Oda explains why not.
-- A recommendation is added. Nothing goes red, because this check gates no toy.
-- Exercises: what the log's target is, filling in Amka's log, why it isn't Not Run, and what's the same and different from a plugin log (this last one is optional).
+Drafted by Claude on 2026-12-15, all `draft: true`, prose as placeholder beats. Each `day-N/index.yaml` is the
+source of truth and lists what was made up. Eddie's rulings of 2026-12-15 that changed the plan:
 
-### Day 18 (Fri): Policy 1.1 and After the Sleigh (proposed)
-- Amka's two pencilled notes go in: both scanners named as executors, and the gate becomes Automated.
-- Naming executors shows that the intake check (NP-INTAKE-02.01, Automated and daily since Day 10) has none. The team sees it and leaves it for after Christmas. This sets up Day 22's gap in plain sight.
-- The Day 10 policy never carried a `version`. The revision adds one, and the team has to say what last week's logs answer to (needs Eddie's ruling, see below).
-- Day 5's draft monitoring policy has to be real by the 25th, so it is finished in the same sitting.
-- A delivered toy can't be held back, so the Gate becomes a Remediation. The sweep becomes a daily job over delivered toys.
-- The CRA reporting clock: 24 hours, then 72 (Article 14 to be checked first).
-- After Christmas this is Lily's team's work, on second shift.
-- The red count is lower than Tuesday's, and not zero.
-- The policy work is done. What remains is the red toys and the audit.
-- Exercises (five kept from the two merged days): filling in the revision, how a version keeps old logs readable, Gate or Remediation, filling in the monitoring policy, and which record shows which delivered toys a January vulnerability affects. Dropped: matching each change to its artifact, the true/false on whether old logs change, and the reporting rule.
+- **Day 17 is the VEX second read**, not the weekly review of hours (the hour-a-day limit is worn out). The
+  hand-written Evaluation Log is Oda's read of the story tablet's VEX statement (NP-RESP-02.02, `Failed`).
+- **Day 22's Finding is the thirty-eight toys** with no bill of materials (Day 15), not the broken hour limit.
+- **Santa reads the audit on Day 23.** Day 24 is a celebratory recap ("we would not want to do final checks
+  literally while trying to leave").
+- **The four audit result types** use the draft meanings in `README.md`.
+- **Versions are calendar versions** ("just use calver"). Claude's reading, to confirm: Day 10's policy is
+  `2026.12.10` after the fact, Day 18's revision is `2026.12.18`.
 
-### Day 19 (Sat): Reading an Audit (proposed)
-- By the fire, Sandy asks what exactly he hands Santa.
-- You show a finished sample audit of another project in a viewer, keeping Day 2's promise to yourself.
-- The parts of an audit: summary, criteria, results, evidence and recommendations. Criteria and evidence are named here and taught on Day 21. Sandy spots the required fix himself.
-- The four result types are taught here, once. Day 22 only applies them.
-- Exercises: matching the five parts, evaluation versus audit, the four result types (needs Eddie's ruling on their meanings), and which result must be acted on.
+| Day | Title | Goal | Exercises |
+| --- | --- | --- | --- |
+| 16 (Wed) | Where the Records Live | The records need a real home; the team buys Purser. Inline `payload`, one evidence id per item. | build-or-buy sort, inline or source (code), shared evidence id |
+| 17 (Thu) | The Second Read | A manual check is logged in the same shape as a machine's. | why not Needs Review, Oda's log (code), same schema true/false |
+| 18 (Fri) | Two Policies | A locked artifact changes by version; the monitoring policy swaps Gate for Remediation. | the revision (code), why a version, monitoring policy (code), January vulnerability |
+| 19 (Sat) | Reading an Audit | How to read an Audit Log. | five parts, four result types, what marks a fix required |
+| 20 (Sun) | The Rejected Audit | The rules an Audit Log must pass, and who owns the audit. | four faults, the fixes (code), owner and stakeholders (code) |
+| 21 (Mon) | Criteria and Evidence | Criteria versus evidence; evidence need not be Gemara. The scare: 31 red, two days. | criteria/evidence sort, pipeline-run evidence (code), `entry-id` |
+| 22 (Tue) | Writing the Results | Evidence becomes four typed results; the finding stays. | facts to types, one full result (code), delete the finding?, summary scramble |
+| 23 (Wed) | Santa Reads the Audit | Every question Santa asks is answered one layer down. | questions to documents, `non-compliance` for the red toys, what a clean audit claims |
+| 24 (Thu) | Christmas Eve | Celebratory recap; the monitoring policy takes over; Santa's promise (Eddie's to write). | which document did which job (table), ending `choice` |
 
-### Day 20 (Sun): The Rejected Audit (proposed)
-- Oda wants to see one fail. You hand her the rejected-audit puzzle file, which has four schema faults.
-- The file also has a recommendation with no `id` (line 80), which reads as a fifth fault. Give it an id before this day is written.
-- Who owns the audit: you, the reader, are the auditor.
-- Exercises: spot the four faults, fix them, why results must cite declared criteria, and `owner` and `stakeholders` for the North Pole audit.
-
-### Day 21 (Mon): Criteria and Evidence (proposed)
-- You start collecting for the audit.
-- **The scare: three days left.** Laying the evidence out by toy shows which toys still have no green pipeline run. The red count isn't zero, the audit isn't written, and Santa decides on Thursday.
-- Sandy says what a no from Santa means. It is the "Santa cancels" risk the team wrote down on Day 4, and by now the reader knows from Day 14 what a year without Christmas did to the elves. The fine is the other half: a toy that leaves red is the thing the CRA punishes.
-- Nothing new goes wrong here. The scare is the list of what is left, set against the calendar.
-- Criteria: Policy 1.1 and the two Control Catalogs.
-- Evidence: the Evaluation Logs, Amka's review log, and the pipeline's run history. The run history isn't Gemara, and doesn't need to be.
-- Exercises: a two-bin sort of criteria and evidence, an evidence item for one pipeline run, why `entry-id` only works for Gemara artifacts, and what happens with an undeclared source.
-
-### Day 22 (Tue): Writing the Results (proposed)
-- Four results, all from events already in the story:
-  - every toy has a log, and no toy reaches Distribution without a green pipeline run (Strength);
-  - the hour-a-day limit was broken (Finding);
-  - intake's one-day promise was never checked, as the team saw on Day 18 (Gap);
-  - the gate is recorded in pipeline history (Observation).
-- Sandy wants the finding removed, and it stays. An audit with a finding can still support a yes.
-- The summary is written last, and states the red count as of today.
-- Exercises: matching facts to result types, one full result, what to do when asked to delete a finding, and a sentence scramble of the summary.
-
-### Day 23 (Wed): open
-- Merging the monitoring policy into Day 18 freed this day. It needs a purpose (see below).
-
-### Day 24 (Thu): Christmas Eve (proposed)
-- Santa reads the summary, then asks questions. Each answer goes one layer down, all the way to the law.
-- Santa asks about the red count. It is zero, or each toy still red is answered for.
-- Sandy answers for the finding himself.
-- The go decision and the sleigh leaving. At midnight the monitoring policy takes over.
-- Santa keeps Day 1's promise. That scene is Eddie's to write.
-- Exercises: matching Santa's questions to layers, a final seven-layer table, whether a clean audit means no vulnerabilities, and a `choice` branch for the ending.
+The red count across the drafts (all made up): 225 (Day 15), 171, 96, 31, 4. Four kinds of toy stay off the sleigh.
 
 ---
 
 Still open:
 
-- The meanings of the four audit result types (drafts in `README.md`).
-- What Day 23 is for. One option that adds no new incident: the last red toys from the sweep are cleared or held back, so the count Santa asks about on Day 24 is settled on the page. Day 21's scare now points straight at this.
-- What last week's logs answer to once the policy has a `version` (Day 18): name the Day 10 text 1.0.0 after the fact, or point at its date.
-- `README.md` still has the old order (monitoring policy on Day 21, audit on Days 19, 20, 22 and 23) and has none of the changes above.
+- Day 12 ends with Amka pocketing Pell's sheet of hours "for the weekly review"; with Day 17 changed, nothing pays it off.
+- The sample audit's one result was retyped `Observation` to `Gap` to fit the accepted meanings (and the puzzle
+  file's bad value is now `Gaps`). Eddie to confirm.
+- Day 16's sort has three bins and seven terms, over the house limit for sorts.
+- Day 17: how Privateer steps can read an earlier, hand-written log from the record store is unchecked.
+- Day 18: CRA Article 14's deadlines against the regulation text.
+- None of the new Gemara YAML in the exercises has been through `cue vet`.
+- `README.md` in this directory still has the old order and none of the changes above.

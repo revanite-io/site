@@ -1,0 +1,63 @@
+# FIRST DRAFT by Claude (2026-12-15). The prose is placeholder: plot beats only, to be rewritten in the series
+# voice. `draft: true` until Eddie has been through it.
+#
+# Goal: a celebratory recap (Eddie, 2026-12-15). The work was finished yesterday; today the sleigh leaves, the
+# monitoring policy takes over at midnight, and Santa keeps Day 1's promise.
+#
+# Rulings this follows:
+# - Santa keeps Day 1's promise ("I promise to tell you how we pull off the Christmas distribution... it'll blow
+#   your stockings off"). That scene is Eddie's to write: both branches below are marked placeholders.
+# - At midnight the December policy's timelines end and the monitoring policy takes over (Days 5, 10, 18).
+# - After Christmas the monitoring is Lily's shift's work.
+#
+# Claude's choices, not ruled. Change freely:
+# - Only one quiz exercise, plus the ending's choice. A celebration day seemed the wrong place for four. The
+#   calendar's "does a clean audit mean no vulnerabilities" moved to Day 23, where Santa asks it.
+# - The framed audit, and the elves' send-off.
+title: "December 24: Christmas Eve"
+description: "The sleigh is loaded, the work is done, and Santa has a promise to keep."
+summary: "Recaps the whole Gemara model through one completed program: which artifact did which job (Audit Log, Evaluation Log, Policy, Risk Catalog, Control Catalog, Threat Catalog, Guidance Catalog), and the handover from a pre-release policy to a monitoring policy at the moment of release."
+date: 2026-12-24
+draft: true
+authors: [eddie]
+tags: [gemara]
+image: /images/advent-of-gemara-og-v2.png
+
+story: |
+  On Christmas Eve nobody comes to get you, and nobody needs to. You walk down to the SD building on your own, past workshops where the towers of held-back crates are gone.
+
+  The whiteboard has been wiped clean, and nobody has written a number on it. There’s a second frame beside the policy by the door. It’s the first page of your audit, and Sandabütz has hung it slightly crooked.
+
+  The team is eating cookies at ten in the morning. Lily is with them, with the monitoring policy open on her knees. At midnight the December policy’s timelines end and hers begin.
+
+  “Walk me through the shelf one more time,” she says. “I wasn’t here for most of it.”
+
+  {% include "what-it-was-for-fill-in-the-blank.yaml" %}
+
+  “And tonight it’s the same documents,” Lily says. “Just a different policy on top.”
+
+  That’s exactly it. The catalogs stay, and so do the asset inventory and the record store. The gate becomes a remediation, and the sweep runs every day over toys that are under trees. If something is published in January, her shift will know by morning which toys carry it.
+
+  Pell gives you the bear. It’s the one from the shelf by the door, with Oda’s statement still tucked under its arm, though it hasn’t needed one since the patch. Oda says nothing, which from Oda is a compliment. Amka shakes your hand for slightly too long.
+
+  At dusk the whole of the North Pole is out on the ice. The sleigh is loaded. Four kinds of toy are not on it, and nobody had to argue about which.
+
+  Santa finds you in the crowd.
+
+  “I made you a promise on your first night,” he says.
+
+  {% include "santa-secret-choice.yaml" %}
+
+  {% if santa-secret-choice %}
+
+  **[Placeholder, Eddie’s to write: Santa keeps Day 1’s promise now, before the sleigh leaves. How the Christmas distribution really works.]**
+
+  {% else %}
+
+  **[Placeholder, Eddie’s to write: you wait. The sleigh leaves, midnight passes, Lily’s shift takes over, and Santa keeps Day 1’s promise when he’s back.]**
+
+  {% endif %}
+
+  The sleigh lifts. Somewhere behind you, at exactly midnight, one policy ends and another begins, and the first sweep of the new one starts to run.
+
+  Merry Christmas.

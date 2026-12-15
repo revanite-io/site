@@ -1,0 +1,7 @@
+# Closes the day's goal: Manual and Automated are modes of checking, not kinds of record. Both logs are
+# #EvaluationLog, and the store validates both the same way (NP-REC-01.02, Day 10).
+type: true-false
+statement: The record store needs a second format for Oda’s log, because an elf wrote it and not the plugin.
+answer: false
+correct: Right. It’s an Evaluation Log like any other and it passes the same schema. `Manual` and `Automated` in the policy say how a check gets done. They don’t change what gets written down afterward.
+hint: Look back at Oda’s log. Is there a field in it that the plugin’s logs don’t have?

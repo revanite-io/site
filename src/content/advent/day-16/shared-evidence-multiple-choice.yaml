@@ -1,0 +1,17 @@
+# Teaches the evidence id rule (evaluationlog.cue, Gemara main 879a71c): within one log an id names exactly one
+# item; the same item may appear under its id in another assessment's evidence list, which is how one artifact
+# supports several results. Two different items may not share an id.
+# NP-VULN-01.01 (every component looked up) and NP-VULN-01.03 (every finding recorded) both read Trivy's report.
+# Options render in file order, so the answer is not first.
+type: multiple-choice
+question: "Two of the bear’s assessments, for NP-VULN-01.01 and NP-VULN-01.03, both rest on the same Trivy report. How does one log say so?"
+options:
+  - text: It files a second copy of the report in the record store, one for each requirement
+    hint: The store would then hold two files for one scan. The report was collected once. What does the log already have that names it?
+  - text: It lists the same evidence item, under the same `id`, in both assessments
+    answer: true
+  - text: It gives the item a new `id` in the second assessment, pointing at the same file
+    hint: That passes the schema, but a reader would count two pieces of evidence where there is one. Within a log, one id names one item.
+  - text: It leaves the second assessment’s evidence empty, since the first already covers it
+    hint: Then nobody reading NP-VULN-01.03 could tell what it rested on. Each assessment lists its own evidence.
+correct: One id names one item, and the same item may appear in as many evidence lists as it supports. Anyone reading either assessment lands on the same report, with the same digest.

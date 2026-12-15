@@ -1,0 +1,49 @@
+# The policy's first revision, cut down to what changed. Teaches `metadata.version` (optional on any artifact,
+# metadata.cue), `executor` on an accepted method (an #Actor: id, name, type; policy.cue #AcceptedMethod) and the
+# gate's `mode`. Both pencilled notes come due: each scanner named as an executor (Day 11), and the gate goes
+# from Manual to Automated (Day 13).
+# Versions are calendar versions (Eddie, 2026-12-15: "just use calver"). Claude's reading: a version is the
+# date the text took effect, so Day 10's unversioned policy is 2026.12.10 after the fact and this is 2026.12.18.
+# Not vetted with cue yet (Day 11's notes say a second required method and an executor fit Gemara main; the
+# published v1.6.0 is not checked). Made up, change freely: the method ids.
+type: fill-in-the-blank
+layout: code
+text: |
+  title: Policy for Toys with Software Built or Assembled at the North Pole
+  metadata:
+    id: sd-toy-software-policy
+    type: Policy
+    {version}: "2026.12.18"
+    date: 2026-12-18T00:00:00Z
+    # ... the rest as it was ...
+  adherence:
+    assessment-plans:
+      - id: scan-before-distribution
+        requirement-id: NP-VULN-01.01
+        frequency: Every toy, before it enters Distribution
+        evaluation-methods:
+          - id: trivy-lookup
+            type: Intent
+            mode: Automated
+            required: true
+            description: Trivy looks up every component in the toy’s software bill of materials.
+            {executor}:
+              id: trivy
+              name: Trivy
+              type: {Software}
+          - id: grype-lookup
+            # ... the same, with Grype as its executor ...
+      # ... thirteen more plans ...
+    enforcement-methods:
+      - id: patch-before-distribution
+        type: Gate
+        mode: {Automated}
+        required: true
+        description: The pipeline stops any toy whose Evaluation Log comes back Failed, Needs Review or Unknown.
+decoys:
+  Manual: That’s what the gate said last week, when an elf checked each toy at the Distribution desk. Since Sunday the pipeline does it.
+  Human: Trivy is a scanner. Which entity type did the plugin’s logs use for a tool?
+  author: The author is whoever wrote the policy, and it’s already in the metadata. This field names who or what carries out one method.
+  title: The title hasn’t changed. A reader who cites this policy needs a way to say which revision they mean.
+correct: The policy now says which revision it is, which tool runs each lookup, and that the gate runs itself. Nothing in it is new to the team. It has all been true since Sunday, and now the policy says so.
+hint: Some words are in the wrong blanks. The first blank names this revision. Each method can name who or what runs it, and a scanner is a tool. The gate stopped being done by hand on Sunday.

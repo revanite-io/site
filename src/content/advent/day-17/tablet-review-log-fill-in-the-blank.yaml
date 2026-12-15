@@ -1,0 +1,61 @@
+# Oda's hand-written Evaluation Log for the story tablet's VEX statement, against sd-process-controls.
+# Teaches that a manual check is logged in the same shape as a machine's (Day 12's log): same target, control,
+# requirement, result, steps and recommendation. What differs is the author's type, and that the steps are
+# what the elf did, in her own words (a step is a plain string, #AssessmentStep).
+# The evidence item reuses Day 14's shape: the statement is filed in the record store.
+# Not vetted with cue yet. Made up, change freely: the log's id, the tablet's version, the storybook detail,
+# the times, the path and the digest.
+type: fill-in-the-blank
+layout: code
+text: |
+  metadata:
+    id: story-tablet_vex-review_2026-12-17
+    type: EvaluationLog
+    # ... gemara-version, description, mapping-references ...
+    author:
+      id: oda
+      name: Oda
+      type: {Human}
+  target:
+    id: story-tablet
+    name: Story Tablet
+    type: Software
+    version: 2.0.1
+  # ... the top-level result ...
+  evaluations:
+    - name: VEX statements are checked
+      # ... result, message ...
+      control:
+        reference-id: sd-process-controls
+        entry-id: NP-RESP-02
+      assessment-logs:
+        - requirement:
+            reference-id: sd-process-controls
+            entry-id: {NP-RESP-02.02}
+          description: A second elf reads the statement’s reason and checks it against the toy.
+          result: {Failed}
+          message: The statement says the tablet never loads the affected font format. Its storybook reader loads fonts in that format from the books it opens.
+          applicability:
+            - digital-toys
+          {steps}:
+            - Read the reason on the statement
+            - Read the tablet’s storybook reader for the font formats it loads
+          steps-executed: 2
+          start: 2026-12-17T09:40:00Z
+          end: 2026-12-17T10:05:00Z
+          {recommendation}: Withdraw the statement and patch the font library in the tablet.
+          evidence:
+            - id: tablet-vex-statement
+              type: vex-statement
+              collected-at: 2026-12-17T09:40:00Z
+              source:
+                reference-id: record-store
+                coordinate: toys/story-tablet/2.0.1/vex/font-library.json
+                digest: sha256:5f1c0f6d0c2f4a0a8e3b7a1d9c4e6b2f8a7d5c3e1b9f0a2c4e6d8b0a1c3e5f70
+decoys:
+  Software: The plugin’s logs say that, because the plugin wrote them. Oda wrote this one at her desk.
+  NP-RESP-02.03: That one counts the signatures on a statement, and the plugin can do it. This log is about whether the reason holds up, which takes a reader.
+  Needs Review: That’s what the plugin writes when it hands the question to an elf. Oda is the elf, and she has answered.
+  evidence: The evidence is the statement she read, a few lines down. This list says what she did.
+correct: It’s the same shape as every log the plugin has written. It names a target, a control, a requirement, a result, the steps and a next step. Only two things give it away as hand-made. The author is `Human`, and the steps are sentences where the plugin’s were function names.
+hint: Some words are in the wrong blanks. An elf wrote this log. The requirement is the one about the reason, and the reason didn’t hold. One list says what she did, and one line says what should happen next.

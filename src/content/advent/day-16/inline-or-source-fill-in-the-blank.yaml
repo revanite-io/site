@@ -1,0 +1,64 @@
+# The bear's log against north-pole-controls as it sits in the new record store, cut down to two evidence items.
+# Teaches the one evidence rule Day 14 left over: small evidence rides inside the log as `payload`; large evidence
+# stays where it lives and is cited by `source` with a `digest`. An inline payload can't carry a digest
+# (evidence.cue, #_EvidenceStrict, Gemara main 879a71c): it is as trustworthy as the log around it.
+# A payload may still name where it came from with `source.reference-id`, which must be declared.
+# Not vetted with cue yet. Made up, change freely: the payload's fields, the times, the asset inventory's
+# reference id, title and version.
+type: fill-in-the-blank
+layout: code
+text: |
+  metadata:
+    id: talking-bear_north-pole-controls
+    type: EvaluationLog
+    # ... gemara-version, description, author ...
+    mapping-references:
+      - id: north-pole-controls
+        title: North Pole Control Catalog
+        version: 1.1.0
+      - id: record-store
+        title: SD Record Store
+        version: 0.1.0
+      - id: asset-inventory
+        title: SD Asset Inventory
+        version: 0.1.0
+  # ... target, result ...
+  evaluations:
+    - name: No known exploitable vulnerabilities at Distribution
+      # ... result, message, control ...
+      assessment-logs:
+        - requirement:
+            reference-id: north-pole-controls
+            entry-id: NP-VULN-01.01
+          # ... result, message, steps, start ...
+          evidence:
+            - id: trivy-report
+              type: scanner-report
+              collected-at: 2026-12-16T09:30:02Z
+              {source}:
+                reference-id: record-store
+                coordinate: toys/talking-bear/3.2.0/trivy.json
+                {digest}: sha256:b0230dbed0e1bdba275717e49689d011c818ba8081eea1cd9bc843149d913152
+    - name: Every toy’s software is recorded
+      # ... result, message, control ...
+      assessment-logs:
+        - requirement:
+            reference-id: north-pole-controls
+            entry-id: NP-INV-01.01
+          # ... result, message, steps, start ...
+          evidence:
+            - id: inventory-answer
+              type: api-response
+              collected-at: 2026-12-16T09:30:04Z
+              {payload}:
+                toy: talking-bear
+                bill-of-materials-on-file: true
+                components: 12
+              source:
+                reference-id: {asset-inventory}
+decoys:
+  download-url: That would say where to fetch a file. This blank holds the answer itself, three short lines of it, so there’s nothing to fetch.
+  size: A size describes a file that lives somewhere else. The long `sha256` value isn’t a length.
+  talking-bear: That’s the toy. The inventory’s answer came from a system, and that system is declared at the top of the log.
+correct: The scanner’s report is megabytes long, so it stays in the record store and the log says where it is and which bytes it means. The asset inventory’s answer is three lines, so the log just carries it. An inline payload gets no digest, because it’s exactly as trustworthy as the log it sits in.
+hint: Some words are in the wrong blanks. One item points at a file kept elsewhere and fingerprints it. The other carries its content right there in the log, and only names the system it came from.

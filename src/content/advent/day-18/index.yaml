@@ -1,0 +1,78 @@
+# FIRST DRAFT by Claude (2026-12-15) from `_plan/calendar.md`. The prose is placeholder: plot beats only, to be
+# rewritten in the series voice. `draft: true` until Eddie has been through it.
+#
+# Goal: a locked artifact changes by version, and the policy that takes over after the sleigh swaps a gate for a
+# remediation. The two policy jobs left in the series, done in one sitting so the last week is the audit's.
+#
+# Rulings this follows:
+# - Versions are calendar versions (Eddie, 2026-12-15). Claude's reading, to confirm: Day 10's unversioned policy
+#   is named 2026.12.10 after the fact, and today's revision is 2026.12.18.
+# - Amka's two pencilled notes (Days 11 and 13) are the whole revision. No repo check (thrown out, 2026-12-14).
+# - Naming executors shows that the intake speed check (NP-INTAKE-02.01, Automated and daily since Day 10) has
+#   nothing to run it. The team sees it and leaves it for after Christmas. That is Day 22's Gap, in plain sight.
+# - The red count is lower than Tuesday's and not zero.
+#
+# Claude's choices, not ruled. Change freely:
+# - Which checks have an executor by now: the plugin (per toy) and Wednesday's daily pipeline job (records and
+#   response dates). Only intake speed has none.
+# - Lily's shift takes the monitoring policy on from the 25th (calendar: "Lily's team's work, on second shift").
+# - The red count: 96.
+#
+# CHECK BEFORE PUBLISHING: CRA Article 14's deadlines against the regulation text.
+title: "December 18: Two Policies"
+description: "Amka’s pencilled notes finally go into the policy, and the one that takes over on Christmas night stops being a draft."
+summary: "Revises a locked Gemara policy and finishes its successor: giving a policy a version so later documents can cite the exact text, naming an executor on each evaluation method, changing a gate from Manual to Automated, and writing a post-release monitoring policy that swaps the Gate for a Remediation and checks delivered products daily."
+date: 2026-12-18
+draft: true
+authors: [eddie]
+tags: [gemara]
+image: /images/advent-of-gemara-og-v2.png
+
+story: |
+  On Friday morning Amka takes the framed policy down from beside the door and lays it on the table. Two pencilled notes have been waiting under it for a week.
+
+  The first is from last Friday: the lookup needs both scanners, and each method should name its scanner as the `executor`. The second is from Sunday: the gate’s mode goes from `Manual` to `Automated`.
+
+  “It was locked,” Pell says. “Are we allowed to change it?”
+
+  You tell him that locked never meant frozen. It meant that a change gets made on purpose, in the open, and gets a name. Last week’s policy never had a `version`. This one gets one, and so does last week’s, after the fact.
+
+  “Dates,” Amka says. “The day it took effect. I’m not arguing about what counts as a major change.”
+
+  {% include "revision-fill-in-the-blank.yaml" %}
+
+  Pell holds up the bear’s log from last Saturday. “This was written under the old one. Is it wrong now?”
+
+  {% include "which-text-multiple-choice.yaml" %}
+
+  Amka keeps going down the assessment plans, writing in who or what runs each one. The plugin, for everything about a single toy. Wednesday’s daily job, for the records and the response dates. Oda or Amka, for the second read.
+
+  She stops at NP-INTAKE-02.01. *Every intake decision MUST be recorded within one day of the request.* The plan says `Automated`, every day, and has said so since the 10th.
+
+  “What runs this?” she asks.
+
+  Nobody answers. The plugin looks at toys. The daily job looks at records. Nothing has ever looked at how long an intake decision took.
+
+  Amka leaves the executor blank and writes *after Christmas* beside it in pencil. Nobody argues. There are six days left, and every one of them is spoken for.
+
+  The new policy goes into the frame. That leaves the other one.
+
+  Since the first Saturday, a second policy has been sitting in the store marked `draft: true`. It takes over at midnight on Christmas Eve, when the first one’s timelines end, and it has never been finished.
+
+  “A week from now every one of these toys is under a tree,” Oda says. “The gate is no use. You can’t hold back a toy that’s been delivered.”
+
+  You remind her of the first Sunday, when the team learned two kinds of enforcement and only needed one. The other kind is for exactly this.
+
+  {% include "monitoring-policy-fill-in-the-blank.yaml" %}
+
+  The reporting clock in it is the one from Santa’s notice in November: an actively exploited vulnerability in a delivered toy is reported within 24 hours of learning of it, and in full within 72.
+
+  From the 25th this is Lily’s shift’s work. Lily reads the finished policy twice and asks the only question that matters to her.
+
+  {% include "january-vulnerability-multiple-choice.yaml" %}
+
+  Amka saves both policies and rubs out Thursday’s number on the whiteboard. She writes 96.
+
+  “The policy work is done,” she says. “What’s left is those, and whatever our expert is going to hand Santa.”
+
+  All three of them look at you.

@@ -1,0 +1,67 @@
+# FIRST DRAFT by Claude (2026-12-15). The prose is placeholder: plot beats only, to be rewritten in the series
+# voice. `draft: true` until Eddie has been through it.
+#
+# Goal: Santa reads the audit; every question he asks is answered one layer down, all the way to the law.
+#
+# Rulings this follows:
+# - Eddie, 2026-12-15: the audit with Santa is Day 23, not Christmas Eve ("we would not want to do final checks
+#   literally while trying to leave"). Day 24 is a celebratory recap. This is the calendar's old Day 24, moved.
+# - Santa asks about the red count: each toy still red is answered for (calendar).
+# - Sandabütz answers for the finding himself.
+# - Santa's Day 14 line: "Get me that audit, and they'll get their complete delivery. But for everyone's sake,
+#   make sure it's right."
+#
+# Claude's choices, not ruled. Change freely:
+# - The setting (Santa's office, with the SD team waiting outside).
+# - Four kinds of toy stay off the sleigh. Santa accepts that (Day 14: "I can botch parts of my deliveries if
+#   needed"). If Eddie wants zero, Day 22's summary sentence changes too.
+# - Santa keeps Day 1's promise tomorrow, not today.
+title: "December 23: Santa Reads the Audit"
+description: "Sandabütz carries the audit into Santa’s office, and Santa asks questions until he reaches the law."
+summary: "Walks a decision-maker through a Gemara audit from the top down: each question answered by one artifact (Audit Log, Evaluation Log, Policy, Control Catalog, Threat Catalog, Guidance Catalog), how a policy's non-compliance rule answers for products that still fail, and what a favourable audit does and does not claim."
+date: 2026-12-23
+draft: true
+authors: [eddie]
+tags: [gemara]
+image: /images/advent-of-gemara-og-v2.png
+
+story: |
+  Santa’s office is smaller than you expected, and warmer. Sandabütz stands in front of the desk with the audit. You stand a step behind him. The SD team is in the corridor, pretending not to listen.
+
+  Santa reads the first page, which is the summary, and nothing else. Then he puts it down.
+
+  “*With one finding and one gap,*” he says. “I’ll come back to that. First tell me how you know any of this.”
+
+  He starts at the top and doesn’t stop until he runs out of documents.
+
+  {% include "santa-questions-match-pairs.yaml" %}
+
+  It takes most of an hour. You answer some of it and Sandabütz answers more than you expected. At the bottom of the stack is the regulation itself, and Santa reads the clause the first control points to, moving his lips.
+
+  “The finding,” he says at last.
+
+  Sandabütz doesn’t look at you. “Thirty-eight toys had no bill of materials. Our own check found them on the fifteenth, in a day. All thirty-eight are fixed. I asked to have it taken out of that document, and I was told no. I’m glad I was.”
+
+  Santa looks at him for a long moment, and then at you.
+
+  “And your summary says four are still red.”
+
+  {% include "red-toys-multiple-choice.yaml" %}
+
+  “Four kinds, out of a thousand and twelve,” Santa says slowly. “I’ve had worse years.”
+
+  He picks the audit up again and weighs it in his hand.
+
+  “So this tells me that nothing on my sleigh can hurt anyone.”
+
+  {% include "clean-audit-true-false.yaml" %}
+
+  You tell him exactly what it says and what it doesn’t. He listens to all of it. He seems to trust the answer more for having an edge to it.
+
+  “I wanted somebody to tell me it was right,” he says. “You’ve made sure I can check.” He stands, and the room gets smaller. “They’ll get their delivery. All of it but four.”
+
+  Sandabütz lets out a breath he has apparently been holding since November.
+
+  Out in the corridor somebody drops something, and Pell’s voice says “Sorry!” and Oda’s says “Shh!”, and Amka, for the first time since you met her, laughs.
+
+  “Tomorrow,” Santa says to you, with the beginning of a smile, “I believe I owe you something.”

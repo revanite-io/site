@@ -1,0 +1,38 @@
+# One complete #AuditResult (auditlog.cue): `id`, `title`, `type`, `description`, a `criteria-reference` (the
+# declared criteria document, plus the entries in it), `evidence`, and a recommendation with `required`.
+# The evidence is a Gemara artifact, so its type is the artifact type and `entry-id` may be used (Day 21).
+# `type: Finding` is printed, not a blank: the match before this one already gave it away.
+# Not vetted with cue yet. Made up, change freely: the ids, the time, the path, the wording.
+type: fill-in-the-blank
+layout: code
+text: |
+  results:
+    # ... RES-01, the Strength ...
+    - id: RES-02
+      title: Thirty-eight toys were missing from the asset inventory
+      type: Finding
+      description: On December 15 the first sweep wrote no log for 38 of 1,012 toys, because their software was built outside the pipeline and had no bill of materials. The second sweep logged each as Failed. All 38 builds have since moved into the pipeline.
+      {criteria-reference}:
+        reference-id: north-pole-controls
+        entries:
+          - reference-id: {NP-INV-01.01}
+      {evidence}:
+        - id: snow-globe-log-1215
+          type: {EvaluationLog}
+          collected-at: 2026-12-21T10:20:00Z
+          source:
+            reference-id: record-store
+            coordinate: toys/singing-snow-globe/1.4.0/north-pole-controls.yaml
+            entry-id: NP-INV-01.01
+        # ... and the other thirty-seven ...
+      recommendations:
+        - id: REC-01
+          text: Keep loading the asset inventory’s list of toys from the assembly orders, and count the two against each other before every sweep.
+          {required}: true
+decoys:
+  criteria: That’s the list at the top of the audit, naming whole documents. A result points into one of them, down to the entry.
+  NP-VULN-01.01: That’s the lookup of every component. These toys failed the one before it, about having a list of components at all.
+  pipeline-run: That label was for the run history. This item is a Gemara artifact, and `entry-id` only works when the type says so.
+  optional: Gemara has no such field. A recommendation says whether it’s mandatory with one true or false.
+correct: That’s a whole result. It says what kind of judgment it is, which requirement it’s judged against, what shows it, and what has to happen. The description says the toys have been fixed since. The Finding stays, because the logs from the 15th still say what they say.
+hint: Some words are in the wrong blanks. A result points at an entry in the declared criteria, then lists what shows it. The log is a Gemara artifact. The last blank marks the fix as mandatory.

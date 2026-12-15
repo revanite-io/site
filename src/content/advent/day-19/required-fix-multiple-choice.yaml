@@ -1,0 +1,15 @@
+# Teaches #Recommendation's `required` (a bool, default false): the mandatory fixes are marked on the
+# recommendation, not by the result's type. The sample's one result is a Gap with a required recommendation.
+# Options render in file order, so the answer is not first.
+type: multiple-choice
+question: "Sandabütz wants to know which results Santa can’t wave away. What in an audit marks a fix as mandatory?"
+options:
+  - text: The result’s `type` being `Finding`
+    hint: The type says what kind of judgment it is. The sample’s only result is a `Gap`, and the auditor still insists on a fix. Look one level down.
+  - text: The word “must” in the summary
+    hint: The summary is free text for a person. Something further down is a plain true or false.
+  - text: "`required: true` on the recommendation"
+    answer: true
+  - text: The result having evidence attached
+    hint: Evidence says what a judgment rests on. A Strength has evidence too, and asks for nothing.
+correct: Each recommendation says whether it’s `required`. Left out, it counts as false, and the recommendation is advice. A result of any type can carry a required fix, and a Finding can carry only advice.

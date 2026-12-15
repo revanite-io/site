@@ -38,7 +38,7 @@ if cue vet -c -d '#AuditLog' "$spec" "$rejected" > /dev/null 2>&1; then
   exit 1
 fi
 # The third result reuses the ID RES-02; the fix renames that second one to RES-03.
-sed -e 's/type: Observations$/type: Observation/' \
+sed -e 's/type: Gaps$/type: Gap/' \
     -e 's/required: "yes"$/required: true/' \
     -e 's/reference-id: osps-baseline$/reference-id: osps-baseline-2026-08/' \
     "$rejected" | awk '/^  - id: RES-02$/ && ++seen == 2 { sub(/RES-02/, "RES-03") } { print }' > "$tmp/fixed-audit.yaml"

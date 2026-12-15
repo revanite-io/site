@@ -1,0 +1,15 @@
+# Teaches the audit's two piles (auditlog.cue): `criteria` is what the target was held to; `evidence` is what
+# shows whether it was. Two bins, six terms, one axis; no word is shared across bins.
+type: sort
+prompt: Six things on the table. Which were the team held to, and which show what the team did?
+bins:
+  "Criteria":
+    - "The policy, version 2026.12.18"
+    - "North Pole Control Catalog"
+    - "SD Process Control Catalog"
+  "Evidence":
+    - "The snow globe’s Evaluation Log"
+    - "Oda’s hand-written review of the tablet"
+    - "The pipeline’s run history"
+correct: The criteria are what the team said it would do, and all of it was written before any toy was checked. The evidence is what shows whether they did it, and every piece of it was produced by doing the work.
+hint: The ones that went back were in the wrong pile. Was it written to say what should happen, or was it left behind by something that did happen?

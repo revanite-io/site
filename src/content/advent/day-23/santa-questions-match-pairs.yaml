@@ -1,0 +1,15 @@
+# The series' closing walk down the layers: each of Santa's questions is answered by one artifact, from the
+# audit (Layer 7) to the law behind the guidance (Layer 1). Layer 6 is left out: the team keeps pipeline history
+# (Day 13). The Risk Catalog is left out so "what could go wrong" has one home (Day 15's trace covered risk).
+# Each right side names a different document, so no two can swap.
+type: match-pairs
+prompt: Santa asks six questions, and each answer is one document further down. Match each question to the document that answers it.
+pairs:
+  - ["What did you conclude?", "The Audit Log"]
+  - ["What did the check of this one toy find?", "The toy’s Evaluation Log"]
+  - ["Who decided every toy gets checked, and when?", "The policy"]
+  - ["What exactly does a check have to find?", "The Control Catalog"]
+  - ["What could go wrong that the check is there to stop?", "The Threat Catalog"]
+  - ["And where does the law ask for any of it?", "The Guidance Catalog, and the CRA behind it"]
+correct: The audit rests on the logs. The logs answer to requirements. The policy chose those requirements, the controls spell them out, the threats say why they exist, and the guidance ties them to the law. Santa can stop at any step, or go all the way down.
+hint: Not all of those are right. Start with the opinion and work down toward the law.

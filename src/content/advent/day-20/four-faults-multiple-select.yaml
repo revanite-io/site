@@ -1,0 +1,22 @@
+# The audit-log puzzle taken off Day 2: `public/advent-of-gemara/rejected-audit.yaml` has four schema faults, and
+# `scripts/vet-advent.sh` checks that it fails and that exactly these four fixes make it pass.
+# Each fault is one rule of #AuditLog (auditlog.cue): `type` is one of four values; `required` is a bool; result
+# ids are unique; a result's criteria-reference must name one of the declared `criteria`.
+# The two decoys are odd-looking but valid: `recommendations` is optional, and nothing limits `collected-at`.
+# Options render in file order, so right and wrong are interleaved.
+type: multiple-select
+question: "Which four of these does the schema reject?"
+options:
+  - text: "RES-01 has no `recommendations`"
+    hint: Recommendations are optional. A Strength often has nothing to recommend.
+  - text: "A result says `type: Gaps`"
+    answer: true
+  - text: "A recommendation says `required: \"yes\"`"
+    answer: true
+  - text: "All three evidence items have the same `collected-at` time"
+    hint: They all come from one evaluation run, so they were collected together. Nothing in the schema minds.
+  - text: "Two results are both `id: RES-02`"
+    answer: true
+  - text: "The last result’s `criteria-reference` names `osps-baseline`"
+    answer: true
+correct: "There are four types and `Gaps` isn’t one. `required` is true or false, not a word in quotes. Two results can’t share an id, or nobody could cite either. And the audit declares one set of criteria, `osps-baseline-2026-08`, so a result judged against `osps-baseline` is judged against something the audit never named."

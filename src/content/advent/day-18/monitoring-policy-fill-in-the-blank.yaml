@@ -1,0 +1,42 @@
+# Day 5's draft monitoring policy, finished. Teaches the second enforcement type from Day 6: a delivered toy
+# can't be held back, so the `Gate` becomes a `Remediation`; the sweep becomes a daily job; `draft` comes off.
+# The reporting clock (24 hours, then 72) is in the enforcement timeline's notes, as Day 5 wrote it.
+# CHECK BEFORE PUBLISHING: CRA Article 14 against the regulation text. It has a third, later deadline (a final
+# report) that these notes must not contradict.
+# Not vetted with cue yet. Made up, change freely: the plan and method ids, and how a fix reaches a delivered toy
+# (the story has never said; the description stays vague on purpose).
+type: fill-in-the-blank
+layout: code
+text: |
+  title: Policy for Delivered Toys and Next Year’s Builds
+  metadata:
+    id: sd-toy-monitoring-policy
+    type: Policy
+    version: "2026.12.18"
+    draft: {false}
+    # ...
+  implementation-plan:
+    evaluation-timeline:
+      start: 2026-12-25T00:00:00Z
+      notes: Check every toy in the asset inventory against newly published vulnerabilities, from the moment the Christmas policy ends.
+    enforcement-timeline:
+      start: 2026-12-25T00:00:00Z
+      notes: Report an actively exploited vulnerability in a delivered toy to ENISA within 24 hours of learning of it, with the full notification within 72.
+  adherence:
+    assessment-plans:
+      - id: delivered-toys-sweep
+        requirement-id: NP-VULN-01.01
+        frequency: {Every day}
+        # ... evaluation-methods: both scanners, as in the Christmas policy ...
+    enforcement-methods:
+      - id: fix-delivered-toys
+        type: {Remediation}
+        mode: Manual
+        required: true
+        description: Fix the software, and get the fix to every delivered toy that carries the component.
+decoys:
+  Gate: A gate holds something back. These toys are already under trees.
+  "true": That’s how the policy has been saved since the first Saturday. It takes over in a week, so it can’t stay a draft.
+  "Every toy, before it enters Distribution": That’s December’s frequency. After the sleigh leaves, nothing enters Distribution, and new vulnerabilities keep being published.
+correct: The second policy is real now. It checks every delivered toy every day, and since it can’t hold a toy back, it says how a toy gets fixed. The team wrote down both kinds of enforcement on the first Sunday. This is the first time it has needed the second.
+hint: Some words are in the wrong blanks. The policy is no longer a draft. The toys it covers have already left, so nothing can be held at a gate, and a vulnerability can be published on any day of the year.

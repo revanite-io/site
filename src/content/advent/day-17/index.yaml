@@ -1,0 +1,71 @@
+# FIRST DRAFT by Claude (2026-12-15). The prose is placeholder: plot beats only, to be rewritten in the series
+# voice. `draft: true` until Eddie has been through it.
+#
+# Goal: a manual check is logged in the same shape as a machine's. The policy's one Manual plan that touches toys
+# (NP-RESP-02.02, a second elf reads each VEX statement's reason) finally leaves a record a gate can read.
+#
+# Rulings this follows:
+# - Eddie, 2026-12-15: this day is the VEX second read, not the weekly review of hours. The hour-a-day limit is
+#   worn out (2026-12-14) and isn't mentioned. Day 22's Finding moves to the thirty-eight toys of Day 15.
+# - Scans are per toy, and so are VEX statements: Day 14's Oda, "whether the tablet is affected is still the
+#   tablet's question. My statement is about the bear."
+# - No new toy or mishap: the story tablet has been in the story since Day 13, and Day 14 said it carries the
+#   bear's font library at the same version.
+#
+# Loose thread: Day 12 ends with Amka pocketing Pell's sheet of hours "for the weekly review". With this day
+# changed, nothing pays that off. One line here could (Amka does the review off the page), if Eddie wants it.
+#
+# Claude's choices, not ruled. Change freely:
+# - Pell wrote the tablet's statement by copying the bear's reason; Oda is the second reader and it fails.
+# - Why the tablet is affected: its storybook reader loads fonts from the books it opens.
+# - Closing Day 12's gap ("nothing yet writes it down where a gate can find it"): the plugin's NP-RESP-02.02 step
+#   now looks in the record store for a Human-authored log about the statement, and still returns Needs Review
+#   when there is none. Check against how Privateer steps can read prior logs before this is published.
+# - Numbers: 61 statements waiting (Day 16), 171 red this morning.
+title: "December 17: The Second Read"
+description: "Sixty-one VEX statements are waiting for a second elf to read them, and the first one Oda opens doesn’t hold up."
+summary: "Logs a manual check in the same Evaluation Log format as an automated one: a human author, steps written in plain words, why a reviewer who has judged writes Passed or Failed and not Needs Review, and a recommendation on a failed VEX statement review."
+date: 2026-12-17
+draft: true
+authors: [eddie]
+tags: [gemara]
+image: /images/advent-of-gemara-og-v2.png
+
+story: |
+  Thursday’s number on the whiteboard is 171. The builds for the thirty-eight toys are moving into the pipeline one at a time, and patches have been landing since Tuesday night.
+
+  Most of what’s left isn’t waiting for a patch. It’s waiting for a reader. Sixty-one toys have a VEX statement on file that says the toy isn’t affected, and the team’s own rule is that a second elf reads each one before the gate accepts it.
+
+  That rule is NP-RESP-02.02, and it’s one of only two assessment plans in the policy that say `Manual`. The plugin can’t judge a reason, so its step for that requirement returns `Needs Review` every time. On Sunday, Pell answered that for the bear by pressing Approve on the pipeline run.
+
+  “Sixty-one approvals,” Oda says. “And next year, an approval tells nobody what was read, or by whom, or what they found.”
+
+  You tell her that a manual check is still a check. It gets an Evaluation Log like any other. The only difference is who writes it.
+
+  Oda opens the first statement in the queue. It’s for the story tablet, Pell wrote it last night, and its reason is word for word the one she wrote for the bear: the broken code reads a font format the toy never loads.
+
+  She opens the tablet’s source and reads for twenty minutes. The bear has one built-in font. The tablet has a storybook reader, and the reader loads whatever fonts a storybook brings with it, in exactly that format.
+
+  “Same library, same version,” she says. “Different toy.”
+
+  Pell winces. “Mark it `Needs Review`. I’ll fix the wording.”
+
+  {% include "why-not-needs-review-multiple-choice.yaml" %}
+
+  Oda has been on the other side of this argument. Ten days ago it was her log that said Passed when Pell’s said Failed. She writes the log by hand, and she doesn’t soften it.
+
+  {% include "tablet-review-log-fill-in-the-blank.yaml" %}
+
+  She files it in the record store beside the tablet’s other logs.
+
+  “Does the store take that?” Pell asks. “I didn’t write anything to read a log from an elf.”
+
+  {% include "same-schema-true-false.yaml" %}
+
+  Pell spends the next hour on the plugin instead of the statement. Its step for NP-RESP-02.02 used to return `Needs Review` and stop. Now it first asks the record store whether an elf has logged a read of that statement, and takes the elf’s result if there is one. The tablet’s next run comes back `Failed`, with Oda’s recommendation at the bottom, and no Approve button to press.
+
+  The fix is a patch to the font library. Oda asks the asset inventory which other toys carry it, the way Monday’s drawing promised. There are nine, the bear among them. The bear’s statement still holds, but once the patched library is built in, the bear won’t need a statement at all.
+
+  By the end of the day Oda and Amka have read fourteen of the sixty-one between them. Thirteen held. Each one has a log with an elf’s name on it.
+
+  Amka looks at the two pencilled notes under the framed policy, then at the calendar. “Tomorrow’s Friday. Tomorrow we fix the policy.”

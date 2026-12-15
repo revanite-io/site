@@ -1,0 +1,16 @@
+# Teaches what Needs Review is for: a check that can't judge hands the question to a person (Day 12's plugin
+# step). Once the person has judged, the result is Passed or Failed. Echoes Day 7, where Oda lost the argument
+# about softening a result.
+# Options render in file order, so the answer is not first.
+type: multiple-choice
+question: "Pell asks Oda to log the tablet’s statement as `Needs Review` while he rewrites it. Why does she write `Failed`?"
+options:
+  - text: Because `Needs Review` is a result only software may write
+    hint: Any author may write any of the six results. Ask what this one tells the next reader to do.
+  - text: Because `Needs Review` asks for a person’s judgment, and she has just given it
+    answer: true
+  - text: Because a hand-written log may only say `Passed` or `Failed`
+    hint: A hand-written log uses the same six results as the plugin’s. Which of them describes a reason that was read and didn’t hold?
+  - text: Because `Failed` holds the tablet back and `Needs Review` would let it through
+    hint: Since Sunday the pipeline stops for both. The difference is in what each one says has happened so far.
+correct: The plugin writes `Needs Review` because no function can tell whether a reason is a good one. Oda is the review. She read the reason, checked it against the tablet, and it didn’t hold, so the honest result is `Failed`. If Pell writes a better statement, that statement gets its own read and its own log.

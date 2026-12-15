@@ -1,0 +1,75 @@
+# FIRST DRAFT by Claude (2026-12-15) from `_plan/calendar.md`. The prose is placeholder: plot beats only, to be
+# rewritten in the series voice. `draft: true` until Eddie has been through it.
+#
+# Goal: how to read an Audit Log.
+#
+# Rulings this follows:
+# - The four result types' meanings are the README drafts (Eddie, 2026-12-15).
+# - Day 2's note to self: show the elves an audit in a viewer, not as raw YAML. The sample is rendered as prose
+#   here; the file is `public/advent-of-gemara/audit.yaml` (taken off Day 2).
+# - Santa reads the audit on Wednesday the 23rd (Eddie, 2026-12-15), so Saturday is four days out.
+#
+# Changed with this draft: the sample's one result was typed `Observation`. Under the accepted meanings, "could not
+# be confirmed" is a `Gap`, so `audit.yaml` now says `Gap` (and the rejected file's bad value is `Gaps`; the fix
+# in `scripts/vet-advent.sh` follows). Eddie to confirm.
+#
+# Claude's choices, not ruled. Change freely:
+# - No viewer product is named or shown. If one exists to link, the aside below should become a screenshot or link.
+# - Evaluation versus audit (Day 1) is recalled in one line of prose, not an exercise.
+title: "December 19: Reading an Audit"
+description: "By the fire on Saturday, Sandabütz asks what exactly he will hand Santa, and you show him one that somebody else already finished."
+summary: "Reads a finished Gemara Audit Log: its summary, criteria, results, evidence and recommendations, the four audit result types (Strength, Observation, Finding, Gap), and how a recommendation is marked as a required fix."
+date: 2026-12-19
+draft: true
+authors: [eddie]
+tags: [gemara]
+image: /images/advent-of-gemara-og-v2.png
+
+story: |
+  Saturday means the basin fire, the long table of cookies, and Sandabütz in his chair with his little mug.
+
+  “Four days,” he says. “On Wednesday I walk into Santa’s office. What exactly am I holding?”
+
+  You tell him: an Audit Log. An evaluation answers one question about one toy. An audit is a person’s opinion over many of those answers. He has two thousand evaluations, and no opinion yet.
+
+  You don’t start with his. You open a finished audit of somebody else’s project, in a viewer, because in your first week here you promised yourself that nobody’s first audit would be raw YAML.
+
+  <aside class="elf-note">
+
+  **Audit: strimzi-kafka-operator 1.3.1, against the OSPS Baseline**
+
+  **Summary:** Most maturity level 2 requirements pass. Secret scanning and required status checks could not be confirmed and need follow-up.
+
+  **Criteria:** Open Source Project Security Baseline, 2026-08
+
+  **Result RES-01 (Gap): Secret scanning could not be confirmed**\
+  The evaluator could not observe secret scanning with its token, and the project does not declare it in Security Insights.\
+  *Held to:* OSPS-BR-07.01\
+  *Evidence:* the project’s Evaluation Log, at OSPS-BR-07.01\
+  *Recommendation (required):* Declare secret scanning in the project’s Security Insights file, or give the evaluator a token that can read it.
+
+  </aside>
+
+  Sandabütz reads it the way he reads everything, twice and with suspicion.
+
+  {% include "audit-parts-match-pairs.yaml" %}
+
+  “Gap,” he says, tapping the word. “As opposed to what?”
+
+  {% include "result-types-match-pairs.yaml" %}
+
+  He goes back to the sample and puts a long finger on one line without being asked. “This one. They have to fix this one.”
+
+  You ask him how he knows.
+
+  {% include "required-fix-multiple-choice.yaml" %}
+
+  He’s pleased with himself, and for once doesn’t hide it.
+
+  “So ours has a summary, and Santa reads that. Then results, and I get asked about those.” He counts on his fingers. “How many results?”
+
+  You tell him you don’t know yet. That depends on what the evidence shows, and nobody has laid it out.
+
+  Oda has been listening from across the fire. “Every audit you’ve shown us passes,” she says. “I’d like to see one that doesn’t.”
+
+  You tell her that’s tomorrow.

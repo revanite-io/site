@@ -1,0 +1,15 @@
+# Recalls Day 6's `non-compliance` field and Day 10's line: "A toy that fails this gate stays off the sleigh
+# until it's patched." The four toys still red are answered for by the policy, not by a new decision.
+# Options render in file order, so the answer is not first.
+type: multiple-choice
+question: "Four kinds of toy are still red. Santa asks what happens to them tomorrow. Where was that decided?"
+options:
+  - text: In the audit’s recommendations
+    hint: Those say what should change after the audit. What happens to a toy that fails the gate was written down two weeks ago.
+  - text: In each toy’s Evaluation Log, under `recommendation`
+    hint: That line says how to fix that one toy. It doesn’t say what happens to the toy until it’s fixed.
+  - text: In the policy, under `non-compliance`
+    answer: true
+  - text: Nowhere yet, so it’s Santa’s call tonight
+    hint: He could overrule it, but he doesn’t have to decide it. The team wrote the rule into the same document as the gate.
+correct: "The policy has said it since the first week: a toy that fails the gate stays off the sleigh until it’s patched. Nobody has to make that call on the night before Christmas, because the team made it when there was time to think."

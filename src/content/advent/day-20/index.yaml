@@ -1,0 +1,57 @@
+# FIRST DRAFT by Claude (2026-12-15) from `_plan/calendar.md`. The prose is placeholder: plot beats only, to be
+# rewritten in the series voice. `draft: true` until Eddie has been through it.
+#
+# Goal: the rules an Audit Log must pass, and who owns the audit.
+#
+# Rulings this follows:
+# - The auditor is the reader (Eddie, 2026-12-13).
+# - The puzzle file is `public/advent-of-gemara/rejected-audit.yaml`. Its last recommendation had no `id`, which read
+#   as a fifth fault (calendar); it now has `id: REC-02`.
+#
+# Claude's choices, not ruled. Change freely:
+# - "Why must a result cite declared criteria" is prose, not an exercise.
+# - Sandabütz is accountable for the audit; the SD team is its target.
+# - The link to the raw file is for readers who want to find the faults themselves first.
+title: "December 20: The Rejected Audit"
+description: "Oda doesn’t trust a format she has only seen pass, so you hand her an audit with four things wrong with it."
+summary: "Finds and fixes four schema faults in a rejected Gemara Audit Log (an unknown result type, a non-boolean required flag, a duplicate result id, and a result citing undeclared criteria), then names the audit's owner and stakeholders."
+date: 2026-12-20
+draft: true
+authors: [eddie]
+tags: [gemara]
+image: /images/advent-of-gemara-og-v2.png
+
+story: |
+  Sunday, the fire again. Oda has brought her laptop, which nobody does on a Sunday.
+
+  “Yesterday’s audit passed,” she says. “Everything you show us passes. Last week I pulled my own VEX statement out of the store to watch the plugin fail. I’d like to watch this fail too.”
+
+  You hand her [an audit that was rejected](/advent-of-gemara/rejected-audit.yaml). It’s the same project as yesterday’s, with three results in place of one, and the schema turns it away.
+
+  She reads it line by line, with Sandabütz reading over her shoulder.
+
+  {% include "four-faults-multiple-select.yaml" %}
+
+  “None of those is about whether the auditor was right,” Oda says.
+
+  You agree. A schema can’t tell a good opinion from a bad one. It can tell whether each judgment is one a reader can follow.
+
+  She fixes the file where she sits.
+
+  {% include "fixes-fill-in-the-blank.yaml" %}
+
+  Sandabütz is stuck on the last fault. “Why does it matter what the criteria are called?”
+
+  You tell him a result is a judgment against something. The `criteria` list at the top of an audit says against what. A result that points anywhere else is an opinion measured against a document the audit never said it was using, and nobody reading it could check the work.
+
+  He thinks about that for a while. Then he asks what he came to ask.
+
+  “So who writes ours? Not the team. I can’t hand Santa their own opinion of themselves.”
+
+  All the elves look at you, the way they have since your first day here.
+
+  {% include "audit-owner-fill-in-the-blank.yaml" %}
+
+  “And I answer for it,” Sandabütz says, reading his own name. He doesn’t sound unhappy about it.
+
+  Tomorrow you start collecting.
