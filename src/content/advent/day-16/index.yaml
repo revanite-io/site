@@ -28,7 +28,7 @@ title: "December 16: Where the Records Live"
 description: "Sandabütz asks for one log, nobody can find it, and the team decides where two thousand records should live."
 summary: "Moves Evaluation Logs out of a shared folder into a system of record: why evaluation, enforcement and storage are separate jobs that can each be built or bought, carrying small evidence inline as a payload while large evidence is cited by source and digest, reusing one evidence id when several assessments rest on the same item, and searching every log by requirement and result."
 date: 2026-12-16
-draft: true
+draft: false
 authors: [revanite]
 tags: [gemara]
 image: /images/advent-of-gemara-og-v2.png
