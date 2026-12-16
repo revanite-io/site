@@ -11,13 +11,13 @@
     "test:build": "./test-build.sh"
   },
   "dependencies": {
-    "@astrojs/react": "^7.1.9",
+    "@astrojs/react": "^7.1.10",
     "@astrojs/rss": "^4.0.20",
-    "@astrojs/sitemap": "^3.7.7",
-    "@iconify-json/lucide": "^1.2.164",
+    "@astrojs/sitemap": "^3.7.8",
+    "@iconify-json/lucide": "^1.2.166",
     "@tailwindcss/typography": "^0.5.20",
     "@tailwindcss/vite": "^4.3.5",
-    "astro": "^7.4.14",
+    "astro": "^7.5.1",
     "astro-icon": "^1.2.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
