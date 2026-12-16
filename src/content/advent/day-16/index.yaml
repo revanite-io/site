@@ -23,7 +23,10 @@
 #   a folder can't be asked anything. Pell adds the job once the store exists.
 # - Pell's question about getting records back out in the open format (from the parked prose) is tied to NP-REC-01.02.
 # - Why grc.store isn't the pick: it's the public one; the North Pole's records stay private. Check with Eddie.
-# - The closing count of statements waiting for a second read (Day 17's hook): 61.
+# - The ending (Eddie, 2026-12-16: ship what's unblocked, then turn to what remains). Claude's choices within it:
+#   Sandabütz held cleared toys back until their records could be found; 787 cleared (1,012 - 225); the 225 split
+#   as 126 waiting on a patch + 61 on a second read (= Day 15's 187) + 38 on a bill of materials. Day 17's 171
+#   next morning comes from overnight patches.
 title: "December 16: Where the Records Live"
 description: "Sandabütz asks for one log, nobody can find it, and the team decides where two thousand records should live."
 summary: "Moves Evaluation Logs out of a shared folder into a system of record: why evaluation, enforcement and storage are separate jobs that can each be built or bought, carrying small evidence inline as a payload while large evidence is cited by source and digest, reusing one evidence id when several assessments rest on the same item, and searching every log by requirement and result."
@@ -88,12 +91,26 @@ story: |
 
   Sandabütz grunts, which nobody mistakes for an objection.
 
-  A store that can be searched can also be asked things nobody could ask the folder. Amka asks it the one she cares about: of the toys still red, how many are waiting on nothing but a second elf’s read of a VEX statement?
+  “The bear has sat on that shelf by the door since Sunday,” he says. “I wasn’t sending anything to Distribution while nobody could find its records. Now you can. What else has cleared?”
+
+  Pell asks the store for every toy the gate has cleared. 787 come back, each with its logs a search away.
+
+  Sandabütz picks up the bear on his way out.
+
+  By late afternoon you can hear the conveyors from the SD office, carrying the first crates toward Distribution.
+
+  Amka stands at the whiteboard. Under yesterday’s 225 she writes what is left, one line for each kind of waiting, asking the store for each number. The one she cares about most is the toys that are red only because a VEX statement is waiting for a second elf to read it.
 
   {% include "store-query-multiple-choice.yaml" %}
 
-  Sixty-one.
+  > 126 waiting on a patch\
+  > 38 waiting on a bill of materials\
+  > 61 waiting on a second read
 
-  “Those are already written,” Pell says. “Somebody just has to read them.”
+  She writes Pell’s name beside the patches. Oda’s name is already beside the thirty-eight, from yesterday.
 
-  “Somebody other than whoever wrote them,” Oda says, and looks at him until he looks away.
+  Beside the third line she leaves a space. Each of those sixty-one toys has a VEX statement on file saying it isn’t affected, and the team’s own rule says a second elf reads each one before the toy goes.
+
+  Amka caps the marker and looks at Oda.
+
+  “First thing tomorrow,” Oda says. “And not the ones I wrote.”
