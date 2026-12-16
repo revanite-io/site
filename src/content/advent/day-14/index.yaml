@@ -61,7 +61,7 @@ description: "Santa wakes you early on Monday and takes you to see the toys pili
 summary: "Scales vulnerability checks to thousands of products: an asset inventory kept as a registry of software bills of materials (SBOMs) for every component, how it differs from the Gemara system of record that holds Evaluation Logs, reading each component's finding once, and citing a product's stored scan report as evidence by source and digest."
 date: 2026-12-14
 draft: false
-authors: [eddie]
+authors: [revanite]
 tags: [gemara]
 image: /images/advent-of-gemara-og-v2.png
 

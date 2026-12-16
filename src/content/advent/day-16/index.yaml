@@ -26,7 +26,7 @@ description: "Sandabütz asks for one log, nobody can find it, and the team deci
 summary: "Moves Evaluation Logs out of a shared folder into a system of record: why evaluation, enforcement and storage are separate jobs that can each be built or bought, carrying small evidence inline as a payload while large evidence is cited by source and digest, and reusing one evidence id when several assessments rest on the same item."
 date: 2026-12-16
 draft: true
-authors: [eddie]
+authors: [revanite]
 tags: [gemara]
 image: /images/advent-of-gemara-og-v2.png
 
@@ -35,23 +35,27 @@ story: |
 
   “The bear,” he says. “The first toy you cleared. Show me its log.”
 
-  Pell opens the shared folder. Yesterday’s second sweep left two Evaluation Logs in it for each of 1,012 toys, on top of everything from the week before. He scrolls. He sorts by name, then by date. Sandabütz’s tea goes cold.
+  Pell sighs and opens the shared folder. 
+
+  Yesterday’s second sweep left two Evaluation Logs in it for each of 1,012 toys, on top of everything from the week before. He scrolls. He sorts by name, then by date. Sandabütz’s tea goes cold.
 
   Amka doesn’t wait for him to find it. She reads the team’s own requirement off the framed scroll by the door: NP-REC-01.01, *every record MUST be kept in a searchable store.* The policy even plans a daily check that every record written that day can be found. The pipeline was meant to run it, and never has. There’s nothing to ask a folder.
 
   “We’ve been calling this a record store for two weeks,” Oda says. “It’s a folder.”
 
-  Amka turns the whiteboard around. “Something scans the toys, something stops them, and something keeps the records. We have the first two. Before we pick the third, make sure we all mean the same three jobs.”
+  Amka turns the whiteboard around. “Something scans the toys, something stops them, and something keeps the records. We have the first two, and we have a temporary standin for the third.”
 
   {% include "build-or-buy-sort.yaml" %}
 
-  The scanners and the gate are settled. The record store is the open choice. It has to stay private, be searchable, and read Gemara without a translator.
+  The scanners were settled days ago, and the enforcers are simply the tools that the Elves already had in place. The record store is the open choice. It has to stay private, be searchable, and read Gemara without an extra translator.
 
-  “I could build it,” Pell says. “A bucket, a search index, the Gemara schemas.”
+  “I don't want to build it,” Pell says. “It would be simple enough to turn on, but the number of potential edge cases to account for makes the process unpredictable.”
 
-  “You said that about the asset inventory,” Oda says. “We ran an open source one instead, and it took a morning. Is there one for this?”
+  “We found an open source solution for the SBOMs,” Oda says. “We ran an open source one instead, and it took a morning. Is there one for this?”
 
-  You tell them there isn’t, and why. A bill of materials is an old, settled format, and the open source community keeps registries for it. A system of record for Gemara is a much larger thing to keep running, and the people who maintain Gemara, Privateer and the rest already have their hands full with those. What exists is grc.store, which is free but not open source, and public. For records that have to stay private there is Purser, from Revanite, the company started by Gemara’s creator. Both are run privately, which is what keeps them affordable.
+  You tell them there isn’t, and why. A bill of materials is an old, settled format, and the open source community maintains tools like Dependency-Track and GUAC for it. The Gemara ecosystem is younger, and a comprehensive system of record is a large undertaking to open source.
+
+  What exists is grc.store, which is free and public. For records that have to stay private there is Purser, from Revanite, the company started by the creator of Gemara and Privateer. Both are self-hosted, which is what keeps them affordable.
 
   “If we buy it, can we get every record back out, in the open format?” Pell asks. It’s NP-REC-01.02, the requirement right under the one Amka just read.
 
@@ -61,7 +65,7 @@ story: |
 
   Amka looks at the calendar, then at Pell. “Eight days. We buy it.”
 
-  By lunch the folder is empty and Purser holds every log, with each toy’s scanner reports filed beside them. Pell changes the plugin while the import runs. A report is megabytes long, so the log keeps pointing at it. But some of what the plugin looks at is tiny, like the asset inventory’s answer when it’s asked whether the bear has a bill of materials on file.
+  By lunch the folder full of logs is migrated into Purser, with each toy’s scanner reports filed beside them. Pell changes the plugin while the import runs. A report is megabytes long, so the log keeps pointing at it. But some of what the plugin looks at is tiny, like the asset inventory’s answer when it’s asked whether the bear has a bill of materials on file.
 
   “That doesn’t need a file,” Pell says. “It can ride along.”
 

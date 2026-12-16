@@ -24,7 +24,7 @@ description: "Amka’s pencilled notes finally go into the policy, and the one t
 summary: "Revises a locked Gemara policy and finishes its successor: giving a policy a version so later documents can cite the exact text, naming an executor on each evaluation method, changing a gate from Manual to Automated, and writing a post-release monitoring policy that swaps the Gate for a Remediation and checks delivered products daily."
 date: 2026-12-18
 draft: true
-authors: [eddie]
+authors: [revanite]
 tags: [gemara]
 image: /images/advent-of-gemara-og-v2.png
 

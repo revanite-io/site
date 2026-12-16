@@ -17,7 +17,7 @@ description: "Oda doesn’t trust a format she has only seen pass, so you hand h
 summary: "Finds and fixes four schema faults in a rejected Gemara Audit Log (an unknown result type, a non-boolean required flag, a duplicate result id, and a result citing undeclared criteria), then names the audit's owner and stakeholders."
 date: 2026-12-20
 draft: true
-authors: [eddie]
+authors: [revanite]
 tags: [gemara]
 image: /images/advent-of-gemara-og-v2.png
 

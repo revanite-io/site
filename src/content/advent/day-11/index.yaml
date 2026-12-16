@@ -29,7 +29,7 @@ description: "The SD team finds out what its scanners already do, what they can'
 summary: "Chooses evaluation tooling for automated compliance checks: what vulnerability scanners such as Trivy and Grype report and what they leave out (requirements, and checks on the VEX files they accept), why to keep existing scanners, and what a Privateer plugin does with a Gemara Control Catalog."
 date: 2026-12-11
 draft: false
-authors: [eddie]
+authors: [revanite]
 tags: [gemara]
 image: /images/advent-of-gemara-og-v2.png
 

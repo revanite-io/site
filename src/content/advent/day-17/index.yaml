@@ -27,7 +27,7 @@ description: "Sixty-one VEX statements are waiting for a second elf to read them
 summary: "Logs a manual check in the same Evaluation Log format as an automated one: a human author, steps written in plain words, why a reviewer who has judged writes Passed or Failed and not Needs Review, and a recommendation on a failed VEX statement review."
 date: 2026-12-17
 draft: true
-authors: [eddie]
+authors: [revanite]
 tags: [gemara]
 image: /images/advent-of-gemara-og-v2.png
 

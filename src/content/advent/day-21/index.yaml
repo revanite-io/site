@@ -20,7 +20,7 @@ description: "You start collecting for the audit, and laying it out by toy shows
 summary: "Assembles an audit's inputs: the difference between criteria (the policy and control catalogs a target is held to) and evidence (logs and records that show what happened), citing non-Gemara evidence such as a pipeline run by a declared source and download URL, and when an evidence source can use entry-id."
 date: 2026-12-21
 draft: true
-authors: [eddie]
+authors: [revanite]
 tags: [gemara]
 image: /images/advent-of-gemara-og-v2.png
 

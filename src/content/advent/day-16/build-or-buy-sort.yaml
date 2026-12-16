@@ -1,20 +1,20 @@
 # Gemara keeps evaluation (Layer 5), enforcement (Layer 6) and the records they leave apart, so each job can
 # be built or bought on its own. The story frames the Revanite option for the record store; it is never an answer.
-# Parked since Day 11 (REV-1489), placed here 2026-12-15. Terms unchanged. `correct` no longer says enforcement
+# Parked since Day 11 (REV-1489), placed here 2026-12-15. `correct` no longer says enforcement
 # tools write Enforcement Logs, since Day 13's team keeps the pipeline's run history instead.
-# Three bins and seven terms is over the house limit for sorts (two bins, six terms); Eddie to trim or keep.
+# Three bins and six terms (Eddie, 2026-12-15: keep three bins, trim to two terms each). Purser is left out, since the
+# story hasn't named it yet when the sort appears.
 type: sort
 prompt: Three jobs, and a pile of tools. Which job does each one do?
 bins:
-  Evaluation:
+  Evaluators:
     - Privateer
     - OSV-Scanner
-    - A malware scanner
-  Enforcement:
+  Enforcers:
     - A CI gate
-    - Branch protection
-  Storage:
-    - The record store
+    - A conveyor that diverts unapproved toys
+  Record Stores:
+    - A shared folder
     - An OCI registry with custom middleware
-correct: Evaluation tools check the toy and write Evaluation Logs (Layer 5). Enforcement tools act on those results (Layer 6). Storage keeps the records, so an audit (Layer 7) can find them later. Gemara defines the log formats, not the tools or the store, so the elves can buy one and build another without rewriting the rest.
+correct: Evaluation tools check the toy and write Evaluation Logs (Layer 5). Enforcement tools act on those results (Layer 6). Storage keeps the records in preparation so that an audit or continuous compliance system (Layer 7) can find them later. Gemara defines the log formats, not the tools or the store, so the elves can buy one and build another without rewriting the rest.
 hint: The ones that went back were in the wrong pile. Does the tool look at the toy, stop the toy, or keep the records?

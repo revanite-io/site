@@ -20,8 +20,14 @@
 # writes for an older toy.
 #
 # Claude's choices, not ruled. Change freely:
-# - The build decision: the team runs an existing open source registry and doesn't write one. No product named.
+# - The build decision: the team runs an existing open source registry and doesn't write one.
 #   Oda runs the registry; Pell adds the pipeline step and changes the plugin.
+# - The registry is named (Eddie, 2026-12-15), so Day 16 doesn't name a paid record store beside an unnamed open
+#   source inventory: Oda names Dependency-Track and GUAC, the team runs Dependency-Track now, and GUAC is a
+#   discussion for after Christmas. Trivy writes the bills of materials. Checked against their docs, 2026-12-15:
+#   Dependency-Track takes CycloneDX, its component search lists every project with a given component, and it
+#   installs with docker compose; GUAC reads SPDX and CycloneDX; Trivy writes CycloneDX with `--format cyclonedx`.
+#   Not confirmed, so not claimed: GUAC's OpenSSF stage, and that Dependency-Track's own analysis can be turned off.
 # - Why toys are missing (Eddie, 2026-12-15): SD writes all toy software and workshops only assemble, so the pipeline
 #   writes every toy's bill of materials. Thirty-eight toys' software is still built outside the pipeline (by hand,
 #   or by old jobs nobody moved over), so they never got one. Day 14's Oda warns nobody checked.
@@ -37,7 +43,7 @@ description: "The team builds its asset inventory, checks every toy in one run, 
 summary: "Sweeps every product in the asset inventory and shows that automated checks never cover more than their list of targets: reconciling the asset inventory against assembly orders, logging missing products as failures of the inventory control, and tracing one failed result up through requirement, control, threat and risk to risk appetite."
 date: 2026-12-15
 draft: false
-authors: [eddie]
+authors: [revanite]
 tags: [gemara]
 image: /images/advent-of-gemara-og-v2.png
 
@@ -56,15 +62,23 @@ story: |
 
   "I can build the asset inventory by Thursday," Pell offers, a little too quickly.
 
-  Oda doesn't look up from her laptop. "Or we don't build it. A bill of materials is a standard format. There are open source registries that already store them, and they answer every question we sorted yesterday. We run one of those."
+  Oda doesn't look up from her laptop. "Or we don't build it. A bill of materials is a standard format, and there are open source tools that already store them. Dependency-Track and GUAC can both answer every question we sorted yesterday."
+
+  "Which one?" Amka asks.
+
+  "Dependency-Track, for this year at least. It's one install." Oda finally looks up. "It looks up vulnerabilities too, but we don't need to add another scanner right now. Trivy and Grype do the finding. The inventory only says what exists."
+
+  "And GUAC?"
+
+  "GUAC draws everything as one graph, and it reads more than bills of materials. It deserves a proper look when we have more than nine days."
 
   Pell has the look of an elf who's just had a toy taken away from him, but he doesn't argue.
 
-  "We run one," Amka decides. "Oda, that's yours. Pell, you get the pipeline step and the plugin."
+  "Dependency-Track, then," Amka decides. "Oda, that's yours. Pell, you get the pipeline step and the plugin."
 
-  You brace yourself for a week of delays.
+  In the corner of the whiteboard she writes *GUAC*, and beside it, *after Christmas*.
 
-  It takes one morning.
+  Pell and Oda have everything set up by the end of lunch.
 
   By the time the lunch trays are cleared, Amka has copied her list onto a sheet of paper and pinned it beside the whiteboard. Every box on it is ticked.
 
@@ -78,11 +92,11 @@ story: |
 
   </aside>
 
-  Oda's part started fastest. There was nothing to build, only something to install, and she had an asset inventory running before the breakfast trays were cleared.
+  Oda's part started fastest. There was nothing to build, only something to install, and she had Dependency-Track running as the asset inventory before the breakfast trays were cleared.
 
   It was empty.
 
-  It stayed empty until Pell's pipeline step wrote a bill of materials for everything the pipeline builds, toys and parts alike. Oda loaded every one of them into the asset inventory, and only then ticked her box.
+  It stayed empty until Pell's pipeline step was running. Trivy can write a bill of materials as well as scan one, so Pell's step had it write one for everything the pipeline builds, toys and parts alike. Oda loaded every one of them into the asset inventory, and only then ticked her box.
 
   The pipeline writes the list of targets now, too — one target for each toy in the asset inventory. Only two days ago, Pell was typing that list by hand.
 

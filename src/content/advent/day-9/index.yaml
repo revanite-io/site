@@ -3,7 +3,7 @@ description: "A walk under the stars with Lily, then the SD team scopes its guid
 summary: "Writes Gemara Guidance, Capability and Threat Catalogs scoped to a release deadline, matches each capability to its threats and each threat to the control that answers it, and treats rubber-stamped VEX statements as a threat, answered by applying upstream VEX automatically and requiring a second reviewer on the team's own."
 date: 2026-12-09
 draft: false
-authors: [eddie]
+authors: [revanite]
 tags: [gemara]
 image: /images/advent-of-gemara-og-v2.png
 

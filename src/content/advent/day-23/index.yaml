@@ -21,7 +21,7 @@ description: "Sandabütz carries the audit into Santa’s office, and Santa asks
 summary: "Walks a decision-maker through a Gemara audit from the top down: each question answered by one artifact (Audit Log, Evaluation Log, Policy, Control Catalog, Threat Catalog, Guidance Catalog), how a policy's non-compliance rule answers for products that still fail, and what a favourable audit does and does not claim."
 date: 2026-12-23
 draft: true
-authors: [eddie]
+authors: [revanite]
 tags: [gemara]
 image: /images/advent-of-gemara-og-v2.png
 

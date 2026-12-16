@@ -19,7 +19,7 @@ description: "The sleigh is loaded, the work is done, and Santa has a promise to
 summary: "Recaps the whole Gemara model through one completed program: which artifact did which job (Audit Log, Evaluation Log, Policy, Risk Catalog, Control Catalog, Threat Catalog, Guidance Catalog), and the handover from a pre-release policy to a monitoring policy at the moment of release."
 date: 2026-12-24
 draft: true
-authors: [eddie]
+authors: [revanite]
 tags: [gemara]
 image: /images/advent-of-gemara-og-v2.png
 
