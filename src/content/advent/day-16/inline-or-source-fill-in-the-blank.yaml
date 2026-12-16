@@ -3,8 +3,10 @@
 # stays where it lives and is cited by `source` with a `digest`. An inline payload can't carry a digest
 # (evidence.cue, #_EvidenceStrict, Gemara main 879a71c): it is as trustworthy as the log around it.
 # A payload may still name where it came from with `source.reference-id`, which must be declared.
-# Not vetted with cue yet. Made up, change freely: the payload's fields, the times, the asset inventory's
-# reference id, title and version.
+# Filled in, with the elisions restored, it passes `cue vet -c -d '#EvaluationLog'` against Gemara main (879a71c,
+# 2026-12-15); a digest beside the payload fails, and so does `talking-bear` as the reference-id (not declared).
+# Made up, change freely: the payload's fields, the times, the digest (not Day 14's: this is a new scan), the
+# asset inventory's reference id, title and version.
 type: fill-in-the-blank
 layout: code
 text: |
@@ -38,7 +40,7 @@ text: |
               {source}:
                 reference-id: record-store
                 coordinate: toys/talking-bear/3.2.0/trivy.json
-                {digest}: sha256:b0230dbed0e1bdba275717e49689d011c818ba8081eea1cd9bc843149d913152
+                {digest}: sha256:3032b8afd242c044f67be8c554d3c084f9d9b4122393d5e210df2fb190949a44
     - name: Every toy’s software is recorded
       # ... result, message, control ...
       assessment-logs:

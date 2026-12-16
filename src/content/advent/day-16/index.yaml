@@ -9,8 +9,9 @@
 # - The team buys a Gemara-native record store (Eddie, 2026-12-13), and it is named: Purser by Revanite (Eddie,
 #   2026-12-15). The story gives the reason so it doesn't read as an ad after Day 15 ran an open source asset
 #   inventory: Purser comes from the creator of Gemara; the open source community doesn't maintain a free system
-#   of record, because that codebase is too much to keep up alongside the open source projects it already offers;
-#   the free (not open source) grc.store has the same backing and is also run privately to keep costs down.
+#   of record, because the Gemara ecosystem is young and a full system of record is a large thing to open source;
+#   grc.store is free and public, Purser is for private records, and the story says both are self-hosted, which
+#   keeps them affordable (Eddie's wording, 2026-12-15).
 # - The Revanite option is never a challenge's answer.
 # - The asset inventory and the record store stay two things (Eddie, 2026-12-14).
 # - Source and digest were taught on Day 14. Only inline `payload` and the shared id are new here.
@@ -37,7 +38,7 @@ story: |
 
   “The bear,” he says. “The first toy you cleared. Show me its log.”
 
-  Pell sighs and opens the shared folder. 
+  Pell sighs and opens the shared folder.
 
   Yesterday’s second sweep left two Evaluation Logs in it for each of 1,012 toys, on top of everything from the week before. He scrolls. He sorts by name, then by date. Sandabütz’s tea goes cold.
 
@@ -49,11 +50,11 @@ story: |
 
   {% include "build-or-buy-sort.yaml" %}
 
-  The scanners were settled days ago, and the enforcers are simply the tools that the Elves already had in place. The record store is the open choice. It has to stay private, be searchable, and read Gemara without an extra translator.
+  The scanners were settled days ago, and the enforcers are simply the tools that the elves already had in place. The record store is the open choice. It has to stay private, be searchable, and read Gemara without an extra translator.
 
   “I don't want to build it,” Pell says. “It would be simple enough to turn on, but the number of potential edge cases to account for makes the process unpredictable.”
 
-  “We found an open source solution for the SBOMs,” Oda says. “We ran an open source one instead, and it took a morning. Is there one for this?”
+  “We didn’t build the asset inventory either,” Oda says. “We ran an open source one, and it took a morning. Is there one for this?”
 
   You tell them there isn’t, and why. A bill of materials is an old, settled format, and the open source community maintains tools like Dependency-Track and GUAC for it. The Gemara ecosystem is younger, and a comprehensive system of record is a large undertaking to open source.
 
@@ -67,7 +68,11 @@ story: |
 
   Amka looks at the calendar, then at Pell. “Eight days. We buy it.”
 
-  By lunch the folder full of logs is migrated into Purser, with each toy’s scanner reports filed beside them. Pell changes the plugin while the import runs. A report is megabytes long, so the log keeps pointing at it. But some of what the plugin looks at is tiny, like the asset inventory’s answer when it’s asked whether the bear has a bill of materials on file.
+  Purser is bought and installed before the morning is over.
+
+  Pell starts the import, and it runs until lunch. Every log in the folder moves into Purser, with each toy’s scanner reports filed beside it.
+
+  While the import runs, Pell changes the plugin. A report is megabytes long, so the log keeps pointing at it. But some of what the plugin looks at is tiny, like the asset inventory’s answer when it’s asked whether the bear has a bill of materials on file.
 
   “That doesn’t need a file,” Pell says. “It can ride along.”
 
