@@ -1,0 +1,18 @@
+# Added by Claude (2026-12-15) when Eddie asked for a fourth exercise; the calendar planned three. Not ruled.
+# The day's goal is a searchable store, and nothing else on the day exercises searching. Teaches why a store
+# that reads Gemara can answer a question across every log: each assessment names its requirement and carries one
+# of six results, the same way in every log. A toy waiting only on the second read has `Needs Review` on
+# NP-RESP-02.02 (Day 12's plugin step, Day 13's bear) and nothing Failed. Day 17 opens on the sixty-one.
+# Options render in file order, so the answer is not first.
+type: multiple-choice
+question: "Amka wants the toys that are red only because a VEX statement is waiting for its second read. What does the record store search the logs for?"
+options:
+  - text: The word “VEX” anywhere in a log’s messages
+    hint: Messages are written for elves, and no two are worded alike. A toy whose statement has already been read mentions VEX too. Which part of a log is the same in every log?
+  - text: The exit code of each toy’s pipeline run
+    hint: The exit code is the same for a failure and for an open question, and it isn’t in the log at all. The log says which requirement came up short, and how.
+  - text: The result `Needs Review` on requirement NP-RESP-02.02
+    answer: true
+  - text: A scanner report with a finding in it
+    hint: A report lists what the scanner found. It can’t say whether a statement answers the finding, or whether anyone has read that statement. The plugin’s result says that.
+correct: Every Evaluation Log names the requirement each result is for, and every result is one of the same six words. So a store that reads Gemara can ask one question of two thousand logs. The folder could only be sorted by file name and date.

@@ -144,7 +144,7 @@ source of truth and lists what was made up. Eddie's rulings of 2026-12-15 that c
 
 | Day | Title | Goal | Exercises |
 | --- | --- | --- | --- |
-| 16 (Wed) | Where the Records Live | The records need a real home; the team buys Purser. Inline `payload`, one evidence id per item. | build-or-buy sort, inline or source (code), shared evidence id |
+| 16 (Wed) | Where the Records Live | The records need a real home; the team buys Purser. Inline `payload`, one evidence id per item. | build-or-buy sort, inline or source (code), shared evidence id, what the store searches for |
 | 17 (Thu) | The Second Read | A manual check is logged in the same shape as a machine's. | why not Needs Review, Oda's log (code), same schema true/false |
 | 18 (Fri) | Two Policies | A locked artifact changes by version; the monitoring policy swaps Gate for Remediation. | the revision (code), why a version, monitoring policy (code), January vulnerability |
 | 19 (Sat) | Reading an Audit | How to read an Audit Log. | five parts, four result types, what marks a fix required |
