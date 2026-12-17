@@ -18,7 +18,7 @@ story: |
 
   {% include "weighing-risk-fill-in-the-blank.yaml" %}
   
-  You mentioned that a policy document should link to the risks it’s designed to mitigate… and that idea is welcomed like a cool breeze on a winter night.
+  You mention that a policy document should link to the risks it’s designed to mitigate… and that idea is welcomed like a cool breeze on a winter night.
 
   "None of us understand why this part matters," Amka complains.
   
@@ -60,10 +60,10 @@ story: |
   
   {% include "policy-risk-fill-in-the-blank.yaml" %}
 
-  “That looks fine, but it’s not moving us forward." Amka's bubbly voice felt out of place with her critical comment. "Let's regroup tomorrow, and could you please bring something that helps us start closing some loops here?”
+  “That looks fine, but it’s not moving us forward." Amka's bubbly voice feels out of place with her critical comment. "Let's regroup tomorrow, and could you please bring something that helps us start closing some loops here?”
 
   Contrary to Amka’s intuition, this _has_ moved you forward. You could have easily spent days exploring a wider variety of controls and then setting up CI checks and gates around them all. But now you realize that would introduce critical risk to the project's timelines.
 
-  On your walk back to the cabin, you see the sleigh pulled by flying reindeer as it descends from a jetstream high above the Arctic. Behind it was something that looked like a large shipping container.
+  On your walk back to the cabin, you see the sleigh pulled by flying reindeer as it descends from a jetstream high above the Arctic. Behind it is something that looks like a large shipping container.
 
-  It rapidly descended out of sight, going below the ice as you stepped into the empty Christmas-themed lodge.
+  It rapidly descends out of sight, going below the ice as you step into the empty Christmas-themed lodge.
