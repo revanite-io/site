@@ -25,8 +25,8 @@
 # - Why grc.store isn't the pick: it's the public one; the North Pole's records stay private. Check with Eddie.
 # - The ending (Eddie, 2026-12-16: ship what's unblocked, then turn to what remains). Claude's choices within it:
 #   Sandabütz held cleared toys back until their records could be found; 787 cleared (1,012 - 225); the 225 split
-#   as 126 waiting on a patch + 61 on a second read (= Day 15's 187) + 38 on a bill of materials. Day 17's 171
-#   next morning comes from overnight patches.
+#   as 126 waiting on a patch + 61 on a second read (= Day 15's 187) + 38 on a bill of materials. Day 17 opens
+#   with one overnight patch (126 to 125).
 title: "December 16: Where the Records Live"
 description: "Sandabütz asks for one log, nobody can find it, and the team decides where two thousand records should live."
 summary: "Moves Evaluation Logs out of a shared folder into a system of record: why evaluation, enforcement and storage are separate jobs that can each be built or bought, carrying small evidence inline as a payload while large evidence is cited by source and digest, reusing one evidence id when several assessments rest on the same item, and searching every log by requirement and result."
