@@ -81,7 +81,7 @@ story: |
 
   Inside, you’re greeted by five other elves.
 
-  Sandabütz leads the conversation and after a bit of no-nonsense introductions, he pulls out a handwritten document with large letters forming a title at the top.
+  Sandabütz leads the conversation and after a no-nonsense preamble, he pulls out a handwritten document with large letters forming a title at the top.
 
   <aside class="elf-note">
 
@@ -99,7 +99,7 @@ story: |
 
   {% include "policy-good-and-bad-sort.yaml" %}
 
-  The elves circle together, whispering conspiratorily while passing the policy note among themselves. Finally, Sandabütz turns back to you.
+  The elves circle together, whispering conspiratorially while passing the policy note among themselves. Finally, Sandabütz turns back to you.
 
   “Adding requirements for how scan results are kept, that is a trivial matter. But how are we supposed to apply these other suggestions?”
 
