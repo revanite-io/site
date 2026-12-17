@@ -19,7 +19,7 @@ Truthfully, *licensing* is the largest expense to Santa’s Workshop. It’s bee
 
 Now, things are different from the way they used to be. Every time a kid somewhere in the world asks for a brand-name toy, Santa’s elves scramble to secure a licensing agreement to allow magical production of the items. And sometimes a deal can’t be reached, which means that the elves have to do their most dreaded task… negotiate with suppliers.
 
-For the first six months every year, the elf Sandabütz goes through the annual slog of conversations, paperwork, and planning to make sure that the workshop has everything it needs for both the magical and physical production lines. Then for another five months he works to coordinate team leads across the workshop to keep things moving toward Christmas day.
+For the first six months every year, the elf Sandabütz goes through the annual slog of conversations, paperwork, and planning to make sure that the workshop has everything it needs for both the magical and physical production lines. Then for another five months he works to coordinate team leads across the workshop to keep things moving toward Christmas Day.
 
 But in the last week of November 2026, Santa pulled his Christmas Operations Officer into an impromptu conversation on the balcony overlooking Workshop #1.
 
@@ -27,7 +27,7 @@ But in the last week of November 2026, Santa pulled his Christmas Operations Off
 
 Sandabütz racked his brain to imagine what Santa could be referencing. Did an elf hide a failure on one of the production lines? Did the reindeer fail to collect a shipment of letters from children? Was there a problem at one of their suppliers?
 
-“For decades now, we’ve relied on airspace approvals for our deliveries on Christmas day,” Santa began. “If we don’t remain in good graces with the big governments, we can’t fulfill our mission.”
+“For decades now, we’ve relied on airspace approvals for our deliveries on Christmas Day,” Santa began. “If we don’t remain in good graces with the big governments, we can’t fulfill our mission.”
 
 Sandabütz nodded, but still didn’t understand what Santa was going on about. It was clear on his face, and Santa noticed.
 
@@ -61,7 +61,7 @@ Santa nodded, “Yes, that’s a start. But perhaps it’s time I introduce you 
 
 “That’s why you’re going to build a comprehensive automated governance program.”
 
-Sandabütz couldn’t restrain his smirk. Santa sounded funny when he used industry jargon and buzz words. That smirk backfired.
+Sandabütz couldn’t restrain his smirk. Santa sounded funny when he used industry jargon and buzzwords. That smirk backfired.
 
 “It is possible, and you’ll have it done before Christmas. I want a database of reports showing that you audited every toy we built before it gets on my sleigh, and I want to know that we have a comprehensive system to automate continuous evaluations and alerts for the next ten years.”
 
