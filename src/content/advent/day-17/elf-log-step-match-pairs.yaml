@@ -1,0 +1,14 @@
+# The plugin's NP-RESP-02.02 step after Pell's loader change: it takes an elf's log if one is filed for the toy and
+# its digest still matches the statement on file, and returns Needs Review otherwise. Rests on Pell's own loader
+# (Day 12), not on any built-in Privateer or Purser feature; still unverified against how Privateer steps read
+# prior logs. Pairs are from the "Day 17 final text" document (REV-1517); results are the left labels so one can
+# take more than one toy. The correct and hint lines were written by Claude for the build, change freely.
+type: match-pairs
+prompt: The plugin’s step for NP-RESP-02.02 now looks for an elf’s log before it answers. Match each toy to the result that the step returns. A result can be used more than once.
+pairs:
+  - [Passed, "Karaoke penguin. Oda’s log says Passed, and the statement hasn’t changed since she read it."]
+  - [Failed, "Story tablet. Oda’s log says Failed."]
+  - [Needs Review, "Toy cash register. Nobody has filed a log for it yet."]
+  - [Needs Review, "Talking clock. Lily’s log says Passed, but somebody fixed a typo in the statement afterwards, so its digest no longer matches."]
+correct: The step returns what the elf decided, but only for the statement the elf actually read. With no log, or a log for a statement that has changed since, it still says Needs Review.
+hint: Not all of those are right. Does an elf’s log exist for that toy, and is it still about the same bytes?

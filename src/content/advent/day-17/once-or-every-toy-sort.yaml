@@ -1,0 +1,16 @@
+# The VEX statements are per toy, but most of the reading is per component (Day 14: "whether the tablet is affected
+# is still the tablet's question"). Bins and terms are from the "Day 17 final text" document (REV-1517); the
+# correct and hint lines were written by Claude for the build, change freely.
+type: sort
+prompt: Oda has forty-two statements and nine components. Some of her questions get the same answer for every toy that carries a component. Others have to be asked again for each toy. Put each question where it belongs.
+bins:
+  "Once per component":
+    - "Which versions of the library have the vulnerability?"
+    - "Which font format does the broken code read?"
+    - "What does the broken code do when it’s handed a bad font?"
+  "Again for every toy":
+    - "Which version of the library is in this toy?"
+    - "Which fonts ship inside this toy?"
+    - "Can anything outside this toy hand it a font?"
+correct: What the broken code does is the same in every toy that carries it, so Oda reads that once. Whether a toy can ever reach the broken code depends on the toy, so each statement still gets its own answer.
+hint: The ones that went back were in the wrong place. Is the question about the library itself, or about one toy that has it inside?

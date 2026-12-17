@@ -1,71 +1,170 @@
-# FIRST DRAFT by Claude (2026-12-15). The prose is placeholder: plot beats only, to be rewritten in the series
-# voice. `draft: true` until Eddie has been through it.
+# Story and exercises from the Linear document "Day 17 final text" (REV-1517, rewritten 2026-12-17), released on
+# Eddie's instruction of 2026-12-17.
 #
 # Goal: a manual check is logged in the same shape as a machine's. The policy's one Manual plan that touches toys
 # (NP-RESP-02.02, a second elf reads each VEX statement's reason) finally leaves a record a gate can read.
 #
-# Rulings this follows:
-# - Eddie, 2026-12-15: this day is the VEX second read, not the weekly review of hours. The hour-a-day limit is
-#   worn out (2026-12-14) and isn't mentioned. Day 22's Finding moves to the thirty-eight toys of Day 15.
-# - Scans are per toy, and so are VEX statements: Day 14's Oda, "whether the tablet is affected is still the
-#   tablet's question. My statement is about the bear."
-# - No new toy or mishap: the story tablet has been in the story since Day 13, and Day 14 said it carries the
-#   bear's font library at the same version.
+# Numbers (from the document): 61 statements as 19 Oda wrote (Lily reads them) and 42 in nine piles, 27 of them the
+# font library. 60 hold up and the tablet's doesn't. Patches go 126, 125, 126. 787 + 60 second reads + Pell's one
+# patch = 848 cleared, and 1,012 - 848 = 164 red (down from Day 16's 225).
 #
-# Loose thread: Day 12 ends with Amka pocketing Pell's sheet of hours "for the weekly review". With this day
-# changed, nothing pays that off. One line here could (Amka does the review off the page), if Eddie wants it.
-#
-# Claude's choices, not ruled. Change freely:
-# - Pell wrote the tablet's statement by copying the bear's reason; Oda is the second reader and it fails.
-# - Why the tablet is affected: its storybook reader loads fonts from the books it opens.
-# - Closing Day 12's gap ("nothing yet writes it down where a gate can find it"): the plugin's NP-RESP-02.02 step
-#   now looks in the record store for a Human-authored log about the statement, and still returns Needs Review
-#   when there is none. Check against how Privateer steps can read prior logs before this is published.
-# - Numbers: 61 statements waiting (Day 16), 171 red this morning.
+# Still unverified: the plugin reading an elf's log out of the record store. The text rests only on Pell's own
+# loader, which Day 12 says he wrote, and claims no built-in Privateer or Purser feature.
+# Knock-on for later drafts: Day 21's sort calls this "Oda's hand-written log", and it is now written by the form.
 title: "December 17: The Second Read"
-description: "Sixty-one VEX statements are waiting for a second elf to read them, and the first one Oda opens doesn’t hold up."
-summary: "Logs a manual check in the same Evaluation Log format as an automated one: a human author, steps written in plain words, why a reviewer who has judged writes Passed or Failed and not Needs Review, and a recommendation on a failed VEX statement review."
+description: "Oda starts on the sixty-one VEX statements that nobody has read twice, and finds one that was borrowed from a bear."
+summary: "Logs a manual check in the same Evaluation Log format as an automated one: which questions about a vulnerability are answered once per component and which again for every toy, an author type of Human even when software types the log, a recommendation on a failed VEX statement review, a digest that ties the review to the exact statement read, and a plugin step that returns the elf's result when one is filed."
 date: 2026-12-17
-draft: true
+draft: false
 authors: [revanite]
 tags: [gemara]
 image: /images/advent-of-gemara-og-v2.png
 
 story: |
-  Thursday’s number on the whiteboard is 171. The builds for the thirty-eight toys are moving into the pipeline one at a time, and patches have been landing since Tuesday night.
+  Thursday’s breakfast is waiting outside your door, same as ever. Spiced tea, sugar-dusted cookies, and a growing suspicion that you’ll never be satisfied by a normal breakfast again.
 
-  Most of what’s left isn’t waiting for a patch. It’s waiting for a reader. Sixty-one toys have a VEX statement on file that says the toy isn’t affected, and the team’s own rule is that a second elf reads each one before the gate accepts it.
+  You carry the cocoa out to the porch and settle into your rocking chair. It became *your* rocking chair sometime last week, and nobody has objected. The sleigh bells are ringing somewhere off in the dark, and the Milky Way is exactly where you left it.
 
-  That rule is NP-RESP-02.02, and it’s one of only two assessment plans in the policy that say `Manual`. The plugin can’t judge a reason, so its step for that requirement returns `Needs Review` every time. On Sunday, Pell answered that for the bear by pressing Approve on the pipeline run.
+  Yesterday ended with sixty-one toys waiting on an elf to read something. So you flip back through your notes to find out what Gemara has to say about elves who read things.
 
-  “Sixty-one approvals,” Oda says. “And next year, an approval tells nobody what was read, or by whom, or what they found.”
+  *Evaluation Logs don’t care who the evaluator is. A scanner, a plugin, a person with a clipboard. Same fields for all of them.*
 
-  You tell her that a manual check is still a check. It gets an Evaluation Log like any other. The only difference is who writes it.
+  *The only place a reader finds out who did the work is the metadata. The author has a type: Human, Group, Software or Software Assisted.*
 
-  Oda opens the first statement in the queue. It’s for the story tablet, Pell wrote it last night, and its reason is word for word the one she wrote for the bear: the broken code reads a font format the toy never loads.
+  It’s old news, but you have a feeling that it’s about to be useful.
 
-  She opens the tablet’s source and reads for twenty minutes. The bear has one built-in font. The tablet has a storybook reader, and the reader loads whatever fonts a storybook brings with it, in exactly that format.
+  Before the cocoa has a chance to go cold, Lily appears at the bottom of the porch steps and gives you her little wave.
 
-  “Same library, same version,” she says. “Different toy.”
+  Down in the SD building, Oda has taken over the floor. Not a desk… the floor. She sits cross-legged in the middle of the wide room with sixty-one printed VEX statements fanned out around her in piles, like a card game that only she knows the rules to.
 
-  Pell winces. “Mark it `Needs Review`. I’ll fix the wording.”
+  Over at the desks, Pell is wearing a pair of headphones that were clearly not made with elf heads in mind. His patches are down from 126 to 125, and he looks like he intends to tell somebody about it.
 
-  {% include "why-not-needs-review-multiple-choice.yaml" %}
+  “I’m not reading sixty-one of anything,” Oda says, without looking up to see who walked in. “Most of these are the same sentence with a different toy at the top. So they’re sorted by component. Nine piles.”
 
-  Oda has been on the other side of this argument. Ten days ago it was her log that said Passed when Pell’s said Failed. She writes the log by hand, and she doesn’t soften it.
+  She slides a tenth pile away from her with one long finger. “And those nineteen are mine. Somebody else reads them.”
 
-  {% include "tablet-review-log-fill-in-the-blank.yaml" %}
+  Lily, who has spoken exactly once in all of these sessions, picks up the pile without a word and carries it off to her desk.
 
-  She files it in the record store beside the tablet’s other logs.
+  That leaves forty-two statements and one elf. At the quarter of an hour that Pell spent reading the bear’s, she would still be on this floor at midnight.
 
-  “Does the store take that?” Pell asks. “I didn’t write anything to read a log from an elf.”
+  “Every statement is about one toy,” you say. “But most of the reading is about the component. So what do you read once… and what do you have to ask again for every toy?”
 
-  {% include "same-schema-true-false.yaml" %}
+  {% include "once-or-every-toy-sort.yaml" %}
 
-  Pell spends the next hour on the plugin instead of the statement. Its step for NP-RESP-02.02 used to return `Needs Review` and stop. Now it first asks the record store whether an elf has logged a read of that statement, and takes the elf’s result if there is one. The tablet’s next run comes back `Failed`, with Oda’s recommendation at the bottom, and no Approve button to press.
+  Oda starts with the tallest pile. It’s the font library, which turns out to live inside twenty-seven different toys with screens.
 
-  The fix is a patch to the font library. Oda asks the asset inventory which other toys carry it, the way Monday’s drawing promised. There are nine, the bear among them. The bear’s statement still holds, but once the patched library is built in, the bear won’t need a statement at all.
+  She already knows this one better than anyone in the building. The reason on every page is the one she wrote for the talking bear, copied out word for word by other elves, with a different toy’s name at the top. A talking clock. A karaoke penguin. A toy cash register with a little green display.
 
-  By the end of the day Oda and Amka have read fourteen of the sixty-one between them. Thirteen held. Each one has a log with an elf’s name on it.
+  For each one she asks the asset inventory which fonts ship inside the toy. Then she asks herself whether anything outside the toy could ever hand it another one. A clock shows the time, and a cash register shows a price. One built-in font, in the safe format, and nothing else can reach the library. She initials the page and moves on. The pile shrinks faster than you can finish your second cocoa.
 
-  Amka looks at the two pencilled notes under the framed policy, then at the calendar. “Tomorrow’s Friday. Tomorrow we fix the policy.”
+  Then she picks up the next page, and stops.
+
+  <aside class="elf-note">
+
+  **VEX statement: Story Tablet 2.0.1**
+
+  **Vulnerability:** the one in the font library\
+  **Status:** Not affected\
+  **Why:** The broken code reads a font format the tablet’s screen never loads. The tablet carries a single built-in font, in another format.
+
+  Written by Pell. Checked by: ________
+
+  </aside>
+
+  “Pell.”
+
+  Nothing. The headphones are doing their job.
+
+  “*Pell.*”
+
+  He pulls one side away from an ear that it was never going to fit over anyhow.
+
+  “What does the story tablet do?” Oda asks.
+
+  “It shows storybooks.”
+
+  “And where do the storybooks come from?”
+
+  Pell opens his mouth to answer… and you watch the problem arrive on his face a full second before any words do.
+
+  “We license them,” he says slowly. “From human publishers. Hundreds of them. They come in by the container.”
+
+  You think back to your first Friday here, and the shipping container you watched sink below the ice behind a team of reindeer. Storybooks. And every one of those books brings its own fonts along with it, in whatever format its publisher happened to like that year.
+
+  “The tablet has one built-in font,” Pell says weakly. “That part is true.”
+
+  “And the reader loads whatever the book hands it,” Oda says. “We don’t pick those fonts. Some publisher in Leipzig picks them. The broken code is in the tablet, and a book can reach it.”
+
+  “It’s the same library. Same version.”
+
+  “Same library,” Oda agrees. “Different toy.”
+
+  She turns to her laptop to make it official, and that’s when the trouble starts. On Sunday, Pell answered the bear’s question by approving a red run. Oda finds the same button on the tablet’s run and frowns at it.
+
+  “There’s no button for *no*.”
+
+  She could simply leave the run red, of course. But a red run that somebody read and turned down would look exactly like the red runs that are still sitting on the floor waiting for her. And even an approval was never much of a record. It says who clicked, and when. It doesn’t say what they read, or why.
+
+  You tell her that she just ran an evaluation. It had a target, a requirement, steps, a start and an end, and a result. Those are the same things the plugin writes down every time it checks a toy. The only difference between Oda and the plugin is that the plugin needs a server… and Oda apparently doesn’t even need a chair.
+
+  “So I write a log,” Oda says. “Line by line, like the bear’s. For every one of these that I turn down.” She looks at the pages still fanned out around her. “Wonderful.”
+
+  Pell has already taken off his headphones.
+
+  “No, you don’t,” he says. It’s the fastest you’ve seen him move all week, and you suspect that guilt has something to do with it. “You tell it no, and you tell it why. It writes the rest.”
+
+  It takes him most of an hour. When he’s done, the tablet’s run has a second button beside Approve, and the button opens a form with exactly two boxes: which statement, and what’s wrong with it. A small piece of middleware behind the form fills in everything else. The target and the requirement come from the run. The start is when Oda opened the statement, and the end is when she pressed the button. The evidence is the statement itself, with a digest of the exact file she read.
+
+  “And who’s the author?” Oda asks, suspicious.
+
+  “You are,” Pell says. “It only writes down what you decided.”
+
+  You think back to the third of December, and the argument that the elves lost over the word *Human*. Your assistant typed out their policy that day, and the policy was still theirs. Oda looks at Pell’s form, and the empty box waiting for her reason. A machine will type every line of this log. But the only part of it worth reading has to come out of her head.
+
+  “Fine,” she says. “Human.”
+
+  She types her reason into the box. *The storybook reader loads fonts from the books, and the books come from human publishers. The tablet can’t promise that it never reads the broken format.* She presses the button.
+
+  Then she does what Oda does, and reads every line that the machine wrote under her name.
+
+  {% include "second-read-log-fill-in-the-blank.yaml" %}
+
+  The log lands in the record store. The tablet’s run stays red… but now it carries a reason that anyone can read, and a recommendation for whoever picks it up next.
+
+  Then Pell turns to the plugin.
+
+  Until today, its step for NP-RESP-02.02 returned `Needs Review` every single time, and waited for somebody to click. Now Pell’s loader asks the record store one more question up front: has an elf filed a log for this toy, against this requirement? If one has, the step returns whatever the elf decided, and the plugin’s own log cites the elf’s log as evidence.
+
+  “Then Approve goes through the form too,” Oda says. “Yes or no, and why. Otherwise every yes is a click and every no is a log, and nobody can lay them side by side.”
+
+  Pell sighs, and adds it.
+
+  “And it has to be the same statement,” she continues from the floor. “If somebody edits it after I’ve read it, my read doesn’t count anymore.”
+
+  “That’s what the digest is for,” Pell grumbles. “The step compares it with the statement on file. I’m already ahead of you.”
+
+  “Then show me,” Oda says, and holds up four pages from four different piles.
+
+  {% include "elf-log-step-match-pairs.yaml" %}
+
+  Oda hands the four pages back to their piles without a word. Pell has learned by now what that means.
+
+  Lily finishes the nineteen that Oda wrote, and every one of them holds up. She reports this in a voice so small that Amka has to ask her to repeat it.
+
+  Oda finishes her forty-two shortly after the lunch trays are cleared. Forty-one hold up.
+
+  Sixty runs go green across the afternoon, and every one of them goes through Pell’s form. Pell asks the store how many toys the gate has cleared, and it answers 848. Amka rubs out yesterday’s numbers on the whiteboard and writes the new ones in their place.
+
+  126 waiting on a patch\
+  38 waiting on a bill of materials\
+  0 waiting on a second read
+
+  Pell stares at the 126 as if it has personally insulted him. He had it down to 125 before breakfast… and now, by his own hand, it’s right back where it started. The story tablet sits at the top of his pile.
+
+  Amka isn’t looking at the whiteboard anymore, though. She has wandered over to the framed scrolls beside the door, with her pencil behind one ear.
+
+  “This policy describes a team that doesn’t work here anymore,” she says. “It says one scanner. We run two. It says an elf checks the gate at the Distribution desk, and nobody has stood at that desk since Sunday. And there is nothing on this wall about an elf writing a log.”
+
+  “It’s locked,” Pell reminds her. “You capped the pen and everything.”
+
+  “Then tomorrow,” Amka says, turning to stare straight at you, “somebody is going to tell me how a locked thing changes.”

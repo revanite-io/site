@@ -1,0 +1,68 @@
+# Oda's log for the story tablet, written by Pell's middleware from her decision and reason. Teaches that a manual
+# check is logged in the same shape as an automated one: the author type is the only line that says an elf read it,
+# and a failed review carries a `recommendation`. Text, word bank and answers are from the "Day 17 final text"
+# document (REV-1517), laid out with Day 14's elisions; the decoy hints, correct and hint lines were written by
+# Claude for the build, change freely.
+# The complete log (elisions restored as in the document's "Final notes") passes
+# `cue vet -c -d '#EvaluationLog' github.com/gemaraproj/gemara@latest` (2026-12-17). Not in a `vet=` block.
+# Invented, to confirm: the log id, the tablet's version 2.0.1, the coordinate, the timestamps, and the digest
+# (a placeholder, not a real file's hash). The evidence type is the OpenVEX context URI.
+# Judgement call from the document: logged as Failed against NP-RESP-02.02 (the reason is untrue of the tablet);
+# it could be argued to fail NP-RESP-02.03 instead.
+type: fill-in-the-blank
+layout: code
+text: |
+  metadata:
+    id: story-tablet_second-read
+    type: EvaluationLog
+    # ... gemara-version, description ...
+    author:
+      id: oda
+      name: Oda
+      type: {Human}
+    mapping-references:
+      - id: sd-process-controls
+        title: SD Process Control Catalog
+        version: 1.0.0
+      - id: record-store
+        title: SD Record Store
+        version: 0.1.0
+  target:
+    id: {story-tablet}
+    name: Story Tablet
+    type: Software
+    version: 2.0.1
+  result: Failed
+  evaluations:
+    - name: VEX statements are checked
+      # ... result, message, control ...
+      assessment-logs:
+        - requirement:
+            reference-id: sd-process-controls
+            entry-id: {NP-RESP-02.02}
+          result: {Failed}
+          message: The storybook reader loads fonts from the books, and the books come from human publishers. The tablet can't promise that it never reads the broken format.
+          # ... description, applicability ...
+          steps:
+            - Read the reason on the VEX statement
+            - Check the reason against what the toy loads
+          start: 2026-12-17T11:52:10Z
+          end: 2026-12-17T11:57:44Z
+          {recommendation}: Patch the font library, or stop the reader loading fonts from the books and write a new statement. This statement can't be used.
+          evidence:
+            - id: vex-statement
+              type: https://openvex.dev/ns/v0.2.0
+              collected-at: 2026-12-17T11:52:10Z
+              source:
+                reference-id: record-store
+                coordinate: toys/story-tablet/2.0.1/vex.json
+                {digest}: sha256:7d75f90180869cbe9858bb8a25da0d7ff8d7d0f923dd3c41d5314e77b81bb734
+decoys:
+  Needs Review: That’s what the plugin says when it can’t judge. Oda read the statement and judged it, so the log says what she found.
+  NP-VULN-01.02: That requirement is about what happens to a finding. The second read of a VEX statement’s reason is a different requirement.
+  payload: A payload carries the evidence inside the log. This statement stays in the record store, and the log fingerprints the exact file Oda read.
+  Software: The middleware typed the log, but it only wrote down what Oda decided. The author is whoever made the decision.
+  Software Assisted: That’s for work a person and a tool do together. The form only records Oda’s decision; it doesn’t help her make it.
+  talking-bear: The bear’s statement still holds. This log is about the toy whose statement didn’t.
+correct: It’s the same shape as any log the plugin writes. The author type says an elf did the reading, the result says what she found, and the recommendation tells whoever picks it up next what to do. The digest pins the log to the exact statement she read.
+hint: Some words are in the wrong blanks. Who decided the result? Which toy, which requirement, and what did she find? One field tells the next elf what to do, and the long `sha256` value is a fingerprint of the file.
