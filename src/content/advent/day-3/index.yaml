@@ -51,7 +51,7 @@ story: |
 
   {% include "policy-fill-in-the-blank.yaml" %}
 
-  “Hey!” One of the elves exclaims, then quickly goes quiet. He whispers something into Amka’s ear.
+  “Hey!” one of the elves exclaims, then quickly goes quiet. He whispers something into Amka’s ear.
 
   Amka looks at the tablet screen closely, then turns to you. “This needs to be corrected. It says that the SD team is human.”
 
@@ -63,7 +63,7 @@ story: |
 
   {% include "author-type-assignment-multiple-choice.yaml" %}
 
-  “This doesn’t seem like it helps anyone.”
+  “This doesn’t seem like it helps anyone,” Amka says.
 
   {% include "metadata-pros-cons-sort.yaml" %}
 
