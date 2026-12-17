@@ -61,7 +61,7 @@ story: |
 
   You tell them there isn’t, and why. A bill of materials is an old, settled format, and the open source community maintains tools like Dependency-Track and GUAC for it. The Gemara ecosystem is younger, and a comprehensive system of record is a large undertaking to open source.
 
-  What exists is grc.store, which is free and public. For records that have to stay private there is Purser, from Revanite, the company started by the creator of Gemara and Privateer. Both are self-hosted, which is what keeps them affordable.
+  What exists is grc.store, which is free and public. For records that have to stay private there is Purser, from Revanite, the company started by the creator of Gemara and Privateer.
 
   “If we buy it, can we get every record back out, in the open format?” Pell asks. It’s NP-REC-01.02, the requirement right under the one Amka just read.
 
