@@ -89,7 +89,7 @@ story: |
 
   Sandabütz runs a finger down the page and stops at NP-VULN-01.01. "Passed. And right underneath, a finding in the font library. Which is it?"
 
-  You explain that both are true. Since Thursday's split, NP-VULN-01.01 only asks whether every component was looked up, and both scanners looked up all 12. What happens to the finding is NP-VULN-01.02's question, and that one passed too, because Oda's VEX statement answers it.
+  You explain that both are true. Since Thursday's split, NP-VULN-01.01 only asks whether every component was looked up, and both scanners looked up all twelve of the bear's components. What happens to the finding is NP-VULN-01.02's question, and that one passed too, because Oda's VEX statement answers it.
 
   "So everything on this page is Passed," Oda says. "I don't trust a check I've only seen pass."
 
