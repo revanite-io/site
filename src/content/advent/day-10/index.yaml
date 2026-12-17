@@ -22,7 +22,7 @@ story: |
 
   Since yesterday they have a Guidance Catalog, a Capability Catalog and a Threat Catalog, and a Control Catalog for their own processes is half written. Amka wants all of it locked in with the policy before lunch.
 
-  "And the policy still names the maturity model as our guidance," she says. "We put that down yesterday. Controls first, then the policy."
+  "And the policy still names the maturity model as our guidance," she says. "We set that aside yesterday. Controls first, then the policy."
 
   After a few minutes, they put on the finishing touches and print out a pretty version of the control catalog. A few spots are still blank, where the elves haven't stopped arguing.
 
@@ -203,7 +203,7 @@ story: |
 
   Pell pulls Tuesday's Control Catalog from the pile and reads NP-VULN-01.01 aloud.
 
-  He gets to the second MUST and crinkles his entire face, "This requirement has a funny smell to it."
+  He gets to the second MUST and crinkles his entire face. "This requirement has a funny smell to it."
 
   {% include "requirement-idioms-sort.yaml" %}
 
