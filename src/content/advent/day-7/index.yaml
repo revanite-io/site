@@ -26,7 +26,7 @@ story: |
   
   Nothing is automated yet, on purpose. The team wants to do every check by hand to understand it before anyone automates it. That's the deal they made with Sandabütz on Saturday: start by hand, automate later. Each of them looks up the toy's components in a vulnerability database, then fills in a Gemara Evaluation Log, line by line.
 
-  The policy still says the scan must be automated, but they aren't taking any risks by delegating it to a third party scanner right out of the gate.
+  The policy still says the scan must be automated, but they aren't about to risk handing it to a third-party scanner on the first day.
 
   Once the morning’s setup was done, Pell started on the talking bear at 10:34, with its software bill of materials printed out on the table in front of him. On his screen, he clicked through a vulnerability database, filling in his log on a piece of paper with narrow-ruled lines.
 
