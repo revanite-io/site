@@ -74,7 +74,7 @@ story: |
 
   {% else %}
 
-  As awkwrard as he is, you understand what he wants from you. You step out through the open door and walk alongside him down the steps.
+  As awkward as he is, you understand what he wants from you. You step out through the open door and walk alongside him down the steps.
 
   {% endif %}
 
@@ -86,13 +86,13 @@ story: |
 
   {% if ask-amka-choice %}
 
-  You step oveer to Amka's desk and lower your voice, "What's his deal?"
+  You step over to Amka's desk and lower your voice, "What's his deal?"
 
   She follows your gaze to Tov.
 
   "He was born at a strange time," Amka says while gazing toward Tov's back.
 
-  "Sandabutz and Lilly are old. Really old," Amka turns her gaze back to you while keeping her voice low. "They were here for the dark year. The rest of us just heard about it. But that also means they were around before the PDS was built."
+  "Sandabutz and Lily are old. Really old," Amka turns her gaze back to you while keeping her voice low. "They were here for the dark year. The rest of us just heard about it. But that also means they were around before the PDS was built."
   
   She casually mentions a term you've never heard of before, and just keeps going with her story.
 
@@ -100,7 +100,7 @@ story: |
 
   You nod, encouraging her to finish the story.
 
-  "I was born after the last _real_ Christmas, but I grew all of those tales. Oda and Pell were born less than three decades ago, so they're fully grown but still quite immature. They've never met humans, and they've probably only heard the biggest and most interesting stories about your kind."
+  "I was born after the last _real_ Christmas, but I grew up with all of those tales. Oda and Pell were born less than three decades ago, so they're fully grown but still quite immature. They've never met humans, and they've probably only heard the biggest and most interesting stories about your kind."
 
   She turns her gaze back to Tov.
 
@@ -112,7 +112,7 @@ story: |
   
   You lean in to hear the last of her tale. "The USA and USSR were being unreasonable back then. They were both too busy being the heroes of their own story. Santa wanted to help make peace... he didn't need to, but he wanted to. So he invited them both to send technical delegations to the North Pole. He asked them to install special defense systems that would protect the North Pole from being annexed... or destroyed... by either side."
 
-  "It seems like it worked," you say. "We're at peace now... sortof... and the North Pole is still standing!"
+  "It seems like it worked," you say. "We're at peace now... sort of... and the North Pole is still standing!"
 
   "Sure, but it almost killed Santa in the process," she hisses. "The humans went around peeking in windows of every building. We showed them some of the workshops, but obviously there's nothing we can teach your kind. You don't have access to the Otherworld except to shape your smallest base instincts. But that doesn't stop you from trying to take what isn't yours."
 
