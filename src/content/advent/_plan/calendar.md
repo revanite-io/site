@@ -141,12 +141,16 @@ source of truth and lists what was made up. Eddie's rulings of 2026-12-15 that c
 - **The four audit result types** use the draft meanings in `README.md`.
 - **Versions are calendar versions** ("just use calver"). Day 10's policy is
   `2026.12.10` after the fact, Day 18's revision is `2026.12.18`.
+- **Day 18 writes only the monitoring policy** (Eddie, 2026-12-18). The gate policy is not revised: with the
+  team racing Christmas, a revision is paperwork nobody would make time for. Amka's pencilled notes (Days 11
+  and 13) stay unapplied, and the audit (Days 19-23) finds the stale policy as a gap. Versioning is taught on
+  the monitoring policy, the first artifact written with a version. Supersedes the `2026.12.18` revision above.
 
 | Day | Title | Goal | Exercises |
 | --- | --- | --- | --- |
 | 16 (Wed) | Where the Records Live | The records need a real home; the team buys Purser. Inline `payload`, one evidence id per item. | build-or-buy sort, inline or source (code), shared evidence id, what the store searches for |
 | 17 (Thu) | The Second Read | A manual check is logged in the same shape as a machine's. | why not Needs Review, Oda's log (code), same schema true/false |
-| 18 (Fri) | Two Policies | A locked artifact changes by version; the monitoring policy swaps Gate for Remediation. | the revision (code), why a version, monitoring policy (code), January vulnerability |
+| 18 (Fri) | Two Policies (retitle) | The monitoring policy swaps Gate for Remediation, and carries a version. Ruled 2026-12-18: no revision of the gate policy. | ~~the revision (code)~~, why a version (rework for the new policy), monitoring policy (code), January vulnerability |
 | 19 (Sat) | Reading an Audit | How to read an Audit Log. | five parts, four result types, what marks a fix required |
 | 20 (Sun) | The Rejected Audit | The rules an Audit Log must pass, and who owns the audit. | four faults, the fixes (code), owner and stakeholders (code) |
 | 21 (Mon) | Criteria and Evidence | Criteria versus evidence; evidence need not be Gemara. The scare: 31 red, two days. | criteria/evidence sort, pipeline-run evidence (code), `entry-id` |
@@ -165,5 +169,9 @@ Still open:
 - Day 16's sort has three bins and seven terms, over the house limit for sorts.
 - Day 17: how Privateer steps can read an earlier, hand-written log from the record store is unchecked.
 - Day 18: CRA Article 14's deadlines against the regulation text.
+- Day 18 without the revision (ruled 2026-12-18): drop `revision-fill-in-the-blank.yaml`, rework
+  `which-text-multiple-choice.yaml`, and change Amka's Day 17 hook ("how established policies get updated").
+  Day 21 cites the policy as `2026.12.18` (`criteria-or-evidence-sort.yaml`, `pipeline-run-evidence-fill-in-the-blank.yaml`);
+  it becomes `2026.12.10`. Decide which audit day finds the stale policy, and as which result type.
 - None of the new Gemara YAML in the exercises has been through `cue vet`.
 - `README.md` in this directory still has the old order and none of the changes above.
