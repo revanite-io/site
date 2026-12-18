@@ -118,13 +118,13 @@ story: |
 
   Pell starts to speak, but realization hits him before he utters a sound.
 
-  “We license them,” he responds quietly. “From outside publishers. New ones come down to the tablets every week.”
+  “We license them,” he responds quietly. “From outside publishers. New files come down to the tablets every week.”
 
   Those storybooks bring their own fonts, in whatever kind of font file each publisher chose.
 
   “The device includes one static font,” Pell offers weakly. “That detail is correct.”
 
-  “However, the software loads whatever content the book supplies,” Oda explains. “We don’t control those files. External publishers do. The vulnerable logic exists on the device, and imported books can execute it.”
+  “But the tablet loads whatever fonts each book brings,” Oda explains. “We don’t choose those files. The publishers do. If a book brings a font of the kind the broken code reads, the tablet runs the broken code.”
 
   “It uses the exact same software package.”
 
