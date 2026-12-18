@@ -170,7 +170,7 @@ Still open:
 - Day 17: how Privateer steps can read an earlier, hand-written log from the record store is unchecked.
 - Day 18: CRA Article 14's deadlines against the regulation text.
 - Day 18 without the revision (ruled 2026-12-18): drop `revision-fill-in-the-blank.yaml`, rework
-  `which-text-multiple-choice.yaml`, and change Amka's Day 17 hook ("how established policies get updated").
+  `which-text-multiple-choice.yaml`.
   Day 21 cites the policy as `2026.12.18` (`criteria-or-evidence-sort.yaml`, `pipeline-run-evidence-fill-in-the-blank.yaml`);
   it becomes `2026.12.10`. Decide which audit day finds the stale policy, and as which result type.
 - None of the new Gemara YAML in the exercises has been through `cue vet`.
