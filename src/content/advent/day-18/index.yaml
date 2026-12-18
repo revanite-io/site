@@ -128,10 +128,4 @@ story: |
 
   You pull up a chair beside Amka's desk, since everyone else seems to be heads down.
 
-  {% include "revision-fill-in-the-blank.yaml" %}
-
-  {% include "which-text-multiple-choice.yaml" %}
-
-  {% include "monitoring-policy-fill-in-the-blank.yaml" %}
-
-  {% include "january-vulnerability-multiple-choice.yaml" %}
+  *_[Error loading content... Please try again in a few minutes]_*
