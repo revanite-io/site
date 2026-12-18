@@ -1,0 +1,22 @@
+# Teaches #CatalogImport's `exclusions` (control or assessment requirement ids the policy leaves out; policy.cue,
+# Gemara main 2026-12-18). Ruled by Eddie 2026-12-18: the team excludes NP-INTAKE-02.01 rather than keep a plan
+# nothing runs. Follows required-plan-true-false.yaml, which says a missing plan doesn't drop a requirement.
+# Not vetted with cue yet. Written by Claude, change freely.
+type: fill-in-the-blank
+layout: code
+text: |
+  imports:
+    catalogs:
+      - reference-id: sd-process-controls
+        {exclusions}:
+          - {NP-INTAKE-02.01}
+        constraints:
+          - id: response-time
+            target-id: NP-RESP-01.01
+            text: A finding’s response is due within one day.
+          # ... the hour limit, as it was ...
+decoys:
+  constraints: A constraint adds a detail to a requirement, like a number it needs. The requirement still applies.
+  NP-INTAKE-01.01: That one says every component gets an intake decision, and the plugin checks it on every toy. It’s how fast the decision was recorded that nothing checks.
+correct: The policy no longer asks for intake decisions within a day. Deleting the plan alone would have left the requirement in force with nothing checking it. The exclusion says so in the open, and anyone reading the policy can see it.
+hint: Some words are in the wrong blanks. The requirement nothing can check is about how fast an intake decision is recorded, and the field you want takes it out of the policy, not adds a detail to it.

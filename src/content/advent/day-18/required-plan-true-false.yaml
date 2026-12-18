@@ -1,0 +1,9 @@
+# Teaches that `assessment-plans` is optional, one plan per requirement only where the policy writes one, and
+# that leaving a plan out doesn't take the requirement out: an imported requirement still applies unless the
+# catalog import lists it under `exclusions` (#CatalogImport, policy.cue, Gemara main 2026-12-18). Sets up the next
+# beat: intake speed keeps its plan with no executor. One claim only. Written by Claude for Eddie's text, change freely.
+type: true-false
+statement: Gemara would reject the policy if one of the requirements it imports had no assessment plan.
+answer: false
+correct: Correct. Assessment plans are optional, and Gemara accepts a policy even without it. But leaving out a plan doesn’t leave out the requirement. To drop a requirement on purpose, the policy lists it under the catalog’s `exclusions`.
+hint: A plan says how and how often one requirement gets checked. If a requirement has none, is the policy broken, or does it just stay quiet about that check?

@@ -128,4 +128,28 @@ story: |
 
   You pull up a chair beside Amka's desk, since everyone else seems to be heads down.
 
-  *_[Error loading content... Please try again in a few minutes]_*
+  "We're all on different tasks right now, that's why I sent Tov over," she explains. "Right now I'm just touching up this policy to make it accurate in the Purser records. It's nonessential, in my opinion, but doesn't take much work unless I decide to print it again."
+
+  {% include "revision-fill-in-the-blank.yaml" %}
+  
+  Amka points to the `version` field on her new policy, "I just noticed we were missing this before. Is it super important?"
+
+  {% include "version-multiple-choice.yaml" %}
+
+  Amka goes down the other thirteen granular plans and writes in what runs each one: the plugin for anything about a single toy, Wednesday's daily job for the records and response dates, and Oda or herself for the second read.
+
+  "There sure are a lot of these," she mumbles. "But at least it lets me and Oda tell Pell exactly what he needs to build."
+
+  {% include "required-plan-true-false.yaml" %}
+
+  She stops at _intake speed_. Nothing automatically checks how long an intake decision took, so she removes the plan and writes it on a sticky note to revisit that after Christmas.
+
+  Removing the plan doesn't remove the requirement, though. So she lists it under the catalog's `exclusions`, and the policy stops asking for something nobody checks.
+
+  {% include "exclude-intake-speed-fill-in-the-blank.yaml" %}
+
+  "There is one more policy that I want to get ready," Amka says. "We've kinda known about this and we've been softly implementing it for a while, but it hasn't been codified yet."
+
+  {% include "monitoring-policy-fill-in-the-blank.yaml" %}
+
+  "And that's it for now! Come back tomorrow to help me get a head start on the final audit."

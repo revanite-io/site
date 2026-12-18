@@ -8,7 +8,7 @@
 type: fill-in-the-blank
 layout: code
 text: |
-  title: Policy for Delivered Toys and Next Year’s Builds
+  title: Monitoring Policy for Delivered Toys
   metadata:
     id: sd-toy-monitoring-policy
     type: Policy

@@ -4,7 +4,7 @@
 type: fill-in-the-blank
 layout: code
 text: |
-  title: Policy for Delivered Toys and Next Year’s Builds
+  title: Monitoring Policy for Delivered Toys
   metadata:
     id: sd-toy-monitoring-policy
     {draft}: true
@@ -29,5 +29,5 @@ decoys:
   status: Gemara doesn’t have a status field. A pre-release document says so with one true or false field.
   osps-baseline: The OSPS Baseline is a control catalog (Layer 2), specific to OSS project security practices.
   "2026-12-5T00:00:00Z": December 5th is the start of our other policy, this one picks up where that one finishes.
-correct: The second policy is saved as a draft. It takes over the moment the first one ends, and it brings the Concise Guide back for next year’s toys.
+correct: The second policy is saved as a draft. It takes over the moment the first one ends.
 hint: Some words are in the wrong blanks. A draft is marked in the metadata, and the timeline starts the moment Christmas Eve is over.
