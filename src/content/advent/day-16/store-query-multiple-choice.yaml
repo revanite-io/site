@@ -5,7 +5,7 @@
 # NP-RESP-02.02 (Day 12's plugin step, Day 13's bear) and nothing Failed. Day 17 opens on the sixty-one.
 # Options render in file order, so the answer is not first.
 type: multiple-choice
-question: "Amka wants the toys that are red only because a VEX statement is waiting for its second read. What does the record store search the logs for?"
+question: "Amka wants the toys that are red only because a VEX statement is waiting for its second reviewer. What does the record store search the logs for?"
 options:
   - text: The word “VEX” anywhere in a log’s messages
     hint: Messages are written for elves, and no two are worded alike. A toy whose statement has already been read mentions VEX too. Which part of a log is the same in every log?

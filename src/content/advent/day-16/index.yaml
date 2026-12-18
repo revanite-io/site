@@ -43,9 +43,11 @@ story: |
 
   Pell sighs and opens the shared folder.
 
-  Yesterday’s second sweep left two Evaluation Logs in it for each of 1,012 toys, on top of everything from the week before. He scrolls. He sorts by name, then by date. Sandabütz’s tea goes cold.
+  Yesterday’s second sweep left two Evaluation Logs in it for each of 1,012 toys, on top of everything from the week before. He scrolls. He sorts by name, then by date. Sandabütz’s tea goes cold while he waits.
 
-  Amka doesn’t wait for him to find it. She reads the team’s own requirement off the framed scroll by the door: NP-REC-01.01, *every record MUST be kept in a searchable store.* The policy even plans a daily check that every record written that day can be found. The pipeline was meant to run it, and never has. There’s nothing to ask a folder.
+  Amka doesn’t wait for Pell to finish. She reads the team’s requirement identifier off the framed scroll by the door: *NP-REC-01.01, every record MUST be kept in a searchable store.* 
+
+  The policy even plans a daily check that every record written that day can be found. The pipeline was meant to run it, and never has. There’s nothing to ask a folder.
 
   “We’ve been calling this a record store for two weeks,” Oda says. “It’s a folder.”
 
@@ -55,7 +57,7 @@ story: |
 
   The scanners were settled days ago, and the enforcers are simply the tools that the elves already had in place. The record store is the open choice. It has to stay private, be searchable, and read Gemara without an extra translator.
 
-  “I don't want to build it,” Pell says. “It would be simple enough to start, but there are too many edge cases to say when I’d finish.”
+  “I don’t want to build it,” Pell says. “It would be simple enough to start, but there are too many potential pitfalls to say when I’d finish.”
 
   “We didn’t build the asset inventory either,” Oda says. “We ran an open source one, and it took a morning. Is there one for this?”
 
@@ -63,39 +65,33 @@ story: |
 
   What exists is grc.store, which is free and public. For records that have to stay private there is Purser, from Revanite, the company started by the creator of Gemara and Privateer.
 
-  “If we buy it, can we get every record back out, in the open format?” Pell asks. It’s NP-REC-01.02, the requirement right under the one Amka just read.
+  “If we buy it, can we get every record back out in the same format it went in? Or does it get broken up for storage?” Pell asks.
 
-  “That’s the first thing I’d ask,” Oda says.
+  You tell them the records are Gemara files going in and Gemara files coming out. The store adds search on top of OCI. It doesn’t change the format of the artifacts it stores.
 
-  You tell them the records are Gemara files going in and Gemara files coming out. The store adds search. It doesn’t change the format.
+  Amka looks at the calendar, then at Pell. “Eight days. Buy it.”
 
-  Amka looks at the calendar, then at Pell. “Eight days. We buy it.”
+  Pell nods. “If it’s not smooth, I’ll figure something out after Christmas.”
 
   Purser is bought and installed before the morning is over.
 
-  Pell starts the import, and it runs until lunch. Every log in the folder moves into Purser, with each toy’s scanner reports filed beside it.
+  Pell starts the import, and updates the CI to publish to new registry. He kicks off a batch of scans to run over lunch. Every log in the folder moves into the system of record, with each toy’s scanner reports filed beside it.
 
-  While the import runs, Pell changes the plugin. A report is megabytes long, so the log keeps pointing at it. But some of what the plugin looks at is tiny, like the asset inventory’s answer when it’s asked whether the bear has a bill of materials on file.
+  While the import runs, Pell changes the evaluator plugin. “A report is megabytes long, so the log keeps pointing at it. But some of what the plugin looks at is tiny, like the asset inventory’s answer when it’s asked whether the bear has a bill of materials on file.”
 
-  “That doesn’t need a file,” Pell says. “It can ride along.”
+  “That doesn’t need a file,” Oda says. “It can ride along.”
 
   {% include "inline-or-source-fill-in-the-blank.yaml" %}
 
-  Oda reads the bear’s new log from the top and stops at the Trivy report. Two different assessments read it: the lookup of every component, and the check that every finding was recorded.
-
-  “One report, two results,” she says. “How should the log say that?”
+  The team reads the bear’s new log from the top and stops at the Trivy report. Two different assessments read it: the lookup of every component, and the check that every finding was recorded.
 
   {% include "shared-evidence-multiple-choice.yaml" %}
 
-  Sandabütz comes back after lunch and asks for the bear’s log again. Pell types the bear’s name and has it on screen before the mug reaches the desk. Then, without being asked, he shows the daily job he has just added to the pipeline: it asks the store for every record written that day, and goes red if one can’t be found.
+  Sandabütz comes back after lunch and asks for the bear’s log again. 
 
-  Sandabütz grunts, which nobody mistakes for an objection.
+  Pell types the bear’s name and has all the related artifacts on screen before his boss’ mug reaches the desk.
 
-  “The bear has sat on that shelf by the door since Sunday,” he says. “I wasn’t sending anything to Distribution while nobody could find its records. Now you can. What else has cleared?”
-
-  Pell asks the store for every toy the gate has cleared. 787 come back, each with its logs a search away.
-
-  Sandabütz picks up the bear on his way out.
+  Sandabütz asks for every toy the gate cleared over lunch. 787 come back from the initial search, each with its logs a search away.
 
   By late afternoon you can hear the conveyors from the SD office, carrying the first crates toward Distribution.
 
@@ -103,9 +99,15 @@ story: |
 
   {% include "store-query-multiple-choice.yaml" %}
 
-  > 126 waiting on a patch\
-  > 38 waiting on a bill of materials\
-  > 61 waiting on a second read
+  Amka writes the three numbers on the board. Then she copies them onto a sheet of paper and pins it beside the whiteboard.
+
+  <aside class="elf-note">
+
+  126 waiting on a patch\
+  38 waiting on a bill of materials\
+  61 waiting on a second read
+
+  </aside>
 
   She writes Pell’s name beside the patches. Oda’s name is already beside the thirty-eight, from yesterday.
 
@@ -113,4 +115,4 @@ story: |
 
   Amka caps the marker and looks at Oda.
 
-  “First thing tomorrow,” Oda says. “And not the ones I wrote.”
+  “First thing tomorrow,” Oda says.
