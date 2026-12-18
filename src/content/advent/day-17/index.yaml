@@ -20,100 +20,6 @@ authors: [revanite]
 tags: [gemara]
 image: /images/advent-of-gemara-og-v2.png
 
-# ---- BEATS (rewrite guide; delete this block when done) ----
-# # Day 17 beats: "The Second Read"
-#
-# Teaches: a manual check is logged in the same Evaluation Log shape as a machine's.
-#
-# ## Morning (porch)
-# - Thursday. Breakfast, cocoa, porch.
-# - Picks up from yesterday: 61 toys are waiting for an elf to read their VEX statement a second time.
-# - Narrator's notes on Gemara:
-#   - Evaluation Logs have the same fields whoever the evaluator is: a scanner, a plugin or a person.
-#   - Only the metadata says who did the work. The author's type is Human, Group, Software or Software Assisted.
-# - Lily arrives to fetch the narrator.
-#
-# ## SD building: sorting
-# - Oda sits on the floor with the 61 printed VEX statements.
-# - Pell, in headphones, has patched one toy, so his "waiting on a patch" pile is down from 126 to 125.
-# - Oda has sorted the statements by component, into nine piles.
-# - Oda wrote 19 of them herself, so she can't give them their second read. Lily takes those 19.
-# - That leaves 42 for Oda. At Pell's pace (15 minutes per statement, the bear on Sunday) she would finish around midnight.
-# - Narrator: each statement is about one toy, but most of what has to be read is about the component. What is read once, and what again for every toy?
-#
-# `{% include "once-or-every-toy-sort.yaml" %}`
-#
-# ## Font library pile
-# - The tallest pile is the font library, which is in 27 toys with screens.
-# - Every page carries Oda's own reason from the talking bear, copied word for word (talking clock, karaoke penguin, cash register).
-# - For each toy she checks two things:
-#   - the asset inventory: which fonts ship in the toy?
-#   - can anything outside the toy hand it another font?
-# - Clock and register: one built-in font, in the safe format, and nothing from outside reaches the library. She initials each page, and the pile goes quickly.
-#
-# ## The story tablet
-# - The Story Tablet 2.0.1 statement says "Not affected": the broken code reads a font format the tablet never loads, and the tablet has one built-in font in another format. Pell wrote it, and nobody has checked it.
-# - Oda asks Pell where the tablet's storybooks come from. They are licensed from hundreds of human publishers and arrive by container (the container from Day 4).
-# - Each book brings its own fonts. The reader loads whatever the book hands it, so a book can reach the broken code.
-# - Same library, same version, but a different toy with a different exposure. The statement fails.
-#
-# ## There's no "no" button
-# - Pell approved the bear by clicking Approve on a red run (Sunday). The tablet's run has no button for rejecting.
-# - Leaving the run red doesn't work: a rejected statement would look the same as one nobody has read.
-# - An approval was a weak record anyway: it shows who clicked and when, not what they read or why.
-# - Narrator: Oda just ran an evaluation (target, requirement, steps, start, end, result), the same things the plugin records.
-# - Oda dreads writing a log by hand for every rejection.
-# - Pell, feeling guilty, offers to build a form instead.
-#
-# ## Pell's form
-# - He takes about an hour. A second button beside Approve opens a form with two fields: which statement, and what's wrong with it.
-# - Middleware fills in the rest:
-#   - target and requirement: from the run
-#   - start: when Oda opened the statement
-#   - end: when she submitted
-#   - evidence: the statement, plus a digest of the exact file she read
-# - The author is Oda: Human, even though software types the log (callback to Day 3's argument about "Human").
-# - Oda enters her reason: books from outside publishers carry their own fonts, so the tablet can't promise it never reads the broken format.
-# - She checks every line the form wrote under her name.
-#
-# `{% include "second-read-log-fill-in-the-blank.yaml" %}`
-#
-# - The log goes into the record store. The tablet's run stays red, but now it has a readable reason and a recommendation.
-#
-# ## Plugin change
-# - NP-RESP-02.02's step used to return Needs Review every time.
-# - Pell's loader now asks the record store first: has an elf filed a log for this toy against this requirement? If so, the step returns the elf's result and cites the elf's log as evidence.
-# - Oda: Approve must go through the form as well, so every yes and every no is a log that can be compared.
-# - Oda: the elf's read must be of the same statement. If the statement is edited afterwards, the read no longer counts. Pell says the digest already handles that.
-# - Oda tests him with four pages from four piles.
-#
-# `{% include "elf-log-step-match-pairs.yaml" %}`
-#
-# ## Afternoon
-# - Lily: all 19 of Oda's statements hold up.
-# - Oda: 41 of her 42 hold up. The tablet is the one that doesn't.
-# - 60 runs go green, all through the form. The store reports 848 toys cleared.
-# - New whiteboard:
-#   - 126 waiting on a patch
-#   - 38 waiting on a bill of materials
-#   - 0 waiting on a second read
-# - The tablet goes back onto Pell's patch pile, which is back to 126 because of his own statement.
-#
-# ## Hook for Day 18
-# - Amka, at the framed policy: it describes a team that doesn't exist anymore.
-#   - It says one scanner; they run two.
-#   - It says an elf checks the gate at the Distribution desk, and nobody has been there since Sunday.
-#   - It says nothing about elves writing logs.
-# - Pell: the policy is locked.
-# - Amka, to the narrator: tomorrow, someone explains how a locked thing changes.
-#
-# ## Numbers to keep consistent
-# - 61 statements = 19 (Oda's, read by Lily) + 42 (Oda's pile, 27 of them the font library)
-# - 60 hold up, 1 fails (tablet)
-# - Patches: 126 → 125 (morning) → 126 (tablet added)
-# - Cleared: 787 + 60 + 1 patch = 848. Red: 1,012 − 848 = 164 (Day 16: 225)
-# ---- END BEATS ----
-
 story: |
   Thursday’s breakfast is waiting outside your door, same as ever.
 
@@ -164,7 +70,7 @@ story: |
 
   “I’m not reading sixty-one of anything,” Oda says. “Most of these repeat the same logic for different toys. I’ve sorted them by shared component into nine piles.”
 
-  She slides a tenth pile away from her with one long finger. “And those nineteen are mine. Somebody else reads them.”
+  She slides a tenth pile away from her with one long finger. “And those nineteen are mine. Somebody else needs to approve them.”
 
   Lily, who has spoken exactly once in all of these sessions, picks up the pile without a word and carries it off to her desk.
 
