@@ -41,7 +41,7 @@ text: |
             reference-id: sd-process-controls
             entry-id: {NP-RESP-02.02}
           result: {Failed}
-          message: The storybook reader loads fonts from the books, and the books come from human publishers. The tablet can't promise that it never reads the broken format.
+          message: The reader imports external fonts from licensed books, making it impossible to guarantee malicious formats are avoided.
           # ... description, applicability ...
           steps:
             - Read the reason on the VEX statement

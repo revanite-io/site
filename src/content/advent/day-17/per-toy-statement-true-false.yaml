@@ -1,0 +1,7 @@
+# Sets up the sort that follows: a VEX statement names one toy, but most of what it rests on is about the shared
+# component (Day 14: one lookup per component). Written by Claude for Eddie's 2026-12-18 text, change freely.
+type: true-false
+statement: Every VEX statement names a single toy, so Oda has to work out each of the forty-two from scratch.
+answer: false
+correct: Right. Each statement is about one toy, but much of what it rests on is about the shared component, like which versions are broken and what the broken code does. Oda answers that once per stack.
+hint: Look at how Oda sorted the stacks. What do the toys in one stack have in common?

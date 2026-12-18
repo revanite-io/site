@@ -1,5 +1,5 @@
-# Story and exercises from the Linear document "Day 17 final text" (REV-1517, rewritten 2026-12-17), released on
-# Eddie's instruction of 2026-12-17.
+# Story from Eddie's text of 2026-12-18 (supersedes the Linear document "Day 17 final text", REV-1517); exercises
+# from that document, plus per-toy-statement-true-false.yaml.
 #
 # Goal: a manual check is logged in the same shape as a machine's. The policy's one Manual plan that touches toys
 # (NP-RESP-02.02, a second elf reads each VEX statement's reason) finally leaves a record a gate can read.
@@ -62,141 +62,143 @@ story: |
 
   {% endif %}
 
-  The two of you walk down to the SD building together.
+  The two of you make your way down to the SD facility side by side.
 
-  Inside, Oda sits cross-legged in the middle of the wide room with sixty-one printed VEX statements fanned out around her in piles, like a card game that only she knows the rules to.
+  Stepping inside, you find Oda seated cross-legged on the floor, surrounded by sixty-one printed VEX assessments spread out like an intricate tabletop game.
 
-  Over at the desks, Pell is wearing a pair of headphones that were clearly made with elf heads in mind. His pile of toys waiting on a patch is down from 126 to 125, and he looks like he intends to tell somebody about it.
+  Across the room, Pell wears a set of headphones customized for elf ears. His backlog of items awaiting fixes dropped from 126 to 125, and he seems eager to share the progress.
 
-  “I’m not reading sixty-one of anything,” Oda says. “Most of these repeat the same logic for different toys. I’ve sorted them by shared component into nine piles.”
+  “There’s no way I’m reading sixty-one identical documents,” Oda remarks. “Most repeat the same logic for different toys. I’ve sorted them by shared components into nine stacks.”
 
-  She slides a tenth pile away from her with one long finger. “And those nineteen are mine. Somebody else needs to approve them.”
+  With a long finger, she slides a tenth stack away. “Those nineteen belong to me. Someone else needs to review them.”
 
-  Lily, who has spoken exactly once in all of these sessions, picks up the pile without a word and carries it off to her desk.
+  Lily quietly gathers the papers and returns to her desk without saying a word.
 
-  That leaves forty-two statements and one elf. At the quarter of an hour that Pell spent reading the bear’s, she would still be on this floor at midnight.
+  That leaves forty-two documents for one elf. At the rate Pell spent reviewing the bear, she would be trapped here until midnight.
 
-  “Every statement is about one toy,” you say. “But most of the reading is about the component. So what do you read once… and what do you have to ask again for every toy?”
+  {% include "per-toy-statement-true-false.yaml" %}
+
+  “Each document targets a single product,” you point out. “Yet the analysis focuses on the component. What requires a single review versus what must be evaluated per item?”
 
   {% include "once-or-every-toy-sort.yaml" %}
 
-  Oda starts with the tallest pile. It’s the font library, which turns out to live inside twenty-seven different toys with screens.
+  Oda tackles the largest stack first, covering a font library utilized across twenty-seven display-equipped toys.
 
-  She already knows this one better than anyone in the building. The reason on every page is the one she wrote for the talking bear, copied out word for word by other elves, with a different toy’s name at the top. A talking clock. A karaoke penguin. A toy cash register with a little green display.
+  She understands this case completely. The justification matches the wording she authored for the talking bear, duplicated across various items like a clock, a karaoke penguin, and a digital cash register.
 
-  For each one she asks the asset inventory which fonts ship inside the toy. Then she asks herself whether anything outside the toy could ever hand it another one. A clock shows the time, and a cash register shows a price. One built-in font, in the safe format, and nothing else can reach the library. She initials the page and moves on. The pile shrinks faster than you can finish your second cocoa.
+  For each product, she verifies the embedded fonts against the asset directory, then checks whether outside inputs could introduce new files. Both the clock and register rely strictly on an internal, secure format. She signs off on each sheet, shrinking the pile rapidly.
 
-  Then she picks up the next page, and stops.
+  Then she pauses over the next document.
 
   <aside class="elf-note">
 
   **VEX statement: Story Tablet 2.0.1**
 
-  **Vulnerability:** the one in the font library\
+  **Vulnerability:** font library defect\
   **Status:** Not affected\
-  **Why:** The broken code reads a font format the tablet’s screen never loads. The tablet carries a single built-in font, in another format.
+  **Why:** The vulnerable code parses a font format that the system screen never loads. The tablet utilizes a single bundled font in a distinct format.
 
-  Written by Pell. Checked by: ________
+  Authored by Pell. Reviewer: ________
 
   </aside>
 
   “Pell.”
 
-  Nothing. The headphones are doing their job.
+  No response. The headphones block out everything.
 
   “*Pell.*”
 
-  He pulls one side away from an ear that it was never going to fit over anyhow.
+  He tilts one side up slightly.
 
-  “What does the story tablet do?” Oda asks.
+  “What is the primary function of the story tablet?” Oda asks.
 
-  “It shows storybooks.”
+  “It renders digital storybooks.”
 
-  “And where do the storybooks come from?”
+  “And where do those books originate?”
 
-  Pell opens his mouth to answer… and you watch the problem arrive on his face a full second before any words do.
+  Pell starts to speak, but realization hits him before he utters a sound.
 
-  “We license them,” he says slowly. “From human publishers. Hundreds of them. They come in by the container.”
+  “We license them,” he responds quietly. “From third-party publishers. They arrive in massive shipments.”
 
-  You think back to your first Friday here, and the shipping container you watched sink below the ice behind a team of reindeer. Storybooks. And every one of those books brings its own fonts along with it, in whatever format its publisher happened to like that year.
+  You recall the container sinking into the snow behind the reindeer team on your first day. Those storybooks bring external fonts formatted in whatever style the publisher selected.
 
-  “The tablet has one built-in font,” Pell says weakly. “That part is true.”
+  “The device includes one static font,” Pell offers weakly. “That detail is correct.”
 
-  “And the reader loads whatever the book hands it,” Oda says. “We don’t pick those fonts. Some publisher in Leipzig picks them. The broken code is in the tablet, and a book can reach it.”
+  “However, the software loads whatever content the book supplies,” Oda explains. “We don’t control those files. External publishers do. The vulnerable logic exists on the device, and imported books can execute it.”
 
-  “It’s the same library. Same version.”
+  “It uses the exact same software package.”
 
-  “Same library,” Oda agrees, “but a completely different operational context.”
+  “Same package,” Oda agrees, “but a completely different operational context.”
 
-  She turns to her laptop to make it official, and that’s when the trouble starts. On Sunday, Pell answered the bear’s question by approving a red run. Oda finds the same button on the tablet’s run and frowns at it.
+  She opens her laptop to log the rejection, but hits an obstacle. Earlier, Pell confirmed a passing evaluation by approving a flagged run. Oda locates the matching entry for the tablet and stops.
 
-  “There’s no button for *no*.”
+  “There is no option to reject this.”
 
-  She could simply leave the run red, of course. But a red run that somebody read and turned down would look exactly like the red runs that are still sitting on the floor waiting for her. And even an approval was never much of a record. It says who clicked, and when. It doesn’t say what they read, or why.
+  Leaving the status unverified is an option, but an unapproved run looks identical to unreviewed tasks waiting on the floor. Furthermore, a simple approval records who clicked and when, but lacks details on the underlying rationale.
 
-  You tell her that she just ran an evaluation. It had a target, a requirement, steps, a start and an end, and a result. Those are the same things the plugin writes down every time it checks a toy. The only difference between Oda and the plugin is that the plugin needs a server… and Oda apparently doesn’t even need a chair.
+  You explain that she just performed a manual evaluation containing targets, requirements, procedures, and outcomes. These mirror the automated outputs generated by security tools, except Oda processed the logic herself.
 
-  “So I write a log,” Oda says. “Line by line, like the bear’s. For every one of these that I turn down.” She looks at the pages still fanned out around her. “Wonderful.”
+  “So I must manually document every rejected item,” Oda sighs, looking over the remaining papers. “Wonderful.”
 
-  Pell has already taken off his headphones.
+  Pell removes his headphones entirely.
 
-  “No, you don’t,” he says. It’s the fastest you’ve seen him move all week, and you suspect that guilt has something to do with it. “You tell it no, and you tell it why. It writes the rest.”
+  “That won't be necessary,” he intervenes quickly, driven by a desire to rectify the mistake. “Select reject and provide the rationale. The system will handle the rest.”
 
-  It takes him most of an hour. When he’s done, the tablet’s run has a second button beside Approve, and the button opens a form with exactly two boxes: which statement, and what’s wrong with it. A small piece of middleware behind the form fills in everything else. The target and the requirement come from the run. The start is when Oda opened the statement, and the end is when she pressed the button. The evidence is the statement itself, with a digest of the exact file she read.
+  Within an hour, he updates the workflow so the approval interface includes a secondary action. Clicking it prompts for two inputs: the target document and the explanation. The background service extracts target properties, timestamps, and file hashes automatically.
 
-  “And who’s the author?” Oda asks, suspicious.
+  “And who is recorded as the author?” Oda asks cautiously.
 
-  “You are,” Pell says. “It only writes down what you decided.”
+  “You are,” Pell confirms. “It merely records your decision.”
 
-  You think back to the third of December, and the argument that the elves lost over the word *Human*. Your assistant typed out their policy that day, and the policy was still theirs. Oda looks at Pell’s form, and the empty box waiting for her reason. A machine will type every line of this log. But the only part of it worth reading has to come out of her head.
+  You think back to earlier discussions regarding human attribution. The assistant processed the text, but the policy belonged to the team. Oda looks at the input field waiting for her notes. Automated systems compile the record, but the core analysis relies on human judgement.
 
-  “Fine,” she says. “Human.”
+  “Understood,” she says. “Human.”
 
-  She types her reason into the box. *The storybook reader loads fonts from the books, and the books come from human publishers. The tablet can’t promise that it never reads the broken format.* She presses the button.
+  She enters her notes: *The reader imports external fonts from licensed books, making it impossible to guarantee malicious formats are avoided.* She submits the entry.
 
-  Then she does what Oda does, and reads every line that the machine wrote under her name.
+  Then, true to form, she inspects the generated output line by line.
 
   {% include "second-read-log-fill-in-the-blank.yaml" %}
 
-  The log lands in the record store. The tablet’s run stays red… but now it carries a reason that anyone can read, and a recommendation for whoever picks it up next.
+  The record registers in the central store. The run remains flagged, but now contains detailed context and recommended next steps for remediation.
 
-  Then Pell turns to the plugin.
+  Pell then updates the integration rules.
 
-  Until today, its step for NP-RESP-02.02 returned `Needs Review` every single time, and waited for somebody to click. Now Pell’s loader asks the record store one more question up front: has an elf filed a log for this toy, against this requirement? If one has, the step returns whatever the elf decided, and the plugin’s own log cites the elf’s log as evidence.
+  Previously, control NP-RESP-02.02 defaulted to Needs Review and halted pipeline execution. The updated logic checks the datastore first for existing human evaluations, using prior entries as validation evidence.
 
-  “Then Approve goes through the form too,” Oda says. “Yes or no, and why. Otherwise every yes is a click and every no is a log, and nobody can lay them side by side.”
+  “Approvals should use this structured workflow as well,” Oda notes. “Otherwise, approvals are simple clicks while rejections generate detailed logs.”
 
-  Pell sighs, and adds it.
+  Pell nods and implements the change.
 
-  “And it has to be the same statement,” she continues from the floor. “If somebody edits it after I’ve read it, my read doesn’t count anymore.”
+  “And the content hash must match,” she adds from the floor. “If someone modifies the document later, my review is invalid.”
 
-  “That’s what the digest is for,” Pell grumbles. “The step compares it with the statement on file. I’m already ahead of you.”
+  “The system already verifies cryptographic digests,” Pell replies. “That’s taken care of.”
 
-  “Then show me,” Oda says, and holds up four pages from four different piles.
+  “Prove it,” Oda demands, handing over four separate documents.
 
   {% include "elf-log-step-match-pairs.yaml" %}
 
-  Oda hands the four pages back to their piles without a word. Pell has learned by now what that means.
+  Oda returns the pages to their stacks silently, signaling her approval of the verification.
 
-  Lily finishes the nineteen that Oda wrote, and every one of them holds up. She reports this in a voice so small that Amka has to ask her to repeat it.
+  Lily finishes reviewing her nineteen assigned items without finding any issues, reporting back in a quiet tone.
 
-  Oda finishes her forty-two shortly after the lunch trays are cleared. Forty-one hold up.
+  Oda completes her remaining set shortly after lunch, confirming forty-one valid statements.
 
-  Sixty runs go green across the afternoon, and every one of them goes through Pell’s form. Pell asks the store how many toys the gate has cleared, and it answers 848. Amka rubs out yesterday’s numbers on the whiteboard and writes the new ones in their place.
+  Sixty pipeline runs clear successfully during the afternoon using the updated workflow. Pell checks the total count of validated products, which reaches 848. Amka updates the status tracking board accordingly.
 
   <aside class="elf-note">
 
-  126 waiting on a patch\
-  38 waiting on a bill of materials\
-  0 waiting on a second read
+  126 pending software fixes\
+  38 pending bill of materials\
+  0 pending manual review
 
   </aside>
 
-  Pell stares at the 126 as if it has personally insulted him. He had it down to 125 before breakfast… and now, by his own hand, it’s right back where it started. The story tablet sits at the top of his pile.
+  Pell looks at the count of 126 unresolved issues with frustration, as his own updates brought the total back to its starting point. The story tablet remains at the top of his list.
 
-  Amka isn’t looking at the whiteboard anymore, though. She has wandered over to the framed scrolls beside the door, with her pencil behind one ear.
+  Amka stands near the framed policy documents on the wall, holding a pencil thoughtfully.
 
-  “This policy no longer reflects our operations,” she says. “It says one scanner. We run two. It says an elf checks the gate at the Distribution desk, and nobody has stood at that desk since Sunday. And there is nothing on this wall about an elf writing a log.”
+  “This documented policy no longer reflects our operations,” she observes. “It assumes a single scanner where we use two, references manual gate checks that are no longer staffed, and lacks any mentions of structured evaluation logs.”
 
   “The governance model is finalized,” Pell notes. “You signed off on it previously.”
 
