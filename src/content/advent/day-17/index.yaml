@@ -127,25 +127,38 @@ story: |
 
   It’s old news, but you have a feeling that it’s about to be useful.
 
-  Before the cocoa has a chance to go cold, someone appears at the bottom of the porch steps. It isn’t Lily.
+  Before the cocoa has a chance to go cold, someone appears at the bottom of the porch steps.
 
   It’s Oda. She has never once come up to fetch you. Most days she doesn’t even look up when you walk into the SD building.
 
-  “Amka sent me,” she says. “Are you coming?”
+  “Are you coming?” She says.
 
-  You ask her if she’ll sit down with you for a minute first. She looks at the top step as if she has never noticed it before. Then she sits.
+  {% include "sit-with-oda-choice.yaml" %}
+
+  {% if sit-with-oda-choice %}
+  You ask her if she’ll sit down with you for a minute first. She looks at the chairs just beyond the top step as if she has never noticed them before. 
+  
+  Then she sits.
 
   You ask her what’s different about today.
 
-  “Nothing to install, and nothing to build,” she says. “Just statements, and whether each one holds up. That’s the part of this job I actually like.”
+  “Nothing to install, and nothing to build,” she says. “Just statements, and whether each one holds up. That’s the part of this job I actually like. Pell loves building software, so he's fast at that. I'm fast at compliance work.”
 
-  You ask how many she has read so far.
+  "Speaking of compliance," you say off the cuff, "I still don't understand this ban on me walking on my own."
 
-  “None yet. I’ve sorted them.” She stands and brushes the snow off her coat. “Come and see.”
+  Oda sighs, "I don't think there's any rule against telling you. We're not keeping secrets, we just have a really different culture from yours."
+
+  You wait for her to explain more.
+
+  "It was just really complicated the last time we had humans here. Santa was sure it was going to be the death of him. Some of our team was around back then, and they have... mixed feelings about humans now."
+
+  You nod, hoping she'll offer up more... but instead she stands and gestures for you to follow.
+
+  {% endif %}
 
   The two of you walk down to the SD building together.
 
-  Inside, Oda takes over the floor. Not a desk… the floor. She sits cross-legged in the middle of the wide room with sixty-one printed VEX statements fanned out around her in piles, like a card game that only she knows the rules to.
+  Inside, Oda sits cross-legged in the middle of the wide room with sixty-one printed VEX statements fanned out around her in piles, like a card game that only she knows the rules to.
 
   Over at the desks, Pell is wearing a pair of headphones that were clearly made with elf heads in mind. His pile of toys waiting on a patch is down from 126 to 125, and he looks like he intends to tell somebody about it.
 
@@ -265,9 +278,13 @@ story: |
 
   Sixty runs go green across the afternoon, and every one of them goes through Pell’s form. Pell asks the store how many toys the gate has cleared, and it answers 848. Amka rubs out yesterday’s numbers on the whiteboard and writes the new ones in their place.
 
+  <aside class="elf-note">
+
   126 waiting on a patch\
   38 waiting on a bill of materials\
   0 waiting on a second read
+
+  </aside>
 
   Pell stares at the 126 as if it has personally insulted him. He had it down to 125 before breakfast… and now, by his own hand, it’s right back where it started. The story tablet sits at the top of his pile.
 
