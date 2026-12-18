@@ -29,50 +29,109 @@ tags: [gemara]
 image: /images/advent-of-gemara-og-v2.png
 
 story: |
-  On Friday morning Amka takes the framed policy down from beside the door and lays it on the table. Two pencilled notes have been waiting under it for a week.
+  Friday morning drags on well into the day before the elves come to get you from the lodge. You've moved in to warm your hands by the fire before you see any movement at all.
 
-  The first is from last Friday: the lookup needs both scanners, and each method should name its scanner as the `executor`. The second is from Sunday: the gate’s mode goes from `Manual` to `Automated`.
+  When you do, it's a familiar face... but not someone you've spoken to before.
 
-  “It was locked,” Pell says. “Are we allowed to change it?”
+  It's the fifth elf from the SD team. He has never said a word aloud, and he has avoided eye contact every day for nearly three weeks.
 
-  You tell him that locked never meant frozen. It meant that a change gets made on purpose, in the open, and gets a name. Last week’s policy never had a `version`. This one gets one, and so does last week’s, after the fact.
+  Now, he stands at the front of the lodge, holding the door open. His eyes seem glued to his feet, as if simply waiting for you to walk out.
 
-  “Dates,” Amka says. “The day it took effect. I’m not arguing about what counts as a major change.”
+  {% include "talk-to-elf-choice.yaml" %}
+
+  {% if talk-to-elf-choice %}
+  "Hi there," you say, "I don't think we've ever spoken before. What's your name?"
+  
+  The elf doesn't say a word. Instead, he just steps outside and lets the door fall shut between you.
+
+  He notices you aren't following, and waits at the top of the stairs.
+
+  {% include "refuse-to-follow-choice.yaml" %}
+
+  {% if refuse-to-follow-choice %}
+
+  You step out onto the porch, then stop.
+
+  "I'm not following you if you don't talk," you say. "I was told not to wander off, and if you're not talking then I don't know whether I'm supposed to follow you or not."
+
+  The elf turns and finally makes eye contact with you, a hint of smoldering anger in his voice.
+
+  "I'm Tov," he says. "I'm here to escort you to the office."
+
+  You sense that this may be the only chance you ever get to speak with Tov, so you press further.
+
+  "Do you have an issue with humans, Tov? Or is it just me?"
+
+  Tov shrugs and walks down the steps while speaking a single sentence over his shoulder. "It's not you."
+
+  You give a shrug of your own, and follow Tov down the steps.
+
+  {% else %}
+
+  You shrug and head out into the dark wintery town, following the grumpy little elf.
+
+  {% endif %}
+
+  {% else %}
+
+  As awkwrard as he is, you understand what he wants from you. You step out through the open door and walk alongside him down the steps.
+
+  {% endif %}
+
+  A short time later, you're back in the warmth of the SD Building. The oversized policy hangs framed on the wall to your left, and four elves look busy at their desks.
+
+  Amka looks up when you arrive. Tov walks quietly to his desk, where he sits and activates his computer.
+
+  {% include "ask-amka-choice.yaml" %}
+
+  {% if ask-amka-choice %}
+
+  You step oveer to Amka's desk and lower your voice, "What's his deal?"
+
+  She follows your gaze to Tov.
+
+  "He was born at a strange time," Amka says while gazing toward Tov's back.
+
+  "Sandabutz and Lilly are old. Really old," Amka turns her gaze back to you while keeping her voice low. "They were here for the dark year. The rest of us just heard about it. But that also means they were around before the PDS was built."
+  
+  She casually mentions a term you've never heard of before, and just keeps going with her story.
+
+  "They helped Santa deliver toys all across Europe back then. So they got to have little personal interactions with humans at least once a year. And Sandy's parents were around before Santa, so he grew up with both good and bad stories about humans."
+
+  You nod, encouraging her to finish the story.
+
+  "I was born after the last _real_ Christmas, but I grew all of those tales. Oda and Pell were born less than three decades ago, so they're fully grown but still quite immature. They've never met humans, and they've probably only heard the biggest and most interesting stories about your kind."
+
+  She turns her gaze back to Tov.
+
+  "Tov was born at an interesting time, though. Too far after the good times, but not so recently that the bad times are only in stories. He was small when the humans came here."
+
+  "During the Cold War?" you prod, thinking back to a previous conversation.
+
+  She nods, and her voice somehow gets quieter, "Yeah."
+  
+  You lean in to hear the last of her tale. "The USA and USSR were being unreasonable back then. They were both too busy being the heroes of their own story. Santa wanted to help make peace... he didn't need to, but he wanted to. So he invited them both to send technical delegations to the North Pole. He asked them to install special defense systems that would protect the North Pole from being annexed... or destroyed... by either side."
+
+  "It seems like it worked," you say. "We're at peace now... sortof... and the North Pole is still standing!"
+
+  "Sure, but it almost killed Santa in the process," she hisses. "The humans went around peeking in windows of every building. We showed them some of the workshops, but obviously there's nothing we can teach your kind. You don't have access to the Otherworld except to shape your smallest base instincts. But that doesn't stop you from trying to take what isn't yours."
+
+  You nod, beginning to imagine where the story ends.
+
+  "Both sides wanted what we have here. They installed their hardware out on the dark ice, but they asked Santa to share magic in return. They competed with each other, and they both started accusing Santa of working with the other. Santa woke up one morning and he felt his power faded. He gets an extra day of life for every day he helps humanity, but he said it was like a warning shot... that he might not have another day after that."
+
+  She turns and locks eyes with you. Her voice is still quiet, but firmer now. "That's why Santa doesn't want to upset the governments. And that's why he brought a simple business consultant to help, instead of anyone from a seat of power. And that's why Tov doesn't trust any humans, ever. He learned when he was very small that you can't be trusted."
+
+  She shrugs, and turns back to her desk. "I know you're fine, though. Let's get back to work."
+
+  {% endif %}
+
+  You pull up a chair beside Amka's desk, since everyone else seems to be heads down.
 
   {% include "revision-fill-in-the-blank.yaml" %}
 
-  Pell holds up the bear’s log from last Saturday. “This was written under the old one. Is it wrong now?”
-
   {% include "which-text-multiple-choice.yaml" %}
-
-  Amka keeps going down the assessment plans, writing in who or what runs each one. The plugin, for everything about a single toy. Wednesday’s daily job, for the records and the response dates. Oda or Amka, for the second read.
-
-  She stops at NP-INTAKE-02.01. *Every intake decision MUST be recorded within one day of the request.* The plan says `Automated`, every day, and has said so since the 10th.
-
-  “What runs this?” she asks.
-
-  Nobody answers. The plugin looks at toys. The daily job looks at records. Nothing has ever looked at how long an intake decision took.
-
-  Amka leaves the executor blank and writes *after Christmas* beside it in pencil. Nobody argues. There are six days left, and every one of them is spoken for.
-
-  The new policy goes into the frame. That leaves the other one.
-
-  Since the first Saturday, a second policy has been sitting in the store marked `draft: true`. It takes over at midnight on Christmas Eve, when the first one’s timelines end, and it has never been finished.
-
-  “A week from now every one of these toys is under a tree,” Oda says. “The gate is no use. You can’t hold back a toy that’s been delivered.”
-
-  You remind her of the first Sunday, when the team learned two kinds of enforcement and only needed one. The other kind is for exactly this.
 
   {% include "monitoring-policy-fill-in-the-blank.yaml" %}
 
-  The reporting clock in it is the one from Santa’s notice in November: an actively exploited vulnerability in a delivered toy is reported within 24 hours of learning of it, and in full within 72.
-
-  From the 25th this is Lily’s shift’s work. Lily reads the finished policy twice and asks the only question that matters to her.
-
   {% include "january-vulnerability-multiple-choice.yaml" %}
-
-  Amka saves both policies and rubs out Thursday’s number on the whiteboard. She writes 96.
-
-  “The policy work is done,” she says. “What’s left is those, and whatever our expert is going to hand Santa.”
-
-  All three of them look at you.
