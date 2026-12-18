@@ -1,7 +1,8 @@
-# Sets up the sort that follows: a VEX statement names one toy, but most of what it rests on is about the shared
-# component (Day 14: one lookup per component). Written by Claude for Eddie's 2026-12-18 text, change freely.
+# Sets up the sort that follows: the component facts are shared across a stack, but whether a toy can reach the broken
+# code is each toy's own question (Day 14: one lookup per component). One claim only, so the answer can't turn on
+# which half of the sentence the reader judged. Written by Claude for Eddie's 2026-12-18 text, change freely.
 type: true-false
-statement: Every VEX statement names a single toy, so Oda has to work out each of the forty-two from scratch.
+statement: The toys in one of Oda's stacks share a component, so one careful read of that component settles every statement in the stack.
 answer: false
-correct: Right. Each statement is about one toy, but much of what it rests on is about the shared component, like which versions are broken and what the broken code does. Oda answers that once per stack.
-hint: Look at how Oda sorted the stacks. What do the toys in one stack have in common?
+correct: Right. What the broken code does is the same for every toy in the stack, so Oda reads that once. Whether a toy can ever reach the broken code depends on that toy, so each statement still needs its own check.
+hint: Knowing what the broken code does is one question. Does it tell you whether a particular toy ever runs it?
