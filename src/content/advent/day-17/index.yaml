@@ -86,7 +86,7 @@ story: |
 
   She understands this case completely. The justification matches the wording she authored for the talking bear, duplicated across various items like a clock, a karaoke penguin, and a digital cash register.
 
-  For each product, she verifies the embedded fonts against the asset directory, then checks whether outside inputs could introduce new files. Both the clock and register rely strictly on an internal, secure format. She signs off on each sheet, shrinking the pile rapidly.
+  For each product, she verifies the embedded fonts against the asset directory, then checks whether outside inputs could introduce new files. The clock and the register only ever load their own built-in fonts, and none is the kind the broken code reads. She signs off on each sheet, shrinking the pile rapidly.
 
   Then she pauses over the next document.
 
@@ -96,7 +96,7 @@ story: |
 
   **Vulnerability:** font library defect\
   **Status:** Not affected\
-  **Why:** The vulnerable code parses a font format that the system screen never loads. The tablet utilizes a single bundled font in a distinct format.
+  **Why:** The broken code only reads one kind of font file, and the tablet's screen never loads that kind. The tablet carries a single built-in font, of another kind.
 
   Authored by Pell. Reviewer: ________
 
@@ -120,7 +120,7 @@ story: |
 
   “We license them,” he responds quietly. “From third-party publishers. They arrive in massive shipments.”
 
-  You recall the container sinking into the snow behind the reindeer team on your first day. Those storybooks bring external fonts formatted in whatever style the publisher selected.
+  You recall the container sinking into the snow behind the reindeer team on your first day. Those storybooks bring their own fonts, in whatever kind of font file each publisher chose.
 
   “The device includes one static font,” Pell offers weakly. “That detail is correct.”
 
@@ -154,7 +154,7 @@ story: |
 
   “Understood,” she says. “Human.”
 
-  She enters her notes: *The reader imports external fonts from licensed books, making it impossible to guarantee malicious formats are avoided.* She submits the entry.
+  She enters her notes: *The reader loads fonts from licensed books, so we can't rule out a font of the kind the broken code reads.* She submits the entry.
 
   Then, true to form, she inspects the generated output line by line.
 

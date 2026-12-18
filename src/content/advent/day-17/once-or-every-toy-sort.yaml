@@ -6,7 +6,7 @@ prompt: Oda has forty-two statements and nine components. Some of her questions 
 bins:
   "Once per component":
     - "Which versions of the library have the vulnerability?"
-    - "Which font format does the broken code read?"
+    - "Which kind of font file does the broken code read?"
     - "What does the broken code do when it’s handed a bad font?"
   "Again for every toy":
     - "Which version of the library is in this toy?"

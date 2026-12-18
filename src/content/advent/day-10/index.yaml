@@ -531,7 +531,7 @@ story: |
 
   **Vulnerability:** the one Pell logged on Monday, in the font library\
   **Status:** Not affected\
-  **Why:** The broken code reads a font format the bear's screen never loads. The bear carries a single built-in font, in another format.
+  **Why:** The broken code only reads one kind of font file, and the bear's screen never loads that kind. The bear carries a single built-in font, of another kind.
 
   Written by Oda. Checked by: ________
 

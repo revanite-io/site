@@ -41,7 +41,7 @@ text: |
             reference-id: sd-process-controls
             entry-id: {NP-RESP-02.02}
           result: {Failed}
-          message: The reader imports external fonts from licensed books, making it impossible to guarantee malicious formats are avoided.
+          message: The reader loads fonts from licensed books, so we can't rule out a font of the kind the broken code reads.
           # ... description, applicability ...
           steps:
             - Read the reason on the VEX statement
