@@ -1,10 +1,11 @@
-# The Lexicon's definition of an audit (Day 2), cut down to a sentence Sandabütz can say aloud: an opinion, one
-# reviewer's, about whether requirements were met. Two orders: "our" can move in front of "one reviewer's" and
-# still make a sentence, so both are accepted. Written by Claude, change freely.
+# The Lexicon's definition of an audit (Day 2), cut down to six words Sandabütz can say aloud: an opinion, and one
+# reviewer's. What the opinion is about (whether requirements were met) is left to `correct`, because the longer
+# sentence had too many places for its extra words to go. The same six words also read back to front, so that
+# order is accepted too. Written by Claude, change freely.
 type: sentence-scramble
 prompt: Build the one sentence Sandabütz can give Santa.
 answer:
-  - An audit is one reviewer’s opinion of whether we met our requirements.
-  - An audit is our one reviewer’s opinion of whether we met requirements.
-hint: Start with what the document is. Then say whose opinion it holds, and end with what was being checked.
+  - An audit is one reviewer’s opinion.
+  - One reviewer’s opinion is an audit.
+hint: Start with what the document is. Then say whose view it holds.
 correct: That’s all an audit is. The evidence is collected by machines and elves, but the judgment in the audit belongs to one reviewer, and it is measured against requirements the team wrote down beforehand.
