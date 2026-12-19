@@ -1,0 +1,14 @@
+# Recalls Day 1's line between an evaluation and an audit, and Day 13's three logs: the audit is the one document
+# Sandabütz carries. Options render in file order, so the answer is not first. Written by Claude, change freely.
+type: multiple-choice
+question: "On Wednesday Sandabütz carries one thing into Santa’s office. What is it?"
+options:
+  - text: Every Evaluation Log in the record store
+    hint: Each log answers for one toy against one catalog, and there are thousands of them. Santa wants one answer about the whole job.
+  - text: The policy, version 2026.12.18
+    hint: The policy says what the team promised to do. Santa is asking whether they did it.
+  - text: An Audit Log
+    answer: true
+  - text: Friday’s status board
+    hint: The board is a count. It doesn’t say what the toys were held to, or what the count rests on.
+correct: An Audit Log is one reviewer’s opinion of the whole job. It says what the toys were held to, what the evidence shows, and what should happen next. The logs and the policy still matter, and the audit points at them. So Sandabütz carries one document and can reach all the rest from it.

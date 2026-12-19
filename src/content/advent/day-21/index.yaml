@@ -7,14 +7,14 @@
 # - The scare (calendar): nothing new goes wrong. Laying the evidence out by toy shows which toys still have no
 #   green run, set against the calendar. Santa now reads the audit on Wednesday the 23rd (Eddie, 2026-12-15), so
 #   it is two days, not three.
+# - The red count is still Friday's 96 (Eddie, 2026-12-18): nobody worked the toys over the weekend.
 # - What a no from Santa means: the `santa-cancels` risk from Day 4, and the elves' small Christmas (Day 14's
 #   reduced deliveries; a cancellation would be worse). Not every reader took Day 14's walk, so it is told plainly.
 # - Criteria: the policy and the two Control Catalogs. Evidence: the Evaluation Logs, the hand-written reviews
 #   (now Oda's and Amka's VEX reads, not the hours review), and the pipeline's run history.
 #
 # Claude's choices, not ruled. Change freely:
-# - The red count: 31. Dropped from the calendar's exercise list: the undeclared-source question (Day 14's decoy
-#   already teaches it).
+# - Dropped from the calendar's exercise list: the undeclared-source question (Day 14's decoy already teaches it).
 title: "December 21: Criteria and Evidence"
 description: "You start collecting for the audit, and laying it out by toy shows exactly what’s left with two days to go."
 summary: "Assembles an audit's inputs: the difference between criteria (the policy and control catalogs a target is held to) and evidence (logs and records that show what happened), citing non-Gemara evidence such as a pipeline run by a declared source and download URL, and when an evidence source can use entry-id."
@@ -45,16 +45,16 @@ story: |
 
   To be sure nothing is missed, you lay the evidence out by toy: 1,012 rows, each with its logs and its latest run. Sorting the rows takes a second. Reading the result takes longer.
 
-  Thirty-one rows have no green run.
+  Ninety-six rows have no green run.
 
-  Nobody had hidden that. Amka’s number on the whiteboard says 31 too. But a number on a whiteboard is one thing. Thirty-one named toys in the audit you sign is another, and so is the calendar. The sleigh leaves on Thursday. Santa reads the audit on Wednesday. The audit isn’t written.
+  Nobody had hidden that. Amka’s number on the whiteboard says 96 too, the same as on Friday. But a number on a whiteboard is one thing. Ninety-six named toys in the audit you sign is another, and so is the calendar. The sleigh leaves on Thursday. Santa reads the audit on Wednesday. The audit isn’t written.
 
   Sandabütz comes by before lunch and reads the rows over your shoulder for a long time.
 
   “If he says no,” he says quietly, “it’s the second risk you all wrote down. *Delivery is cancelled due to low confidence from Santa.* The elves live on Christmas. There was a year when only a fraction of the deliveries went out, and they still talk about it. None of them has seen a year with no deliveries at all.”
 
-  He straightens up. “And if he says yes and one of those thirty-one is on the sleigh, that’s the other thing. That’s the fine.”
+  He straightens up. “And if he says yes and one of those ninety-six is on the sleigh, that’s the other thing. That’s the fine.”
 
   Nothing new has gone wrong today. You have only written down what’s left.
 
-  Amka is already dividing the thirty-one among the team. You go back to the table. Tomorrow you write the results.
+  Amka is already dividing the ninety-six among the team. You go back to the table. Tomorrow you write the results.

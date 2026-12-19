@@ -1,0 +1,18 @@
+# Teaches #MappingReference (mapping_inline.cue, Gemara main 2026-12-18): `id`, `title` and `version` are required;
+# `description` and `url` are optional and are left out of the options on purpose, so nothing here is a trick.
+# Follows Day 18's version question; Day 20's fourth fault (a result citing undeclared criteria) builds on it.
+# Written by Claude, change freely.
+type: multiple-select
+question: "Your audit will name Amka’s policy the way the sample names the Baseline. Which of these does that reference have to carry?"
+options:
+  - text: A full copy of the policy’s text
+    hint: A reference points at a document. It doesn’t carry it. That’s why Pell wants Santa to have the digital copy.
+  - text: A short id for the rest of the audit to point at
+    answer: true
+  - text: The policy’s title
+    answer: true
+  - text: The name of the elf who wrote the policy
+    hint: The policy’s own metadata says who wrote it. The reference only has to say which document it means.
+  - text: The policy’s version
+    answer: true
+correct: A reference names a document by `id`, `title` and `version`. It is written once at the top of the audit, and the criteria and every result point back at it by that id. Because the version is in it, a reader next December knows the toys were held to `2026.12.18`, whatever the policy says by then.

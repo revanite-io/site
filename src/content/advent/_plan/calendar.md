@@ -154,12 +154,12 @@ source of truth and lists what was made up. Eddie's rulings of 2026-12-15 that c
 | 18 (Fri) | Two Policies (retitle) | The gate policy's revision (version, executors, intake speed excluded); the monitoring policy swaps Gate for Remediation. | the revision (code), why a version, plans are optional (true/false), the exclusion (code), monitoring policy (code) |
 | 19 (Sat) | Reading an Audit | How to read an Audit Log. | five parts, four result types, what marks a fix required |
 | 20 (Sun) | The Rejected Audit | The rules an Audit Log must pass, and who owns the audit. | four faults, the fixes (code), owner and stakeholders (code) |
-| 21 (Mon) | Criteria and Evidence | Criteria versus evidence; evidence need not be Gemara. The scare: 31 red, two days. | criteria/evidence sort, pipeline-run evidence (code), `entry-id` |
+| 21 (Mon) | Criteria and Evidence | Criteria versus evidence; evidence need not be Gemara. The scare: still 96 red, two days. | criteria/evidence sort, pipeline-run evidence (code), `entry-id` |
 | 22 (Tue) | Writing the Results | Evidence becomes four typed results; the finding stays. | facts to types, one full result (code), delete the finding?, summary scramble |
 | 23 (Wed) | Santa Reads the Audit | Every question Santa asks is answered one layer down. | questions to documents, `non-compliance` for the red toys, what a clean audit claims |
 | 24 (Thu) | Christmas Eve | Celebratory recap; the monitoring policy takes over; Santa's promise (Eddie's to write). | which document did which job (table), ending `choice` |
 
-The red count across the drafts (all made up): 225 (Day 15), 171, 96, 31, 4. Four kinds of toy stay off the sleigh.
+The red count across the drafts (all made up): 225 (Day 15), 171, 96 (Friday, and still 96 on Monday: flat over the weekend, Eddie 2026-12-18), 4. Four kinds of toy stay off the sleigh.
 
 ---
 
