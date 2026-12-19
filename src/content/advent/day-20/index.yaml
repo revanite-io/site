@@ -8,6 +8,34 @@
 # - The puzzle file is `public/advent-of-gemara/rejected-audit.yaml`. Its last recommendation had no `id`, which read
 #   as a fifth fault (calendar); it now has `id: REC-02`.
 #
+# - The page shows a trimmed copy of the file above the first exercise (Eddie, 2026-12-18); the link stays for
+#   the whole file. The block has no `vet=`, since it must fail.
+# - No toy work today (Eddie, 2026-12-18). The board says 96 on Monday, and Days 21 and 22 carry the drop to 4.
+#
+# Joins to Day 19:
+# - Saturday's sample was shown rendered, and Pell said any artifact converts to a pretty format. Today is the
+#   first raw Audit Log file in the series. Nothing was validated on Saturday, so Oda's "Yesterday's audit
+#   passed" below has nothing behind it yet.
+# - Two of the four faults apply Saturday's exercises (the four types, `required` as true or false). The fourth
+#   builds on Saturday's reference question: criteria and results point at a reference by id.
+# - Saturday ended on "How many results?" That is answered on Days 21 and 22, not today.
+#
+# Joins to Day 21:
+# - Today makes the reader the auditor and gives the audit its id (`north-pole-audit-2026-12`), author and
+#   target. Day 21's evidence exercise shows the same head.
+# - Today's rule that a result cites declared criteria is the twin of Day 21's rule that evidence cites a
+#   declared source.
+# - Sandabütz is accountable and the reader is responsible. Day 22 leans on that when he asks for the finding
+#   to come out.
+#
+# Checked 2026-12-18 against Gemara main (420cb57): the file fails and the four fixes make it pass; the owner
+# exercise passes filled in, and its `sd-team` and `software-development` decoys fail. `cue vet` reports the bad
+# type and the bad `required` first. The shared id and the undeclared criteria show only once those two are fixed.
+#
+# Prose that contradicts earlier days, for Eddie's pass:
+# - "which nobody does on a Sunday": Amka had a laptop at the fire on Day 6, and Day 13's pipeline was built there.
+# - "Last week I pulled my own VEX statement": that was Saturday the 12th (Day 12), eight days ago.
+#
 # Claude's choices, not ruled. Change freely:
 # - "Why must a result cite declared criteria" is prose, not an exercise.
 # - Sandabütz is accountable for the audit; the SD team is its target.
@@ -29,6 +57,53 @@ story: |
   You hand her [an audit that was rejected](/advent-of-gemara/rejected-audit.yaml). It’s the same project as yesterday’s, with three results in place of one, and the schema turns it away.
 
   She reads it line by line, with Sandabütz reading over her shoulder.
+
+  ```yaml
+  # ... metadata, target, summary ...
+  criteria:
+    - reference-id: osps-baseline-2026-08
+  results:
+    - id: RES-01
+      title: Primary branch is protected
+      type: Strength
+      # ... description ...
+      criteria-reference:
+        reference-id: osps-baseline-2026-08
+        # ... entries ...
+      evidence:
+        - id: EV-01
+          collected-at: 2026-11-25T12:35:11Z
+          # ... type, source ...
+    - id: RES-02
+      title: Secret scanning could not be confirmed
+      type: Gaps
+      # ... description ...
+      criteria-reference:
+        reference-id: osps-baseline-2026-08
+        # ... entries ...
+      evidence:
+        - id: EV-02
+          collected-at: 2026-11-25T12:35:11Z
+          # ... type, source ...
+      recommendations:
+        - id: REC-01
+          text: Declare secret scanning in the project's Security Insights file, or give the evaluator a token that can read it.
+          required: "yes"
+    - id: RES-02
+      title: Required status checks are unclear
+      type: Gap
+      # ... description ...
+      criteria-reference:
+        reference-id: osps-baseline
+        # ... entries ...
+      evidence:
+        - id: EV-03
+          collected-at: 2026-11-25T12:35:11Z
+          # ... type, source ...
+      recommendations:
+        - id: REC-02
+          text: Mark the checks that must pass as required in the branch ruleset.
+  ```
 
   {% include "four-faults-multiple-select.yaml" %}
 

@@ -2,7 +2,7 @@
 # and assignments under `stakeholders`, the shape Day 10's policy used under `contacts`. When `owner` is set,
 # every role it names must be declared in `stakeholders.roles` (auditlog.cue).
 # The auditor is the reader (Eddie, 2026-12-13).
-# Not vetted with cue yet. Made up, change freely: the audit's id and date, the reader's party id and name, the
+# Passes `cue vet` filled in, against Gemara main (420cb57, 2026-12-18). Made up, change freely: the audit's id and date, the reader's party id and name, the
 # `auditor` role, and the target (the SD team, type Group; Gemara main has `Group`, the published v1.6.0 may not).
 type: fill-in-the-blank
 layout: code
