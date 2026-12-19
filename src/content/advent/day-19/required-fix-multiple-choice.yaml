@@ -2,7 +2,7 @@
 # recommendation, not by the result's type. The sample's one result is a Gap with a required recommendation.
 # Options render in file order, so the answer is not first.
 type: multiple-choice
-question: "Sandabütz wants to know which results Santa can’t wave away. What in an audit marks a fix as mandatory?"
+question: "How does he know? What in an audit marks a fix as mandatory?"
 options:
   - text: The result’s `type` being `Finding`
     hint: The type says what kind of judgment it is. The sample’s only result is a `Gap`, and the auditor still insists on a fix. Look one level down.

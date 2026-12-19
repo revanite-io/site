@@ -1,11 +1,11 @@
 # The four audit result types (#ResultType in auditlog.cue). The spec lists them without defining them; these
-# meanings are the drafts in `_plan/README.md`, accepted by Eddie on 2026-12-15. Taught here once; Day 22 applies them.
+# meanings are the drafts in `_plan/README.md`, accepted by Eddie on 2026-12-15 (Gap reworded 2026-12-18 to fit the sample, which was checked). Taught here once; Day 22 applies them.
 type: match-pairs
 prompt: Every audit result has one of four types. Match each type to what it tells the reader.
 pairs:
   - [Strength, "The criteria are met, and the evidence shows it clearly"]
   - [Observation, "Something worth noting that doesn’t break the criteria"]
   - [Finding, "The evidence shows the criteria were not met"]
-  - [Gap, "There is no evidence either way, because nothing checks this"]
-correct: A Strength and a Finding both rest on evidence, one for and one against. A Gap says the evidence is missing. An Observation is the auditor’s note about something the criteria don’t settle.
-hint: Not all of those are right. Two of these depend on what the evidence shows. One says there isn’t any.
+  - [Gap, "The evidence can’t show whether the criteria were met"]
+correct: A Strength and a Finding both rest on evidence, one for and one against. A Gap says the evidence can’t settle it, whether a check ran and couldn’t see, as in the sample, or nothing checks at all. An Observation is the auditor’s note about something the criteria don’t settle.
+hint: Not all of those are right. Two of these depend on what the evidence shows. One says the evidence can’t tell.

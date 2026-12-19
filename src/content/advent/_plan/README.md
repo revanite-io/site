@@ -345,7 +345,8 @@ The spec lists the types without defining them. These follow common audit usage:
 - `Strength`: the criteria are met, and the evidence shows it clearly.
 - `Observation`: something worth noting that doesn't break the criteria.
 - `Finding`: the evidence shows the criteria were not met.
-- `Gap`: there is no evidence either way, because nothing checks this.
+- `Gap`: the evidence can't show whether the criteria were met (a check ran and couldn't see, or nothing
+  checks this). Reworded by Eddie, 2026-12-18.
 
 ## Still open
 

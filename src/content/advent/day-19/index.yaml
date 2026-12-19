@@ -1,5 +1,4 @@
-# OUTLINE by Claude (2026-12-15, reworked 2026-12-18 to join Day 18 as published). The prose is placeholder: plot
-# beats only, for Eddie to rewrite. `draft: true` until he has.
+# Story by Eddie (2026-12-18), over Claude's outline of 2026-12-15. Exercises by Claude.
 #
 # Goal: how to read an Audit Log. First of five audit days (19 read, 20 rules and owner, 21 criteria and evidence,
 # 22 results, 23 Santa reads it); Day 24 is the celebration and carries no audit work.
@@ -26,7 +25,7 @@
 #
 # Claude's choices, not ruled. Change freely:
 # - No viewer product is named or shown. If one exists to link, the aside below should become a screenshot or link.
-# - Evaluation versus audit (Day 1) is recalled in one line of prose, not an exercise.
+# - Evaluation versus audit (Day 1) is recalled by the first exercise.
 # - Pell works the ninety-six on Sunday evening but doesn't make any progress before then (so Monday's 31 has somewhere to come from).
 title: "December 19: Reading an Audit"
 description: "By the fire on Saturday, Sandabütz asks what exactly he will hand Santa, and you show him one that somebody else already finished."
@@ -56,7 +55,7 @@ story: |
 
   "We're hoping to get the number lower by then," Amka assures him. "But yes, the audit will have all of the relevant information in one document."
   
-  Pell ammends her answer, "Some of it will be through links to other artifacts, so you'll want to bring him a digital copy."
+  Pell amends her answer, "Some of it will be through links to other artifacts, so you'll want to bring him a digital copy."
 
   He doesn’t like either answer, but he lets it go for now.
 
