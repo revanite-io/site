@@ -1,21 +1,33 @@
-# FIRST DRAFT by Claude (2026-12-15) from `_plan/calendar.md`. The prose is placeholder: plot beats only, to be
-# rewritten in the series voice. `draft: true` until Eddie has been through it.
+# OUTLINE by Claude (2026-12-15, reworked 2026-12-18 to join Day 18 as published). The prose is placeholder: plot
+# beats only, for Eddie to rewrite. `draft: true` until he has.
 #
-# Goal: how to read an Audit Log.
+# Goal: how to read an Audit Log. First of five audit days (19 read, 20 rules and owner, 21 criteria and evidence,
+# 22 results, 23 Santa reads it); Day 24 is the celebration and carries no audit work.
 #
 # Rulings this follows:
 # - The four result types' meanings are the README drafts (Eddie, 2026-12-15).
 # - Day 2's note to self: show the elves an audit in a viewer, not as raw YAML. The sample is rendered as prose
 #   here; the file is `public/advent-of-gemara/audit.yaml` (taken off Day 2).
 # - Santa reads the audit on Wednesday the 23rd (Eddie, 2026-12-15), so Saturday is four days out.
+# - The sample's one result is a `Gap` (confirmed by Eddie, 2026-12-15, per `_plan/calendar.md`).
 #
-# Changed with this draft: the sample's one result was typed `Observation`. Under the accepted meanings, "could not
-# be confirmed" is a `Gap`, so `audit.yaml` now says `Gap` (and the rejected file's bad value is `Gaps`; the fix
-# in `scripts/vet-advent.sh` follows). Eddie to confirm.
+# Joins to Day 18, each one beat:
+# - Amka's last line ("come back tomorrow to help me get a head start on the final audit"): she is the one who
+#   starts the audit talk at the fire, and Sandabütz takes it over.
+# - Friday's board (84 + 12 = 96 red): Sandabütz asks whether the thing he carries will say so. It will. That is
+#   the seed of Day 22 (he wants the finding out) and Day 23 (Santa asks about the red toys).
+# - Friday's `version`: Amka spots one on the sample's criteria line. Day 21 cites the policy the same way.
+# - Friday's exclusion: Amka asks which result type intake speed is, and gets no answer today. OPEN, Eddie to rule
+#   with Day 22's Gap: an excluded requirement nobody checks reads like an Observation under the accepted meanings,
+#   which would leave Day 22 needing a different Gap.
+#
+# Not written, Eddie's call: whether Tov is at the fire, and whether Sandabütz shows any of what Amka said about
+# him on Friday (old, raised on stories about humans).
 #
 # Claude's choices, not ruled. Change freely:
 # - No viewer product is named or shown. If one exists to link, the aside below should become a screenshot or link.
 # - Evaluation versus audit (Day 1) is recalled in one line of prose, not an exercise.
+# - The second shift works the ninety-six over the weekend (so Monday's 31 has somewhere to come from).
 title: "December 19: Reading an Audit"
 description: "By the fire on Saturday, Sandabütz asks what exactly he will hand Santa, and you show him one that somebody else already finished."
 summary: "Reads a finished Gemara Audit Log: its summary, criteria, results, evidence and recommendations, the four audit result types (Strength, Observation, Finding, Gap), and how a recommendation is marked as a required fix."
@@ -26,11 +38,21 @@ tags: [gemara]
 image: /images/advent-of-gemara-og-v2.png
 
 story: |
-  Saturday means the basin fire, the long table of cookies, and Sandabütz in his chair with his little mug.
+  Saturday means the basin fire, the long table of cookies, and Sandabütz relaxing in his chair with a little mug.
+
+  Amka has kept the seat beside her. She asked you yesterday for a head start on the audit, and she has her notebook open before you sit down.
+
+  Sandabütz gets there first.
 
   “Four days,” he says. “On Wednesday I walk into Santa’s office. What exactly am I holding?”
 
   You tell him: an Audit Log. An evaluation answers one question about one toy. An audit is a person’s opinion over many of those answers. He has two thousand evaluations, and no opinion yet.
+
+  “And ninety-six kinds of toy that still haven’t passed,” he says. The second shift is working through them this weekend. “Does the thing I’m holding say that?”
+
+  If that’s what the evidence shows on the day you write it, yes. An audit that left it out wouldn’t be worth carrying in.
+
+  He doesn’t like that answer, and he lets it go for now.
 
   You don’t start with his. You open a finished audit of somebody else’s project, in a viewer, because in your first week here you promised yourself that nobody’s first audit would be raw YAML.
 
@@ -54,11 +76,21 @@ story: |
 
   {% include "audit-parts-match-pairs.yaml" %}
 
-  “Gap,” he says, tapping the word. “As opposed to what?”
+  Amka has stopped on the criteria line. “2026-08,” she says. “That’s a version. Like the one I wrote into the policy yesterday.”
+
+  It is. The audit says exactly which text the project was held to, and yours will name her policy the same way.
+
+  “Gap,” Sandabütz says, tapping the word. “As opposed to what?”
 
   {% include "result-types-match-pairs.yaml" %}
 
-  He goes back to the sample and puts a long finger on one line without being asked. “This one. They have to fix this one.”
+  Amka looks up from her notebook. “Nothing checks intake speed. I took it out of the policy yesterday. Which of the four is that?”
+
+  You tell her you don’t know yet. It depends on what your audit is held to, and nobody has written that down.
+
+  She writes the question on a fresh page.
+
+  Sandabütz goes back to the sample and puts a long finger on one line without being asked. “This one. They have to fix this one.”
 
   You ask him how he knows.
 
@@ -70,6 +102,6 @@ story: |
 
   You tell him you don’t know yet. That depends on what the evidence shows, and nobody has laid it out.
 
-  Oda has been listening from across the fire. “Every audit you’ve shown us passes,” she says. “I’d like to see one that doesn’t.”
+  Oda has been listening from across the fire. “Gemara accepted that one,” she says. “I’d like to see one it turns away.”
 
   You tell her that’s tomorrow.
