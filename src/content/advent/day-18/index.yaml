@@ -1,24 +1,22 @@
-# FIRST DRAFT by Claude (2026-12-15) from `_plan/calendar.md`. The prose is placeholder: plot beats only, to be
-# rewritten in the series voice. `draft: true` until Eddie has been through it.
+# Story by Eddie (2026-12-18). Exercises by Claude.
 #
 # Goal: a locked artifact changes by version, and the policy that takes over after the sleigh swaps a gate for a
 # remediation. The two policy jobs left in the series, done in one sitting so the last week is the audit's.
 #
 # Rulings this follows:
-# - Versions are calendar versions (Eddie, 2026-12-15). Claude's reading, to confirm: Day 10's unversioned policy
-#   is named 2026.12.10 after the fact, and today's revision is 2026.12.18.
-# - Amka's two pencilled notes (Days 11 and 13) are the whole revision. No repo check (thrown out, 2026-12-14).
-# - Naming executors shows that the intake speed check (NP-INTAKE-02.01, Automated and daily since Day 10) has
-#   nothing to run it. The team sees it and leaves it for after Christmas. That is Day 22's Gap, in plain sight.
-# - The red count is lower than Tuesday's and not zero.
+# - Versions are calendar versions (Eddie, 2026-12-15). Day 10's unversioned policy is named 2026.12.10 after the
+#   fact, and today's revision is 2026.12.18.
+# - The gate policy is revised today (Eddie, 2026-12-18): version, executors, gate Manual to Automated. No repo
+#   check (thrown out, 2026-12-14).
+# - Intake speed (NP-INTAKE-02.01) has nothing to run it, so the policy lists it under `exclusions` (Eddie,
+#   2026-12-18). Day 22's Gap was written for the old plan and needs rework.
 #
 # Claude's choices, not ruled. Change freely:
-# - Which checks have an executor by now: the plugin (per toy) and Wednesday's daily pipeline job (records and
-#   response dates). Only intake speed has none.
-# - Lily's shift takes the monitoring policy on from the 25th (calendar: "Lily's team's work, on second shift").
-# - The red count: 96.
+# - Which checks have an executor: the plugin (per toy), Wednesday's daily pipeline job (records and response
+#   dates), and Oda, Lily or Amka for the second read.
+# - The board: 84 + 12 = 96 red, down from Day 17's 164 and on the way to Day 21's 31.
 #
-# CHECK BEFORE PUBLISHING: CRA Article 14's deadlines against the regulation text.
+# Still unchecked: CRA Article 14's deadlines against the regulation text.
 title: "December 18: Two Policies"
 description: "Amka’s pencilled notes finally go into the policy, and the one that takes over on Christmas night stops being a draft."
 summary: "Revises a locked Gemara policy and finishes its successor: giving a policy a version so later documents can cite the exact text, naming an executor on each evaluation method, changing a gate from Manual to Automated, and writing a post-release monitoring policy that swaps the Gate for a Remediation and checks delivered products daily."
@@ -92,7 +90,7 @@ story: |
 
   "He was born at a strange time," Amka says while gazing toward Tov's back.
 
-  "Sandabutz and Lily are old. Really old," Amka turns her gaze back to you while keeping her voice low. "They were here for the dark year. The rest of us just heard about it. But that also means they were around before the PDS was built."
+  "Sandabütz and Lily are old. Really old," Amka turns her gaze back to you while keeping her voice low. "They were here for the dark year. The rest of us just heard about it. But that also means they were around before the PDS was built."
   
   She casually mentions a term you've never heard of before, and just keeps going with her story.
 
@@ -128,7 +126,7 @@ story: |
 
   You pull up a chair beside Amka's desk, since everyone else seems to be heads down.
 
-  "We're all on different tasks right now, that's why I sent Tov over," she explains. "Right now I'm just touching up this policy to make it accurate in the Purser records. It's nonessential, in my opinion, but doesn't take much work unless I decide to print it again."
+  "We're all on different tasks right now, that's why I sent Tov over," she explains. "Right now I'm just touching up this policy to make it accurate in the Purser records. I know I said yesterday that it could wait, but it kept bothering me. It's nonessential, in my opinion, but doesn't take much work unless I decide to print it again."
 
   {% include "revision-fill-in-the-blank.yaml" %}
   
@@ -136,7 +134,7 @@ story: |
 
   {% include "version-multiple-choice.yaml" %}
 
-  Amka goes down the other thirteen granular plans and writes in what runs each one: the plugin for anything about a single toy, Wednesday's daily job for the records and response dates, and Oda or herself for the second read.
+  Amka goes down the other thirteen granular plans and writes in what runs each one: the plugin for anything about a single toy, Wednesday's daily job for the records and response dates, and Oda, Lily or herself for the second read.
 
   "There sure are a lot of these," she mumbles. "But at least it lets me and Oda tell Pell exactly what he needs to build."
 
@@ -151,5 +149,15 @@ story: |
   "There is one more policy that I want to get ready," Amka says. "We've kinda known about this and we've been softly implementing it for a while, but it hasn't been codified yet."
 
   {% include "monitoring-policy-fill-in-the-blank.yaml" %}
+
+  Late in the afternoon, Amka gets up and updates the status board.
+
+  <aside class="elf-note">
+
+  84 pending software fixes\
+  12 pending bill of materials\
+  0 pending manual review
+
+  </aside>
 
   "And that's it for now! Come back tomorrow to help me get a head start on the final audit."
