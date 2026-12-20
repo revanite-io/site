@@ -1,0 +1,17 @@
+# Why nothing the team's automation read showed the false win: no Gemara artifact says how many of each kind of
+# toy go out. Only the shipping manifest does, and it is not a Gemara artifact. One right answer, on purpose.
+# Eddie asked for this shape (2026-12-20), replacing a true-false about Evaluation Logs. Options by Claude.
+type: multiple-select
+question: "Where can the team’s automation look to learn how many of each kind of toy are going out?"
+options:
+  - text: The Policy
+    hint: The policy says what a toy must pass to get on the sleigh. It holds every kind of toy to the same rule, however many of it there are.
+  - text: The Evaluation Logs
+    hint: Each log names its target, one kind of toy, and gives the result of each check. It reads the same whether one child wants that toy or half the world does.
+  - text: The Risk Catalog
+    hint: The catalog says what could go wrong and how much of it the elves will accept. Nobody had put a number of toys in it, which is how Amka got to “Low”.
+  - text: Other "Layer 4" assets, such as orders or shipping logs.
+    answer: true
+  - text: The SBOMs
+    hint: An SBOM lists the components inside one kind of toy. It doesn’t say how many of that toy get built.
+correct: Only the shipping manifest says what goes to each child, and it isn’t a Gemara artifact. The automation read the policy, the logs and the catalog, and none of them count toys. Somebody has to weigh the results against the delivery, and that’s the audit’s job.

@@ -1,7 +1,0 @@
-# Why nothing in the record store showed the false win: an Evaluation Log is about one target, one kind of toy,
-# and carries no weight for it. Recalls Day 19's evaluation versus audit. One claim only.
-type: true-false
-statement: The five toys’ Evaluation Logs record how many children are waiting for each toy.
-answer: false
-correct: Correct. An Evaluation Log says what the checks found about one kind of toy. It reads the same whether one child wants that toy or half the world does. Weighing the results against each other is the audit’s job.
-hint: Each log names its target, one kind of toy, and gives the result of each check. Is there anywhere in that for a number of children?

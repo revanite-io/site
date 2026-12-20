@@ -49,4 +49,4 @@ decoys:
   contacts: That’s the policy’s word for this list. An audit calls it something else, since somebody has to answer for the audit itself.
   EvaluationLog: An Evaluation Log is what the plugin writes, one check at a time. This document is the opinion over all of them.
 correct: You’re responsible for the audit. Sandabütz is accountable, since he’s the one who carries it to Santa. The SD team is consulted, because you’ll need their answers, but their work is the target, so they aren’t grading their own homework.
-hint: Some words are in the wrong blanks. The three lists under the fourth blank each hold a role id. You do the audit, Sandabütz answers for it, and the team answers your questions.
+hint: Some words are in the wrong blanks. The three lists under the second blank each hold a role id. You do the audit, Sandabütz answers for it, and the team answers your questions.

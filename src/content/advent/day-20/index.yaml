@@ -94,11 +94,11 @@ story: |
 
   “What do you mean?” Pell asks.
 
-  But Tov understands. His eyes light up.
+  But Tov understands. His eyes light up, and then he speaks quietly.
 
   “Ten percent of toy types could account for two percent of the toys delivered,” he says. “Or a lot... lot more.”
 
-  Everyone turns to Sandabütz.
+  Everyone turns to look at Sandabütz.
 
   “Oda, show us that list,” he says.
 
@@ -114,7 +114,7 @@ story: |
 
   Sandabütz is becoming impatient. “Why didn’t we see this earlier?”
 
-  {% include "logs-show-impact-true-false.yaml" %}
+  {% include "where-counts-live-multiple-select.yaml" %}
 
   “I know I keep saying that Santa won’t mind keeping a few toys off,” Amka says. “But *we* mind if half the deliveries are cancelled. That will leave us with half the energy to spread across all of the elves next year.”
 
