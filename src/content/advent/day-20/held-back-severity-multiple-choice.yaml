@@ -1,0 +1,13 @@
+# Finishes the new risk: its severity, set after the count. Gemara's four severities are Low, Medium, High and
+# Critical (#Severity, Gemara main 93f27b5); Day 4 taught severity as impact and likelihood together. The
+# published delivery risks are both Critical and the regulatory ones High. Options render in file order.
+type: multiple-choice
+question: "Amka goes back to the risk she left unfinished. Which severity does `held-back-toys` get?"
+options:
+  - text: "`Low`, since under a tenth of the kinds of toy are held back"
+    hint: That’s the count of kinds again. Half the children in the world asked for at least one of the five.
+  - text: "`High`, the same as a toy shipping with a known vulnerability"
+    hint: The catalog rates the risk of fines High. Half the delivery not going out threatens the elves themselves, and they rated every other risk to the delivery higher than that.
+  - text: "`Critical`"
+    answer: true
+correct: It’s already happening, so the likelihood is certain, and it reaches half the children in the world. The risk goes in at Critical, beside the other two risks to the delivery.

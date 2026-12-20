@@ -5,8 +5,8 @@
 # need not be Gemara. The team forks the code; the reader audits and fixes nothing.
 #
 # Made up, change freely:
-# - Pell forked the story tablet's code before breakfast, and "nobody upstream is answering".
-# - Amka's five lines on the board under the number, with Pell's name beside the story tablet.
+# - Pell forked the first toy's code before breakfast, and "nobody upstream is answering".
+# - Amka's five lines on the board under the number, with Pell's name beside the first. None of the five is named (Eddie, 2026-12-20).
 # - The big table at the back of the room.
 # - Sandabütz moving Santa's reading from Wednesday to Thursday morning because the team asked for a day. Day 19
 #   (published) says Wednesday; the brief says Thursday. This one line is the join. Cut it if Day 19 is edited.
@@ -24,7 +24,7 @@ image: /images/advent-of-gemara-og-v2.png
 story: |
   On Monday morning the whiteboard still says 96.
 
-  Under the number, Amka has written five short lines, one for each of the popular toys. Pell’s name is beside the story tablet.
+  Under the number, Amka has written five short lines, one for each of the popular toys. Pell’s name is beside the first.
 
   “I forked its code before breakfast,” Pell says. “Nobody upstream is answering, so the copy is ours to fix now.”
 

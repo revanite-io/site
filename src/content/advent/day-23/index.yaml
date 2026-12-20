@@ -10,7 +10,7 @@
 #
 # Made up, change freely:
 # - The board: 31 in the morning, 26 once the five are green, 4 by nine at night.
-# - The times: the story tablet goes green a little after two, the other four an hour later.
+# - The times: the first of the five goes green a little after two, the other four an hour later.
 # - Pell and Oda working at Pell's desk, and Amka's line about holding the last four.
 # - The summary's wording, here and in the scramble ("The team followed its policy with two exceptions."), and
 #   its last sentence with the count as of December 23.
@@ -46,7 +46,7 @@ story: |
 
   A little after two o’clock, Pell stands up.
 
-  “The story tablet is green,” he says.
+  “The first one is green,” he says.
 
   An hour later, the other four are green too.
 

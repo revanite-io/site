@@ -16,7 +16,7 @@
 #   afternoon), and that the first threat is fine.
 # - In the exercises: see each file's comment.
 title: "December 22: The Design Review"
-description: "The first fixed toys go green, and you find a hole in the documents right where Sunday’s bad number came from."
+description: "The first fixed toys go green, and you find a hole in the documents right beside the risk the team wrote down on Sunday."
 summary: "Reviews the design of a set of Gemara documents before their operation: judging each document against the layer it cites, tracing a threat to its control, its requirement and the policy's exclusion, writing that as a Gap with a required recommendation, and recording controls that follow no guidance as an Observation with none."
 date: 2026-12-22
 draft: true
@@ -57,7 +57,7 @@ story: |
 
   You read all of that aloud to the room.
 
-  Amka puts her pencil down. “That’s Sunday’s risk,” she says. “The toys aren’t ready when the sleigh leaves.”
+  Amka puts her pencil down. “That one sits right beside the risk we wrote on Sunday,” she says. “The toys aren’t ready when the sleigh leaves.”
 
   “And our policy says it’s handled,” Oda says.
 

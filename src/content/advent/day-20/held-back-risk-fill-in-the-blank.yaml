@@ -1,0 +1,35 @@
+# The missing risk (Eddie, 2026-12-20): the published Risk Catalog (Day 10, version 1.1.0) has no risk for toys
+# the gate holds back. Its Christmas Delivery group has only `slow-compliance` and `santa-cancels`. Amka adds
+# one, as a preview of how the audit reads every document from the policy up.
+# Teaches that a risk belongs to a group and takes the group's appetite, and that it needs a `severity`, which
+# the story can't set until the count is done (the next two exercises).
+# #Risk on Gemara main (93f27b5) requires `id`, `title`, `description`, `group` and `severity`, so the block is
+# not valid until the severity is in. Not vetted with cue.
+# Made up, change freely: the risk's id, title and description, and catalog version 1.2.0.
+type: fill-in-the-blank
+layout: code
+text: |
+  metadata:
+    id: north-pole-risks
+    type: RiskCatalog
+    version: 1.2.0
+  groups:
+    - id: christmas-delivery
+      title: Christmas Delivery
+      description: Anything that could make the presents late, or stop them going out at all.
+      appetite: Minimal
+    - id: regulatory-compliance
+      # ... title, description ...
+      appetite: Low
+  risks:
+    # ... the four risks already written ...
+    - id: held-back-toys
+      title: Toys are held back at the gate and miss the delivery
+      description: A toy that fails the gate stays off the sleigh. Every toy held back is a gift that doesn’t go out.
+      {group}: {christmas-delivery}
+      # ... severity, once you know how bad it is ...
+decoys:
+  appetite: Appetite is set once, on a group. A risk doesn’t carry its own. It names the group it belongs to.
+  regulatory-compliance: That group is for fines and disputes with governments. Holding a toy back avoids those. What it costs is a gift that doesn’t go out.
+correct: The new risk joins the Christmas Delivery group, so it takes that group’s appetite. The elves have now written down that they’ll accept almost none of it.
+hint: Some words are in the wrong blanks. A risk names the group it belongs to, by the group’s id.

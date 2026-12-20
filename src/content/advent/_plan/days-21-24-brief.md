@@ -34,8 +34,8 @@ comment line starting `# STUB:` at that spot in the exercise file saying what is
   meet the EU Cyber Resilience Act before Christmas. Since Day 20 you are also the auditor.
 - **The elves.** Sandabütz ("Sandy"): Christmas Operations Officer, old, suspicious, long fingers, reads
   everything twice. Amka: leads the SD team, keeps the whiteboard and a notebook. Pell: builds things, eager.
-  Oda: sceptical, says little. Lily: runs the second shift and takes over after Christmas with the monitoring
-  policy. Santa is warm, large, and afraid of only one thing: trouble with the law.
+  Oda: sceptical, says little. Lily: old enough to remember the year they missed Christmas. Her team goes to the second shift after
+  Christmas (it works weekends only until then), and she takes over with the monitoring policy. Santa is warm, large, and afraid of only one thing: trouble with the law.
 - **Stakes.** Santa is fine if some toys are held back. The elves are not: they draw their energy from contact
   with humans, so fewer deliveries means less energy for every elf next year.
 - **The documents.** A Guidance Catalog, Threat Catalog, two Control Catalogs (`north-pole-controls`, about

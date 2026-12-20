@@ -1,17 +1,19 @@
-# Story by Eddie (2026-12-19), line edits by Claude. Exercise by Claude, reworked by Eddie (2026-12-19).
+# Story by Eddie (2026-12-19 and 20), line edits by Claude. Exercises by Claude; Eddie reworked the owner one.
 # `draft: true` until Eddie releases it.
 #
 # Goal: who owns the audit, and the false win: counted by child, half the world is waiting for a held-back toy.
 #
-# PLACEHOLDER by Claude (2026-12-19), for Eddie to rewrite: everything between the two exercises' includes and the
-# last line. Plot beats only. Amka's discovery line is Eddie's wording (2026-12-19). Made up there: the check against the Risk Catalog's
-# appetite, Sandabütz holding the list of what the children asked for, Pell's two lines and Oda's question.
+# From "Before I start" to "starts a new risk", and the line where Amka stops at severity, are still Claude's
+# placeholder beats (2026-12-19), for Eddie to rewrite. The reveal after that is Eddie's (2026-12-20).
 #
 # Rulings this follows:
 # - The auditor is the reader (Eddie, 2026-12-13).
 # - No code block outside a code exercise (Eddie, 2026-12-19).
 # - "The sleigh" stays singular (Eddie, 2026-12-19): there are several, the elves say it figuratively, and a
 #   later day reveals that.
+# - The audit preview (Eddie, 2026-12-20): the reader shows the elves that everything goes under the microscope
+#   from the policy up. The Risk Catalog has no risk for toys the gate holds back, so the team adds one. Setting
+#   its severity makes them look at the numbers, and that is the false win.
 # - No toy work today (Eddie, 2026-12-18). The board still says 96 on Monday.
 # - The false win (Eddie, 2026-12-19): Amka counted kinds of toy, not how many of each. About five very popular
 #   toys, all with software, are the main gift of about half the world's children (counted by child, not by toy:
@@ -22,23 +24,25 @@
 # Joins:
 # - Day 15 (published): Amka called 225 red kinds "about 10% of the total Christmas delivery". Today shows that
 #   figure counted kinds, not what each kind is worth to the delivery.
-# - Day 17 (published): the story tablet's VEX statement did not hold up, and it tops Pell's list. It is the one
-#   of the five that has a name.
-# - Day 22's Gap is `slow-compliance`, the risk today's exercise lands on.
+# - None of the five toys is named, here or on Days 21 to 23 (Eddie, 2026-12-20). Day 17's story tablet, whose
+#   VEX statement did not hold up, is not said to be one of them.
+# - Day 10 (published): the Risk Catalog, version 1.1.0, two groups and four risks. Today's new risk makes it
+#   1.2.0. The policy (2026.12.18) does not list the new risk, as mitigated or accepted. Not addressed anywhere.
 # - Day 21 reuses today's audit id (`north-pole-audit-2026-12`) and target.
 # - Day 23 (Day 22 before the 2026-12-19 reshape, see `_plan/calendar.md`) leans on Sandabütz being accountable
 #   when he asks for the finding to come out.
 #
 # Claude's choices, not ruled. Change freely:
 # - The title, description and summary, rewritten 2026-12-19 when the rejected audit left the story.
-# - The reader finds the flawed count in a table exercise (Eddie, 2026-12-19: the protagonist reveals it); its
-#   two percentages are made up. A second exercise asks which published risk pulling the five brings on
-#   (`slow-compliance`).
+# - The table exercise for the count is gone (Eddie deleted it, 2026-12-20): the reader reveals the flawed count
+#   by asking the question in the story.
+# - The new risk's id, title and description (`held-back-toys`), and that Amka writes it, since the team owns
+#   the catalog.
 title: "December 20: Who Writes the Audit"
-description: "By the fire on Sunday, the audit gets its owner, and the first number you ask for is much worse than the one on the board."
-summary: "Names who owns a Gemara Audit Log: the owner's responsible, accountable and consulted roles, the stakeholders assigned to each role, and why the team being audited is the target and not the auditor. Then shows that counting failing products by kind hides what each one costs, which the Risk Catalog's severity records."
+description: "By the fire on Sunday, the audit gets its owner, and one missing line in the Risk Catalog shows the team that its number was wrong."
+summary: "Names who owns a Gemara Audit Log: the owner's responsible, accountable and consulted roles, the stakeholders assigned to each role, and why the team being audited is the target and not the auditor. Then adds a missing risk to the Risk Catalog: a risk belongs to a group and takes its appetite, and setting its severity means weighing real impact, which a count of failing products by kind hides."
 date: 2026-12-20
-draft: true
+draft: false
 authors: [revanite]
 tags: [gemara]
 image: /images/advent-of-gemara-og-v2.png
@@ -64,34 +68,56 @@ story: |
 
   “And I answer for it,” Sandabütz says, reading his own name. He doesn’t sound unhappy about it.
 
-  You open a new Audit Log on your tablet. Its summary will need one number, so you ask Amka for it.
+  “Before I start, you should know what an audit looks at,” you tell them. “Everything goes under the microscope, from the policy up.”
 
-  “Ninety-six kinds of toy, out of a thousand and twelve,” she says. “Under a tenth. Santa won’t mind keeping a few toys off the sleigh.”
+  You take one line of the policy to show them. *A toy that fails this gate stays off the sleigh until it’s patched.*
 
-  Before you write that down, you check it against the Risk Catalog.
+  “That line costs something,” you say. “Every toy it holds back is a gift that doesn’t go out. So the Risk Catalog should say how much of that you’re willing to accept.”
 
   {% include "appetite-field-multiple-choice.yaml" %}
 
-  The appetite for risk to the delivery is `Minimal`: the North Pole will accept almost none of it.
+  The Christmas Delivery group’s appetite is `Minimal`. The elves will accept almost no risk to the delivery.
 
-  A count of kinds can’t tell you how much of the delivery is held back. So you ask Sandabütz for the list of what every child asked for, and count each held-back toy by the children waiting for it.
+  Then you read the risks in that group. One is about the team being too slow. The other is about Santa cancelling. Neither is about a toy that the gate holds back.
 
-  {% include "count-by-toy-fill-in-the-blank.yaml" %}
+  “We never wrote that one down,” Amka says. She opens the catalog on her own screen and starts a new risk.
 
-  You turn the tablet around so the team can see it. Nobody speaks.
+  {% include "held-back-risk-fill-in-the-blank.yaml" %}
 
-  “The story tablet and four more,” Pell says at last. “Half the children in the world asked for one of those five.”
+  She stops at the last line. A risk needs a severity, and a severity weighs how likely the risk is against how much it would cost.
 
-  All five are held back for vulnerabilities that nobody has patched.
+  “Low,” she says. “We don’t want many toys held back, but only ninety-six kinds are, out of a thousand and twelve. That’s under a tenth. Santa won’t mind keeping toys off the sleigh, and a 10% decrease in energy next year will be a mild inconvenience.”
 
-  “Every one of those five has a log in the record store,” Oda says. “Why didn’t the logs tell us?”
+  It occurs to you then that she’s talking about toy types.
+
+  “Is there an even distribution of toys per type?”
+
+  “What do you mean?” Pell asks.
+
+  But Tov understands. His eyes light up.
+
+  “Ten percent of toy types could account for two percent of the toys delivered,” he says. “Or a lot... lot more.”
+
+  Everyone turns to Sandabütz.
+
+  “Oda, show us that list,” he says.
+
+  The group spends the next ten minutes looking over the list of 96 kinds of toy that are expected to be held back. You notice Pell and Oda beginning to mutter to each other, while stealing glances at their boss.
+
+  “Okay,” Oda says finally. “We cross-referenced the failing evaluation logs against the drafts of the shipping manifest, the list of what goes to each child. I admit this is bad.”
+
+  “Five toys,” Pell turns his laptop around to show five system identifiers. “Half the children in the world asked for at least one of these five toys.”
+
+  “This isn’t just bad,” Lily says in a very uncharacteristic tone. “This is beyond bad. It’s catastrophic. I haven’t seen anything like this since the year we missed Christmas.”
+
+  Oda recaps the situation. “These five are on the list slotted to be held back because they contain unpatched vulnerabilities. Unmaintained open source components.”
+
+  Sandabütz is becoming impatient. “Why didn’t we see this earlier?”
 
   {% include "logs-show-impact-true-false.yaml" %}
 
-  “I know I said Santa wouldn’t mind keeping a few toys off,” Amka says. “But *we* mind if half the deliveries are cancelled. That will leave us with half the energy to spread across all of the elves next year.”
+  “I know I keep saying that Santa won’t mind keeping a few toys off,” Amka says. “But *we* mind if half the deliveries are cancelled. That will leave us with half the energy to spread across all of the elves next year.”
 
-  {% include "pulled-toys-risk-multiple-choice.yaml" %}
+  {% include "held-back-severity-multiple-choice.yaml" %}
 
-  “Nobody is going to patch those for us,” Pell says. “Tomorrow we fork the code and fix it ourselves.”
-
-  Tomorrow you start collecting.
+  “These don’t have patches available. But if we don’t patch them, we’re gonna be seriously hurting next year,” Pell says. “We need a plan by tomorrow to get these toys on the sleigh.”
