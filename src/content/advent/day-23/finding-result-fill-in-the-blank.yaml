@@ -2,13 +2,16 @@
 # declared criteria document, plus the entries in it), `evidence`, and a recommendation with `required`.
 # The evidence is a Gemara artifact, so its type is the artifact type and `entry-id` may be used (Day 21).
 # `type: Finding` is printed, not a blank: the match before this one already gave it away.
-# Not vetted with cue yet. Made up, change freely: the ids, the time, the path, the wording.
+# Moved from the old Day 22 on 2026-12-19; ids renumbered after Tuesday's two results (RES-01, RES-02, REC-01).
+# STUB: not vetted with cue. The description's account of the 15th (two sweeps, builds outside the pipeline) and
+# the recommendation's text are the old draft's; they rest on Day 15, which this pass did not re-read.
+# Made up, change freely: the ids, the time, the path, the wording.
 type: fill-in-the-blank
 layout: code
 text: |
   results:
-    # ... RES-01, the Strength ...
-    - id: RES-02
+    # ... RES-01 and RES-02, Tuesday's two ...
+    - id: RES-03
       title: Thirty-eight toys were missing from the asset inventory
       type: Finding
       description: On December 15 the first sweep wrote no log for 38 of 1,012 toys, because their software was built outside the pipeline and had no bill of materials. The second sweep logged each as Failed. All 38 builds have since moved into the pipeline.
@@ -26,7 +29,7 @@ text: |
             entry-id: NP-INV-01.01
         # ... and the other thirty-seven ...
       recommendations:
-        - id: REC-01
+        - id: REC-02
           text: Keep loading the asset inventory’s list of toys from the assembly orders, and count the two against each other before every sweep.
           {required}: true
 decoys:

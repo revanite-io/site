@@ -1,4 +1,4 @@
-# The calendar's beat: Sandabütz wants the finding removed, and it stays. An audit with a finding can still
+# Moved from the old Day 22 on 2026-12-19. The calendar's beat: Sandabütz wants the finding removed, and it stays. An audit with a finding can still
 # support a yes. Teaches that a result reports what the evidence shows; what happened since belongs in its
 # description and recommendation.
 # Options render in file order, so the answer is not first.
@@ -13,4 +13,4 @@ options:
     answer: true
   - text: Keep it, but leave its evidence out so it reads more gently
     hint: A judgment with nothing under it is the one kind Santa can’t check. The evidence is what makes the rest of the audit believable too.
-correct: The Finding stays, with the fix written beside it. An audit that shows one thing that went wrong, how it was caught and what was done is easier to believe than one that claims nothing went wrong. It can still support a yes.
+correct: The Finding stays, with the fix written beside it. A result reports what the evidence shows, and the logs from the 15th still show it. An audit that says what went wrong, how it was caught and what was done about it can be checked against those logs, and it can still support a yes.

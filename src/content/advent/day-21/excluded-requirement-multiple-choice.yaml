@@ -1,0 +1,14 @@
+# Sets up Day 22's Gap: the Control Catalogs are criteria in their own right, so NP-INTAKE-02.01, which the
+# policy has excluded since Day 18, is still in view. Options render in file order, so the answer is not first.
+type: multiple-choice
+question: "Since Friday the policy has listed NP-INTAKE-02.01, intake speed, under its exclusions. Is that requirement still part of what your audit is held to?"
+options:
+  - text: No. The audit is held to the policy, and the policy leaves it out
+    hint: The policy is one of three documents in the first pile. Look at the other two, and ask which of them this requirement was written in.
+  - text: Yes. The SD Process Control Catalog is one of the criteria, and the requirement is still in it
+    answer: true
+  - text: No. A requirement that nothing checks can’t be audited
+    hint: An audit can say that nothing checks a requirement. Saturday’s sample did that for secret scanning.
+  - text: Yes, but only once Amka puts it back into the policy
+    hint: The policy doesn’t have to change. Another document in the first pile still holds this requirement.
+correct: The exclusion changes what the policy asks for. It doesn’t change the catalog. You named the catalog as criteria in its own right, so every requirement in it is still in view, including the one nobody checks.

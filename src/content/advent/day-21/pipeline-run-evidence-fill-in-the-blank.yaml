@@ -15,6 +15,7 @@ text: |
       - id: sd-toy-software-policy
         title: Policy for Toys with Software Built or Assembled at the North Pole
         version: "2026.12.18"
+      # ... the two Control Catalogs, the record store ...
       - id: sd-pipeline
         title: SD Build Pipeline
         version: "2026.12"

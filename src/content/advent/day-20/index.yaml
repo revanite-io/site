@@ -1,48 +1,42 @@
-# FIRST DRAFT by Claude (2026-12-15) from `_plan/calendar.md`. The prose is placeholder: plot beats only, to be
-# rewritten in the series voice. `draft: true` until Eddie has been through it.
+# Story by Eddie (2026-12-19), line edits by Claude. Exercise by Claude, reworked by Eddie (2026-12-19).
+# `draft: true` until Eddie releases it.
 #
-# Goal: the rules an Audit Log must pass, and who owns the audit.
+# Goal: who owns the audit, and the false win: counted by child, half the world is waiting for a held-back toy.
+#
+# PLACEHOLDER by Claude (2026-12-19), for Eddie to rewrite: everything between the two exercises' includes and the
+# last line. Plot beats only. Amka's discovery line is Eddie's wording (2026-12-19). Made up there: the check against the Risk Catalog's
+# appetite, Sandabütz holding the list of what the children asked for, Pell's two lines and Oda's question.
 #
 # Rulings this follows:
 # - The auditor is the reader (Eddie, 2026-12-13).
-# - The puzzle file is `public/advent-of-gemara/rejected-audit.yaml`. Its last recommendation had no `id`, which read
-#   as a fifth fault (calendar); it now has `id: REC-02`.
+# - No code block outside a code exercise (Eddie, 2026-12-19).
+# - "The sleigh" stays singular (Eddie, 2026-12-19): there are several, the elves say it figuratively, and a
+#   later day reveals that.
+# - No toy work today (Eddie, 2026-12-18). The board still says 96 on Monday.
+# - The false win (Eddie, 2026-12-19): Amka counted kinds of toy, not how many of each. About five very popular
+#   toys, all with software, are the main gift of about half the world's children (counted by child, not by toy:
+#   the delivery is for every child and most of it has no software), and all five are pulled for unpatched
+#   vulnerabilities. Santa is fine if they are pulled; the elves are not. The fix is forked and fixed code, and
+#   the audit records it (see `_plan/calendar.md`).
 #
-# - The page shows a trimmed copy of the file above the first exercise (Eddie, 2026-12-18); the link stays for
-#   the whole file. The block has no `vet=`, since it must fail.
-# - No toy work today (Eddie, 2026-12-18). The board says 96 on Monday, and Days 21 and 22 carry the drop to 4.
-#
-# Joins to Day 19:
-# - Saturday's sample was shown rendered, and Pell said any artifact converts to a pretty format. Today is the
-#   first raw Audit Log file in the series. Nothing was validated on Saturday, so Oda's "Yesterday's audit
-#   passed" below has nothing behind it yet.
-# - Two of the four faults apply Saturday's exercises (the four types, `required` as true or false). The fourth
-#   builds on Saturday's reference question: criteria and results point at a reference by id.
-# - Saturday ended on "How many results?" That is answered on Days 21 and 22, not today.
-#
-# Joins to Day 21:
-# - Today makes the reader the auditor and gives the audit its id (`north-pole-audit-2026-12`), author and
-#   target. Day 21's evidence exercise shows the same head.
-# - Today's rule that a result cites declared criteria is the twin of Day 21's rule that evidence cites a
-#   declared source.
-# - Sandabütz is accountable and the reader is responsible. Day 22 leans on that when he asks for the finding
-#   to come out.
-#
-# Checked 2026-12-18 against Gemara main (420cb57): the file fails and the four fixes make it pass; the owner
-# exercise passes filled in, and its `sd-team` and `software-development` decoys fail. `cue vet` reports the bad
-# type and the bad `required` first. The shared id and the undeclared criteria show only once those two are fixed.
-#
-# Prose that contradicts earlier days, for Eddie's pass:
-# - "which nobody does on a Sunday": Amka had a laptop at the fire on Day 6, and Day 13's pipeline was built there.
-# - "Last week I pulled my own VEX statement": that was Saturday the 12th (Day 12), eight days ago.
+# Joins:
+# - Day 15 (published): Amka called 225 red kinds "about 10% of the total Christmas delivery". Today shows that
+#   figure counted kinds, not what each kind is worth to the delivery.
+# - Day 17 (published): the story tablet's VEX statement did not hold up, and it tops Pell's list. It is the one
+#   of the five that has a name.
+# - Day 22's Gap is `slow-compliance`, the risk today's exercise lands on.
+# - Day 21 reuses today's audit id (`north-pole-audit-2026-12`) and target.
+# - Day 23 (Day 22 before the 2026-12-19 reshape, see `_plan/calendar.md`) leans on Sandabütz being accountable
+#   when he asks for the finding to come out.
 #
 # Claude's choices, not ruled. Change freely:
-# - "Why must a result cite declared criteria" is prose, not an exercise.
-# - Sandabütz is accountable for the audit; the SD team is its target.
-# - The link to the raw file is for readers who want to find the faults themselves first.
-title: "December 20: The Rejected Audit"
-description: "Oda doesn’t trust a format she has only seen pass, so you hand her an audit with four things wrong with it."
-summary: "Finds and fixes four schema faults in a rejected Gemara Audit Log (an unknown result type, a non-boolean required flag, a duplicate result id, and a result citing undeclared criteria), then names the audit's owner and stakeholders."
+# - The title, description and summary, rewritten 2026-12-19 when the rejected audit left the story.
+# - The reader finds the flawed count in a table exercise (Eddie, 2026-12-19: the protagonist reveals it); its
+#   two percentages are made up. A second exercise asks which published risk pulling the five brings on
+#   (`slow-compliance`).
+title: "December 20: Who Writes the Audit"
+description: "By the fire on Sunday, the audit gets its owner, and the first number you ask for is much worse than the one on the board."
+summary: "Names who owns a Gemara Audit Log: the owner's responsible, accountable and consulted roles, the stakeholders assigned to each role, and why the team being audited is the target and not the auditor. Then shows that counting failing products by kind hides what each one costs, which the Risk Catalog's severity records."
 date: 2026-12-20
 draft: true
 authors: [revanite]
@@ -50,83 +44,54 @@ tags: [gemara]
 image: /images/advent-of-gemara-og-v2.png
 
 story: |
-  Sunday, the fire again. Oda has brought her laptop, which nobody does on a Sunday.
+  It’s Sunday morning, and the team sits around the fire again.
 
-  “Yesterday’s audit passed,” she says. “Everything you show us passes. Last week I pulled my own VEX statement out of the store to watch the plugin fail. I’d like to watch this fail too.”
+  Their conversation falls to a hush when you walk in, and Sandabütz speaks directly to you.
 
-  You hand her [an audit that was rejected](/advent-of-gemara/rejected-audit.yaml). It’s the same project as yesterday’s, with three results in place of one, and the schema turns it away.
+  “It’s finally dawned on me that this next part is the real reason that Santa wanted you here,” he says as you grab your breakfast.
 
-  She reads it line by line, with Sandabütz reading over her shoulder.
+  He continues as soon as you sit down. “Santa has a lot riding on this delivery. We all do, but not as much as him.”
 
-  ```yaml
-  # ... metadata, target, summary ...
-  criteria:
-    - reference-id: osps-baseline-2026-08
-  results:
-    - id: RES-01
-      title: Primary branch is protected
-      type: Strength
-      # ... description ...
-      criteria-reference:
-        reference-id: osps-baseline-2026-08
-        # ... entries ...
-      evidence:
-        - id: EV-01
-          collected-at: 2026-11-25T12:35:11Z
-          # ... type, source ...
-    - id: RES-02
-      title: Secret scanning could not be confirmed
-      type: Gaps
-      # ... description ...
-      criteria-reference:
-        reference-id: osps-baseline-2026-08
-        # ... entries ...
-      evidence:
-        - id: EV-02
-          collected-at: 2026-11-25T12:35:11Z
-          # ... type, source ...
-      recommendations:
-        - id: REC-01
-          text: Declare secret scanning in the project's Security Insights file, or give the evaluator a token that can read it.
-          required: "yes"
-    - id: RES-02
-      title: Required status checks are unclear
-      type: Gap
-      # ... description ...
-      criteria-reference:
-        reference-id: osps-baseline
-        # ... entries ...
-      evidence:
-        - id: EV-03
-          collected-at: 2026-11-25T12:35:11Z
-          # ... type, source ...
-      recommendations:
-        - id: REC-02
-          text: Mark the checks that must pass as required in the branch ruleset.
-  ```
+  Pell interrupts Sandy’s stream of thought. “Indirectly, we’re all pretty screwed if this goes sideways for Santa.”
 
-  {% include "four-faults-multiple-select.yaml" %}
+  Sandabütz throws him an annoyed glance, but accepts the point. “Yes, our entire way of life will go back to the way it was before we met Sinter Klaas.”
 
-  “None of those is about whether the auditor was right,” Oda says.
+  “My point is that Santa doesn’t want to leave anything to chance,” Sandabütz says. “So he brought you here to make sure it’s done right. He brought you here as a coach, but also as an auditor.”
 
-  You agree. A schema can’t tell a good opinion from a bad one. It can tell whether each judgment is one a reader can follow.
-
-  She fixes the file where she sits.
-
-  {% include "fixes-fill-in-the-blank.yaml" %}
-
-  Sandabütz is stuck on the last fault. “Why does it matter what the criteria are called?”
-
-  You tell him a result is a judgment against something. The `criteria` list at the top of an audit says against what. A result that points anywhere else is an opinion measured against a document the audit never said it was using, and nobody reading it could check the work.
-
-  He thinks about that for a while. Then he asks what he came to ask.
-
-  “So who writes ours? Not the team. I can’t hand Santa their own opinion of themselves.”
-
-  All the elves look at you, the way they have since your first day here.
+  Oda picks up his thought. “So if we want to do this right, you have to do the audit. We can’t grade our own homework if we want Santa to get on that sleigh.”
 
   {% include "audit-owner-fill-in-the-blank.yaml" %}
 
   “And I answer for it,” Sandabütz says, reading his own name. He doesn’t sound unhappy about it.
+
+  You open a new Audit Log on your tablet. Its summary will need one number, so you ask Amka for it.
+
+  “Ninety-six kinds of toy, out of a thousand and twelve,” she says. “Under a tenth. Santa won’t mind keeping a few toys off the sleigh.”
+
+  Before you write that down, you check it against the Risk Catalog.
+
+  {% include "appetite-field-multiple-choice.yaml" %}
+
+  The appetite for risk to the delivery is `Minimal`: the North Pole will accept almost none of it.
+
+  A count of kinds can’t tell you how much of the delivery is held back. So you ask Sandabütz for the list of what every child asked for, and count each held-back toy by the children waiting for it.
+
+  {% include "count-by-toy-fill-in-the-blank.yaml" %}
+
+  You turn the tablet around so the team can see it. Nobody speaks.
+
+  “The story tablet and four more,” Pell says at last. “Half the children in the world asked for one of those five.”
+
+  All five are held back for vulnerabilities that nobody has patched.
+
+  “Every one of those five has a log in the record store,” Oda says. “Why didn’t the logs tell us?”
+
+  {% include "logs-show-impact-true-false.yaml" %}
+
+  “I know I said Santa wouldn’t mind keeping a few toys off,” Amka says. “But *we* mind if half the deliveries are cancelled. That will leave us with half the energy to spread across all of the elves next year.”
+
+  {% include "pulled-toys-risk-multiple-choice.yaml" %}
+
+  “Nobody is going to patch those for us,” Pell says. “Tomorrow we fork the code and fix it ourselves.”
 
   Tomorrow you start collecting.

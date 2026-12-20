@@ -1,0 +1,14 @@
+# A field-level refresher of Day 4 (where appetite lives), placed where the reader checks Amka's number against
+# the Risk Catalog. Pairs with the later exercise on the risk's severity. Day 10's Risk Catalog has `appetite` on
+# each group (`christmas-delivery`: Minimal) and `severity` on each risk; Day 4 taught severity as impact and
+# likelihood together. Options render in file order, so the answer is not first.
+type: multiple-choice
+question: "Which part of the Risk Catalog says how much risk to the delivery the North Pole will accept?"
+options:
+  - text: "The `severity` on each risk"
+    hint: Severity weighs one risk, its impact and its likelihood together. It ranks the risks. It doesn’t say how much of them the North Pole will put up with.
+  - text: "The `appetite` on the risk’s group"
+    answer: true
+  - text: "The `description` on each risk"
+    hint: A description says what the risk is. Look for the field that says how much of it is acceptable.
+correct: Appetite is set once for a whole group of risks, and every risk in the Christmas Delivery group shares it.

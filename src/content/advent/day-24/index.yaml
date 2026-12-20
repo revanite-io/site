@@ -1,22 +1,21 @@
-# FIRST DRAFT by Claude (2026-12-15). The prose is placeholder: plot beats only, to be rewritten in the series
-# voice. `draft: true` until Eddie has been through it.
+# Story by Claude (2026-12-19), to `_plan/days-21-24-brief.md`. Exercises moved from the old Day 23.
+# `draft: true` until Eddie releases it. The choice and the two bracketed placeholder blocks are Eddie's, kept
+# exactly as they were.
 #
-# Goal: a celebratory recap (Eddie, 2026-12-15). The work was finished yesterday; today the sleigh leaves, the
-# monitoring policy takes over at midnight, and Santa keeps Day 1's promise.
+# Goal: Santa reads the audit, and every question he asks is answered by one document a layer down, as far as the
+# law. The four red kinds are answered for by the policy's own line. A good audit doesn't claim nothing can go
+# wrong. Then Christmas Eve: Lily's monitoring policy takes over at midnight, and the sleigh leaves.
 #
-# Rulings this follows:
-# - Santa keeps Day 1's promise ("I promise to tell you how we pull off the Christmas distribution... it'll blow
-#   your stockings off"). That scene is Eddie's to write: both branches below are marked placeholders.
-# - At midnight the December policy's timelines end and the monitoring policy takes over (Days 5, 10, 18).
-# - After Christmas the monitoring is Lily's shift's work.
-#
-# Claude's choices, not ruled. Change freely:
-# - Only one quiz exercise, plus the ending's choice. A celebration day seemed the wrong place for four. The
-#   calendar's "does a clean audit mean no vulnerabilities" moved to Day 23, where Santa asks it.
-# - The framed audit, and the elves' send-off.
+# Made up, change freely:
+# - Santa's office (small, warm), the SD team waiting in the corridor, and the hour the questions take.
+# - Santa's lines, and Sandabütz's answer for the Finding ("I asked to have it taken out... I'm glad I was").
+# - Santa asking about the Gap, and whether any of the four red kinds is one of the five (none is).
+# - Lily arriving in the afternoon, already holding the intake recommendation, and her lines.
+# - The sleighs beat: a long row of them on the ice, and Pell's answer. No count is given.
+# - Santa quotes the summary as "with two exceptions", which is Day 23's scramble. Change both together.
 title: "December 24: Christmas Eve"
-description: "The sleigh is loaded, the work is done, and Santa has a promise to keep."
-summary: "Recaps the whole Gemara model through one completed program: which artifact did which job (Audit Log, Evaluation Log, Policy, Risk Catalog, Control Catalog, Threat Catalog, Guidance Catalog), and the handover from a pre-release policy to a monitoring policy at the moment of release."
+description: "Santa reads one page, and then asks questions until he reaches the law."
+summary: "Walks a decision-maker through a Gemara audit from the top down: each question answered by one artifact (Audit Log, Evaluation Log, Policy, Control Catalog, Threat Catalog, Guidance Catalog), how a policy's non-compliance rule answers for products that still fail, what a favourable audit does and does not claim, and the handover from a pre-release policy to a monitoring policy at the moment of release."
 date: 2026-12-24
 draft: true
 authors: [revanite]
@@ -24,23 +23,87 @@ tags: [gemara]
 image: /images/advent-of-gemara-og-v2.png
 
 story: |
-  On Christmas Eve nobody comes to get you, and nobody needs to. You walk down to the SD building on your own, past workshops where the towers of held-back crates are gone.
+  On Thursday morning the whiteboard says 4, and nobody expects it to change.
 
-  The whiteboard has been wiped clean, and nobody has written a number on it. There’s a second frame beside the policy by the door. It’s the first page of your audit, and Sandabütz has hung it slightly crooked.
+  Santa’s office is smaller than you expected, and warmer.
 
-  The team is eating cookies at ten in the morning. Lily is with them, with the monitoring policy open on her knees. At midnight the December policy’s timelines end and hers begin.
+  Sandabütz stands in front of the desk with the audit. You stand a step behind him. The SD team waits in the corridor, pretending not to listen.
 
-  “Walk me through the shelf one more time,” she says. “I wasn’t here for most of it.”
+  Santa reads the summary and nothing else. Then he sets the tablet down.
 
-  {% include "what-it-was-for-fill-in-the-blank.yaml" %}
+  “*With two exceptions*,” he says. “I’ll come back to those. First, tell me how you know any of this.”
 
-  “And tonight it’s the same documents,” Lily says. “Just a different policy on top.”
+  He starts at the top of the audit. Each answer he gets is one document, and each document sits one layer below the last.
 
-  That’s exactly it. The catalogs stay, and so do the asset inventory and the record store. The gate becomes a remediation, and the sweep runs every day over toys that are under trees. If something is published in January, her shift will know by morning which toys carry it.
+  {% include "santa-questions-match-pairs.yaml" %}
 
-  Pell gives you the bear. It’s the one from the shelf by the door, with Oda’s statement still tucked under its arm, though it hasn’t needed one since the patch. Oda says nothing, which from Oda is a compliment. Amka shakes your hand for slightly too long.
+  The questions take most of an hour.
 
-  At dusk the whole of the North Pole is out on the ice. The sleigh is loaded. Four kinds of toy are not on it, and nobody had to argue about which.
+  At the bottom of the stack is the regulation itself. Santa reads the clause that the first guideline points to, moving his lips.
+
+  “The finding,” he says at last.
+
+  Sandabütz doesn’t look at you.
+
+  “Thirty-eight toys had no bill of materials,” he says. “Our own check found them on the fifteenth, in a day. All thirty-eight are fixed. I asked to have it taken out of that document, and I was told no. I’m glad I was.”
+
+  Santa looks at him for a long moment.
+
+  “And the gap?” he asks.
+
+  You tell him that nothing checks how fast intake decisions are made. The fix is required, and it goes into the policy that takes over tonight.
+
+  Santa nods, and picks the tablet up again.
+
+  “Your summary says four kinds of toy are still red.”
+
+  {% include "red-toys-multiple-choice.yaml" %}
+
+  “Four kinds, out of a thousand and twelve,” Santa says slowly. “Is any of them one of the five?”
+
+  “None,” Sandabütz says. “All five have been green since yesterday.”
+
+  Santa weighs the tablet in his hand.
+
+  “So this tells me that nothing on my sleigh can hurt anyone.”
+
+  {% include "clean-audit-true-false.yaml" %}
+
+  You tell him exactly what the audit says, and what it doesn’t.
+
+  A good audit doesn’t claim that nothing can go wrong. This one says the team did what its policy says, and it shows him where to check.
+
+  He listens to all of it.
+
+  “Then yes,” Santa says. He stands, and the room gets smaller. “They’ll get their delivery. All of it but four.”
+
+  Sandabütz lets out a long breath.
+
+  Out in the corridor somebody drops something. Pell says “Sorry!” and Oda says “Shh!”, and then Amka laughs.
+
+  “I believe I owe you something,” Santa says to you. “Find me tonight.”
+
+  The afternoon belongs to the elves.
+
+  Lily comes to the SD building with the monitoring policy under her arm. At midnight the December policy’s timelines end, and hers begin.
+
+  “The catalogs stay the same, and so does the record store,” she says. “Only the policy on top changes.”
+
+  Under her policy the gate becomes a remediation, and the sweep runs every day over toys that are already under trees.
+
+  Amka opens her notebook to Tuesday’s recommendation. Lily holds up a hand before she can read it out.
+
+  “Intake speed,” Lily says. “It’s already in my draft for January.”
+
+  At dusk, the whole of the North Pole is out on the ice.
+
+  You stop walking when you see it. There isn’t one sleigh on the ice. There is a long row of them, and every one is loaded.
+
+  “You’ve all said *the sleigh* for a month,” you say to Pell.
+
+  “It’s a figure of speech,” Pell says. “We’ve always said it that way. Did you think it all fit on one?”
+
+  Four kinds of toy are not on the sleigh, and nobody had to argue about which.
 
   Santa finds you in the crowd.
 
@@ -58,6 +121,8 @@ story: |
 
   {% endif %}
 
-  The sleigh lifts. Somewhere behind you, at exactly midnight, one policy ends and another begins, and the first sweep of the new one starts to run.
+  The sleigh lifts.
+
+  At exactly midnight, the December policy ends and Lily’s begins. The first sweep of the new one starts to run.
 
   Merry Christmas.

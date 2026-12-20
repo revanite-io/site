@@ -1,0 +1,37 @@
+# One complete #AuditResult, the design review's Gap. Teaches that a result points into one of the declared
+# criteria down to the entry, cites what it rests on, and marks its fix as mandatory with `required`.
+# `type: Gap` is printed, not a blank: the question before this one already gave it away.
+# The ids, the control's facts and the policy's version are published (Days 10 and 18).
+# Made up, change freely: the result's id and title, the evidence id and time, the wording.
+# STUB: the evidence. Nothing checks this requirement, so the only thing to cite is the policy that excludes it.
+# Unsure whether a Gap needs evidence at all, and whether `type: Policy` is how a policy is cited as evidence.
+# STUB: not vetted with cue.
+type: fill-in-the-blank
+layout: code
+text: |
+  results:
+    - id: RES-01
+      title: Nothing checks intake speed, and the policy calls its risk mitigated
+      type: Gap
+      description: The threat NP-THR-02 is answered by the control NP-INTAKE-02. The policy has excluded that control's only requirement since version 2026.12.18, because nothing checks it. Only NP-TIME-01 still names the threat. The policy still lists the risk slow-compliance as mitigated.
+      criteria-reference:
+        reference-id: {sd-process-controls}
+        entries:
+          - reference-id: {NP-INTAKE-02.01}
+      evidence:
+        - id: policy-exclusions
+          type: Policy
+          collected-at: 2026-12-22T09:40:00Z
+          source:
+            reference-id: {sd-toy-software-policy}
+      {recommendations}:
+        - id: REC-01
+          text: Name what runs the intake speed check in the monitoring policy, starting in January.
+          required: {true}
+decoys:
+  north-pole-controls: That catalog is about the toys. Intake is part of the team’s own process, which has a catalog of its own.
+  NP-TIME-01.01: That requirement is still checked, once a week. The one nobody checks is the one the policy excludes.
+  "false": Left false, the recommendation is only advice. You’re insisting on this one.
+  summary: The summary is one field at the top of the audit. What should be done about a single result sits under that result.
+correct: The result is held to the requirement in the process catalog, since the catalog is one of the criteria in its own right. What it rests on is the policy, which is where the exclusion is written. And the fix is marked as required, so it can’t be read as advice.
+hint: Some words are in the wrong blanks. The result is held to an entry in the team’s process catalog. What shows the exclusion is the document that makes it. The last two blanks say what must be done, and that it’s mandatory.

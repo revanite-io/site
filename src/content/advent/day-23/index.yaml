@@ -1,24 +1,24 @@
-# FIRST DRAFT by Claude (2026-12-15). The prose is placeholder: plot beats only, to be rewritten in the series
-# voice. `draft: true` until Eddie has been through it.
+# Story by Claude (2026-12-19), to `_plan/days-21-24-brief.md`. Exercises moved from the old Day 22 and reworked.
+# `draft: true` until Eddie releases it.
 #
-# Goal: Santa reads the audit; every question he asks is answered one layer down, all the way to the law.
+# Goal: the operation review. The auditor reads the logs and runs against the policy and writes what they show
+# (a Finding, a Strength, an Observation), records the five toys' fix as a result of its own, writes the summary
+# last, and keeps a Finding that has since been fixed.
 #
-# Rulings this follows:
-# - Eddie, 2026-12-15: the audit with Santa is Day 23, not Christmas Eve ("we would not want to do final checks
-#   literally while trying to leave"). Day 24 is a celebratory recap. This is the calendar's old Day 24, moved.
-# - Santa asks about the red count: each toy still red is answered for (calendar).
-# - Sandabütz answers for the finding himself.
-# - Santa's Day 14 line: "Get me that audit, and they'll get their complete delivery. But for everyone's sake,
-#   make sure it's right."
+# STUB: the remediation result's type is not ruled. The story gives it `Strength` in one line ("You give it the
+# type Strength."). No exercise depends on it. Change that line, or cut it, once it is ruled.
 #
-# Claude's choices, not ruled. Change freely:
-# - The setting (Santa's office, with the SD team waiting outside).
-# - Four kinds of toy stay off the sleigh. Santa accepts that (Day 14: "I can botch parts of my deliveries if
-#   needed"). If Eddie wants zero, Day 22's summary sentence changes too.
-# - Santa keeps Day 1's promise tomorrow, not today.
-title: "December 23: Santa Reads the Audit"
-description: "Sandabütz carries the audit into Santa’s office, and Santa asks questions until he reaches the law."
-summary: "Walks a decision-maker through a Gemara audit from the top down: each question answered by one artifact (Audit Log, Evaluation Log, Policy, Control Catalog, Threat Catalog, Guidance Catalog), how a policy's non-compliance rule answers for products that still fail, and what a favourable audit does and does not claim."
+# Made up, change freely:
+# - The board: 31 in the morning, 26 once the five are green, 4 by nine at night.
+# - The times: the story tablet goes green a little after two, the other four an hour later.
+# - Pell and Oda working at Pell's desk, and Amka's line about holding the last four.
+# - The summary's wording, here and in the scramble ("The team followed its policy with two exceptions."), and
+#   its last sentence with the count as of December 23.
+# - Sandabütz carries the audit on a tablet (Day 19: Pell says to bring Santa a digital copy).
+# - In the exercises: see each file's comment.
+title: "December 23: What the Evidence Shows"
+description: "The five toys half the world is waiting for go green, and Sandabütz asks you to leave one result out."
+summary: "Writes the operation results of a Gemara Audit Log: classifying what the evidence shows as a Strength, Finding or Observation, building one complete result with a criteria reference, evidence and a required recommendation, recording a remediation as a result whose evidence cites the passing logs, writing the summary last, and keeping a finding that has since been fixed."
 date: 2026-12-23
 draft: true
 authors: [revanite]
@@ -26,42 +26,78 @@ tags: [gemara]
 image: /images/advent-of-gemara-og-v2.png
 
 story: |
-  Santa’s office is smaller than you expected, and warmer. Sandabütz stands in front of the desk with the audit. You stand a step behind him. The SD team is in the corridor, pretending not to listen.
+  On Wednesday morning the whiteboard says 31.
 
-  Santa reads the first page, which is the summary, and nothing else. Then he puts it down.
+  None of the five popular toys is green yet. Pell and Oda are both at Pell’s desk, and neither of them looks up.
 
-  “*With one finding and one gap,*” he says. “I’ll come back to that. First tell me how you know any of this.”
+  You open the second pile. Today is the operation review: you read the logs and the runs against the policy, and write down what they show.
 
-  He starts at the top and doesn’t stop until he runs out of documents.
+  The morning goes by in logs.
 
-  {% include "santa-questions-match-pairs.yaml" %}
+  By noon you have three statements. Each one is about something everyone in the room watched happen.
 
-  It takes most of an hour. You answer some of it and Sandabütz answers more than you expected. At the bottom of the stack is the regulation itself, and Santa reads the clause the first control points to, moving his lips.
+  {% include "results-to-types-match-pairs.yaml" %}
 
-  “The finding,” he says at last.
+  Each statement has to be written out as a full result. You start with the one that will get the most attention.
 
-  Sandabütz doesn’t look at you. “Thirty-eight toys had no bill of materials. Our own check found them on the fifteenth, in a day. All thirty-eight are fixed. I asked to have it taken out of that document, and I was told no. I’m glad I was.”
+  {% include "finding-result-fill-in-the-blank.yaml" %}
 
-  Santa looks at him for a long moment, and then at you.
+  The Strength needs no recommendation. The Observation gets none either, since the policy never asked for an Enforcement Log.
 
-  “And your summary says four are still red.”
+  A little after two o’clock, Pell stands up.
 
-  {% include "red-toys-multiple-choice.yaml" %}
+  “The story tablet is green,” he says.
 
-  “Four kinds, out of a thousand and twelve,” Santa says slowly. “I’ve had worse years.”
+  An hour later, the other four are green too.
 
-  He picks the audit up again and weighs it in his hand.
+  Amka wipes the number off the whiteboard and writes 26.
 
-  “So this tells me that nothing on my sleigh can hurt anyone.”
+  Pell brings you what you asked for on Monday. He has five passing Evaluation Logs, one for each toy, each written by the plugin and filed in the record store.
 
-  {% include "clean-audit-true-false.yaml" %}
+  An Audit Log has no field for a remediation.
 
-  You tell him exactly what it says and what it doesn’t. He listens to all of it. He seems to trust the answer more for having an edge to it.
+  {% include "remediation-result-multiple-choice.yaml" %}
 
-  “I wanted somebody to tell me it was right,” he says. “You’ve made sure I can check.” He stands, and the room gets smaller. “They’ll get their delivery. All of it but four.”
+  So you record this one as a result of its own.
 
-  Sandabütz lets out a breath he has apparently been holding since November.
+  The result says that the gate held back the five toys, that the SD team forked the code and fixed it, and that the new logs pass. Its evidence cites those five logs.
 
-  Out in the corridor somebody drops something, and Pell’s voice says “Sorry!” and Oda’s says “Shh!”, and Amka, for the first time since you met her, laughs.
+  You give it the type Strength.
 
-  “Tomorrow,” Santa says to you, with the beginning of a smile, “I believe I owe you something.”
+  The team keeps working into the evening, and the number keeps changing.
+
+  At nine o’clock that night, the whiteboard says 4.
+
+  “Those four won’t make it,” Amka says. “I would sooner hold them back than rush them.”
+
+  Now you can write the summary. It comes last, because every word in it needs a result underneath.
+
+  {% include "summary-sentence-scramble.yaml" %}
+
+  The next two sentences name the exceptions: the Finding, which is fixed, and Tuesday’s Gap, with its required fix due in January.
+
+  You check the last sentence against the whiteboard before you write it: *As of December 23, four kinds of toy have no passing log and stay off the sleigh until they do.*
+
+  Sandabütz arrives as you finish, and reads the whole audit twice.
+
+  He puts a long finger on the Finding.
+
+  “Thirty-eight toys,” he says. “They’re fixed. Every one of them has a bill of materials now. Take it out.”
+
+  {% include "delete-finding-multiple-choice.yaml" %}
+
+  “I’m accountable for this document,” he says. “I’m the one who answers for it to Santa.”
+
+  You tell him that’s true, and that you’re the one responsible for what it says.
+
+  The logs from the 15th are still in the record store, where anyone can read them. If the audit hides a fault because it was fixed, nobody can check the audit against them.
+
+  He doesn’t like it. He reads the description again, as far as *have since moved into the pipeline*, and likes it slightly more.
+
+  “He’ll ask me about it,” he says.
+
+  “Then you’ll have an answer,” Amka says from the whiteboard. “We found it ourselves, in a day, with our own check.”
+
+  Sandabütz picks up the tablet with the audit on it.
+
+  “Tomorrow,” he says, and goes.

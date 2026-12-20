@@ -1,9 +1,12 @@
-# The head of the North Pole audit. Teaches `owner` on an #AuditLog: a RACI of role ids, with the roles, parties
-# and assignments under `stakeholders`, the shape Day 10's policy used under `contacts`. When `owner` is set,
-# every role it names must be declared in `stakeholders.roles` (auditlog.cue).
-# The auditor is the reader (Eddie, 2026-12-13).
-# Passes `cue vet` filled in, against Gemara main (420cb57, 2026-12-18). Made up, change freely: the audit's id and date, the reader's party id and name, the
-# `auditor` role, and the target (the SD team, type Group; Gemara main has `Group`, the published v1.6.0 may not).
+# The head of the North Pole audit. Teaches `owner` on an #AuditLog: a RACI of role ids (`responsible`,
+# `accountable`, `consulted`), with the roles, parties and assignments under `stakeholders`, the shape Day 10's
+# policy used under `contacts`. Every role `owner` names must be declared in `stakeholders.roles` (auditlog.cue).
+# The auditor is the reader (Eddie, 2026-12-13). The three role blanks, `consulted` and the team's names are
+# Eddie's (2026-12-19).
+# NOT VETTED in this shape. An earlier version passed `cue vet` against Gemara main (420cb57, 2026-12-18) with the
+# parties and roles written out; `consulted` is in #RACI on main (93f27b5).
+# Made up, change freely: the audit's id, the reader's party id and name, the role ids, and the target (type
+# Group; Gemara main has `Group`, the published v1.6.0 may not).
 type: fill-in-the-blank
 layout: code
 text: |
@@ -12,34 +15,32 @@ text: |
     type: {AuditLog}
     # ... gemara-version, description, mapping-references ...
     author:
-      id: outside-expert
-      name: The outside expert
+      id: human-consultant
+      name: The human consultant
       type: Human
   {owner}:
     responsible:
       - {auditor}
     accountable:
-      - operations-officer
+      - {operations-officer}
+    consulted:
+      - {sd-team}
   stakeholders:
-    parties:
-      - id: outside-expert
-        name: The outside expert
-        type: Human
-      - id: sandabutz
-        name: Sandabütz
-        type: Human
-    roles:
-      - id: auditor
-        title: Auditor
-      - id: operations-officer
-        title: Christmas Operations Officer
+    # ... parties and roles ...
     assignments:
       - role-id: auditor
         party-ids:
-          - {outside-expert}
+          - human-consultant
       - role-id: operations-officer
         party-ids:
           - sandabutz
+      - role-id: sd-team
+        party-ids:
+          - amka
+          - oda
+          - pell
+          - lily
+          - tov
   target:
     id: sd-team
     name: North Pole SD Team
@@ -47,7 +48,5 @@ text: |
 decoys:
   contacts: That’s the policy’s word for this list. An audit calls it something else, since somebody has to answer for the audit itself.
   EvaluationLog: An Evaluation Log is what the plugin writes, one check at a time. This document is the opinion over all of them.
-  sd-team: The SD team’s work is what’s being audited, which is why it’s the target at the bottom. Somebody else has to do the judging.
-  software-development: That role is in the policy, for the team that does the work. The audit needs a role for whoever judges it.
-correct: The audit names who writes it and who answers for it, the same way the policy did. You’re responsible for the audit. Sandabütz is accountable, since he’s the one who carries it to Santa. The team whose work is being judged is the target, and isn’t marking its own homework.
-hint: Some words are in the wrong blanks. `responsible` and `accountable` hold role ids, and each role is then assigned to a party. The auditor is you.
+correct: You’re responsible for the audit. Sandabütz is accountable, since he’s the one who carries it to Santa. The SD team is consulted, because you’ll need their answers, but their work is the target, so they aren’t grading their own homework.
+hint: Some words are in the wrong blanks. The three lists under the fourth blank each hold a role id. You do the audit, Sandabütz answers for it, and the team answers your questions.

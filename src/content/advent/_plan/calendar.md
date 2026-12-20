@@ -153,13 +153,67 @@ source of truth and lists what was made up. Eddie's rulings of 2026-12-15 that c
 | 17 (Thu) | The Second Read | A manual check is logged in the same shape as a machine's. | why not Needs Review, Oda's log (code), same schema true/false |
 | 18 (Fri) | Two Policies (retitle) | The gate policy's revision (version, executors, intake speed excluded); the monitoring policy swaps Gate for Remediation. | the revision (code), why a version, plans are optional (true/false), the exclusion (code), monitoring policy (code) |
 | 19 (Sat) | Reading an Audit | How to read an Audit Log. | five parts, four result types, what marks a fix required |
-| 20 (Sun) | The Rejected Audit | The rules an Audit Log must pass, and who owns the audit. | four faults, the fixes (code), owner and stakeholders (code) |
+| 20 (Sun) | Who Writes the Audit | Who owns the audit. The rejected-audit exercises were dropped (Eddie, 2026-12-19: trivial). | owner and stakeholders (code) |
 | 21 (Mon) | Criteria and Evidence | Criteria versus evidence; evidence need not be Gemara. The scare: still 96 red, two days. | criteria/evidence sort, pipeline-run evidence (code), `entry-id` |
 | 22 (Tue) | Writing the Results | Evidence becomes four typed results; the finding stays. | facts to types, one full result (code), delete the finding?, summary scramble |
 | 23 (Wed) | Santa Reads the Audit | Every question Santa asks is answered one layer down. | questions to documents, `non-compliance` for the red toys, what a clean audit claims |
 | 24 (Thu) | Christmas Eve | Celebratory recap; the monitoring policy takes over; Santa's promise (Eddie's to write). | which document did which job (table), ending `choice` |
 
 The red count across the drafts (all made up): 225 (Day 15), 171, 96 (Friday, and still 96 on Monday: flat over the weekend, Eddie 2026-12-18), 4. Four kinds of toy stay off the sleigh.
+
+### Days 22 to 24 reshaped (Eddie, 2026-12-19)
+
+Not built yet; the `day-22` to `day-24` drafts still follow the table above.
+
+- **Days 22 and 23 are focused reviews**, with the reader as the auditor (Day 20's `owner`).
+  **Day 22, design:** read the catalogs and the policy, each judged against the layer it cites (controls against
+  threats and guidance, policy against risks). **Day 23, operation:** read the logs and evidence against the
+  policy, then write the results and the summary (the old Day 22's exercises land here).
+- **Santa reads the audit on the 24th.** This reverses the 2026-12-15 ruling. The old Day 23's exercises move
+  to Day 24, where the questions-to-documents match and the recap table overlap: keep one.
+- **Faults come only from what is published.** No planted flaws, no new artifacts. Eddie's picks, 2026-12-19, from a
+  sweep of Days 3 to 18:
+  - **Day 22, all four:**
+    - The Intake bottleneck threat (NP-THR-02) is answered by NP-INTAKE-02, whose only requirement the policy
+      has excluded since Day 18; only NP-TIME-01 still names that threat. This replaces the broken Gap.
+    - NP-REC-02 and NP-TIME-01 answer threats but follow no guidance (Day 10 says so itself, and that Gemara
+      allows it).
+    - `slow-compliance` is still under `risks.mitigated` (Day 10's policy). Checked: what is left to mitigate it
+      is NP-TIME-01 and the automated plans (NPG-04); the maturity model went on Day 10 and NP-INTAKE-02.01 on
+      Day 18. Likely one result with the intake item, not two.
+    - Applicability. Checked, and narrower than first described: `sd-process-controls` names its group
+      `digital-toys` but titles it "Any process building or assembling toys with Digital Elements", and
+      `north-pole-controls` uses the same id for "Toys with Digital Elements". The id says toys, the group is
+      processes, and NP-TIME-01.01 and NP-INTAKE-02.01 are not checked per toy (Day 11's notes).
+  - **Day 23, the three already drafted and no more:** the thirty-eight toys (Finding), every toy has a log
+    (Strength), pipeline history in place of an Enforcement Log (Observation).
+  - Not picked: Day 7's logs citing the policy as a control, Day 12's evidence without a `digest`, the gate's
+    `Manual` mode lagging the pipeline from Day 13 to Day 18.
+  - Result types (Eddie, 2026-12-19, evening): the intake item with `slow-compliance` is one **Gap**; the
+    controls with no guidance are an **Observation**; the applicability naming item is **dropped**.
+
+### The false win and the remediation (Eddie, 2026-12-19, evening)
+
+Not built yet. Eddie writes the prose.
+
+- **Day 20, the false win.** The board counts kinds of toy, so 96 of 1,012 looks nearly done. When the reader
+  starts the audit and counts by child, about five very popular toys, all with software, turn out to be the
+  main gift of about half the world's children, and all five are among the red kinds, pulled for unpatched
+  vulnerabilities. Counted by child, not by toy (Eddie): the delivery is for every child in the world and
+  includes toys with no software (nerf, trading cards, dolls), so Day 14's 300,000 can't be half of it. The
+  elves' stake is energy: half the deliveries means half the energy to share next year.
+- **"The sleigh" is figurative** (Eddie). There are several sleighs; the stories keep the singular, and a later
+  day reveals it. Not written.
+- **The remediation is a fork with the fix in it**, done by SD, and the audit records that it was done.
+  Published hooks: the story tablet's VEX statement did not hold up on Day 17 and it tops Pell's list; its font
+  library has no upstream patch (Day 10's VEX was the stand-in) and is in twenty-seven toys with a screen.
+- Open, Claude's notes: #AuditLog has no remediation field (Gemara main, 93f27b5), so "recorded in the audit"
+  means a result whose evidence cites the fixed build's passing Evaluation Log; its result type is not ruled.
+  Day 15's published line has Amka call 225 kinds "about 10% of the total Christmas delivery"; Day 20's catch
+  is that she was counting kinds, not what each kind is worth to the delivery. The other four toys are unnamed.
+- The red count falls Monday to Wednesday (96 flat until Monday, 4 on the 24th); the numbers between are not
+  ruled and only need to stay high enough that it is not a win too early.
+- Not wanted (Eddie): a beat about the reader having helped write the artifacts now under review.
 
 ---
 

@@ -1,0 +1,15 @@
+# The design review's second result: NP-REC-02 and NP-TIME-01 list threats and no guidelines (Day 10, published).
+# Gemara allows that, so no criteria are broken: an Observation, with no recommendation.
+# Options render in file order, so the answer is not first.
+type: multiple-choice
+question: "NP-REC-02 and NP-TIME-01 each answer a threat and follow no guidance. Gemara allows that. What do you write in the audit?"
+options:
+  - text: A Finding, with a required recommendation to add guidance
+    hint: A Finding says the criteria were not met. No rule in the catalogs or the policy says a control has to follow guidance.
+  - text: A Gap, since nothing shows which guidance they follow
+    hint: A Gap is for when the evidence can’t settle a question. This one is settled. The catalog is plain that these two follow none.
+  - text: An Observation, with no recommendation
+    answer: true
+  - text: Nothing, since no rule is broken
+    hint: Nothing is broken, but next year’s reader may look for the law behind these two controls and find none. One line in the audit saves them the search.
+correct: It’s an Observation. No criteria are broken, so there is nothing to fix and no recommendation to make. It’s still worth a line, because a reader tracing these two controls down toward the law should know that the trail stops at a threat on purpose.

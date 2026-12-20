@@ -1,9 +1,0 @@
-# The audit's `summary` (required on #AuditLog), written last. The scramble is its first sentence only; the full
-# summary in the story adds the red count as of today (calendar).
-type: sentence-scramble
-prompt: The summary is written last, and Santa reads it first. Put its opening sentence in order.
-answer:
-  - The policy was followed, with one finding and one gap.
-  - The policy was followed, with one gap and one finding.
-correct: One sentence, and every word of it has a result underneath.
-hint: Start with what was audited, then the verdict, then the two things Santa will ask about.

@@ -1,0 +1,36 @@
+# Replaces `entry-id-multiple-choice` (Eddie dislikes spot-the-missing-field). Teaches what the audit is held to:
+# `criteria` on an #AuditLog is a list of `reference-id`, each naming a document declared in
+# `mapping-references`, and the policy is named at an exact version. The two catalog blanks may go in either
+# order with the policy's.
+# Titles and catalog versions are Day 10's.
+# STUB: the two Control Catalogs' versions (1.1.0 and 1.0.0) are Day 10's; a later day may have bumped them.
+# STUB: not vetted with cue. Unsure whether `criteria` entries are bare `reference-id` items as the brief says.
+type: fill-in-the-blank
+layout: code
+text: |
+  metadata:
+    id: north-pole-audit-2026-12
+    type: AuditLog
+    # ...
+    mapping-references:
+      - id: sd-toy-software-policy
+        title: Policy for Toys with Software Built or Assembled at the North Pole
+        version: {2026.12.18}
+      - id: north-pole-controls
+        title: North Pole Control Catalog
+        version: 1.1.0
+      - id: sd-process-controls
+        title: SD Process Control Catalog
+        version: 1.0.0
+      # ...
+  # ... owner, stakeholders, target, summary ...
+  {criteria}:
+    - reference-id: {sd-toy-software-policy|held}
+    - reference-id: north-pole-controls
+    - reference-id: {sd-process-controls|held}
+decoys:
+  evidence: Evidence is the other pile, and it sits under each result. This list names what the team was held to.
+  "2026.12.10": That’s the policy as it was first locked. Amka revised it on Friday, and the toys are held to the revised text.
+  north-pole-risks: The Risk Catalog says what could go wrong. It sets no rule that the team could keep or break, so it isn’t in this pile.
+correct: The audit is held to three documents. The policy is named at the exact version the team worked to, and each Control Catalog is named in its own right. Every result you write will point back at one of these three.
+hint: Some words are in the wrong blanks. The list is named for the first pile. It holds the policy and both Control Catalogs, and the policy’s version is Friday’s.

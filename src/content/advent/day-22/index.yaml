@@ -1,25 +1,23 @@
-# FIRST DRAFT by Claude (2026-12-15) from `_plan/calendar.md`. The prose is placeholder: plot beats only, to be
-# rewritten in the series voice. `draft: true` until Eddie has been through it.
+# Story and exercises by Claude (2026-12-19), to `_plan/days-21-24-brief.md`. `draft: true` until Eddie releases it.
 #
-# Goal: what the evidence shows becomes audit results, each with a type and a recommendation.
+# Goal: the design review. Before asking whether the team followed its documents, the auditor asks whether the
+# documents hold together, each judged against the layer it cites. Exactly two results, both true of the
+# published documents: a Gap (NP-THR-02 / NP-INTAKE-02.01 excluded / `slow-compliance` still listed as
+# mitigated) with a required recommendation, and an Observation (NP-REC-02 and NP-TIME-01 follow no guidance)
+# with none.
 #
-# Rulings this follows:
-# - Four results, all from events already in the story (calendar). The Finding is the thirty-eight toys of
-#   Day 15, not the hour-a-day limit (Eddie, 2026-12-15).
-# - Sandabütz wants the finding removed, and it stays.
-# - The summary is written last and states the red count as of today.
-# - The reader is the auditor.
-#
-# Claude's choices, not ruled. Change freely:
-# - The red count: 4 kinds of toy, down from Monday's 96 in a day (Eddie, 2026-12-18: flat until Monday). NOT
-#   WRITTEN: the story has no beat yet for how 92 kinds were fixed between Monday and Tuesday.
-#   The four are not named (no new toys). They stay off the sleigh under the policy's
-#   `non-compliance` line (Day 10), which Day 23 leans on.
-# - The Gap's recommendation is required; the Observation has none.
-# - The full summary's wording.
-title: "December 22: Writing the Results"
-description: "The evidence becomes four results, and Sandabütz asks you to leave one of them out."
-summary: "Writes the results of a Gemara Audit Log: classifying what the evidence shows as a Strength, Finding, Gap or Observation, building one complete result with a criteria reference, evidence and a required recommendation, keeping a finding that has since been fixed, and writing the summary last."
+# Made up, change freely:
+# - The board: 68. Twenty-eight kinds went green overnight from the first forked fix, because they share one old
+#   library. None of them is one of the five.
+# - Pell's "The five are harder. Tomorrow." and his "Can a Gap do that?" (the lead-in to the true-false).
+# - Amka's lines: that intake keeping up was part of how the team handled `slow-compliance`, and that she will
+#   take the recommendation to Lily.
+# - The order of the review (threats first, then the policy's risks, then the rest of the controls in the
+#   afternoon), and that the first threat is fine.
+# - In the exercises: see each file's comment.
+title: "December 22: The Design Review"
+description: "The first fixed toys go green, and you find a hole in the documents right where Sunday’s bad number came from."
+summary: "Reviews the design of a set of Gemara documents before their operation: judging each document against the layer it cites, tracing a threat to its control, its requirement and the policy's exclusion, writing that as a Gap with a required recommendation, and recording controls that follow no guidance as an Observation with none."
 date: 2026-12-22
 draft: true
 authors: [revanite]
@@ -27,38 +25,70 @@ tags: [gemara]
 image: /images/advent-of-gemara-og-v2.png
 
 story: |
-  On Tuesday the whiteboard says 4, and you stop looking at it. The team has its work, and you have yours.
+  On Tuesday morning the whiteboard says 68.
 
-  You go down the evidence one more time, asking of each thing only what it shows.
+  The first forked fix went into twenty-eight kinds of toy overnight. Each of them has a new Evaluation Log, and each log is green.
 
-  It takes until mid-morning. By then there are four statements on the table, and each is about something everyone in the room watched happen.
+  None of the twenty-eight is one of the five.
 
-  {% include "results-to-types-match-pairs.yaml" %}
+  “Those all shared one old library,” Pell says. “The five are harder. Tomorrow.”
 
-  Each one has to be written out in full. You start with the one that will get the most attention.
+  You leave him to it, and open the first pile.
 
-  {% include "finding-result-fill-in-the-blank.yaml" %}
+  Before you ask whether the team followed its documents, you ask whether the documents hold together. That’s the design review.
 
-  The Gap gets a required recommendation too: name what runs the intake check, in the monitoring policy, and start in January. The Observation gets none. The Strength needs none.
+  Each document is judged against the layer it cites. The controls cite threats and guidance. The policy cites risks.
 
-  Sandabütz arrives after lunch and reads all four. He reads the second one three times.
+  Whether the team did what the documents say is a second question, called the operation review. That one waits for tomorrow.
 
-  “Thirty-eight toys,” he says. “They’re fixed. Every one of them is in the pipeline now. Why am I walking into that office with it?”
+  {% include "design-or-operation-sort.yaml" %}
 
-  {% include "delete-finding-multiple-choice.yaml" %}
+  You start with the threats, and check that each one has a control to answer it.
 
-  He doesn’t like it. He reads the description again, as far as *have since moved into the pipeline*, and likes it slightly more.
+  The first threat is fine. The second is NP-THR-02, the intake bottleneck.
 
-  “He’ll ask me about it.”
+  One control was written for it: NP-INTAKE-02, “Intake keeps up.” That control has a single requirement, NP-INTAKE-02.01, which says every intake decision must be recorded within one day.
 
-  “Then you’ll have an answer,” Amka says from the whiteboard. “We found it ourselves, in a day, with our own check. That’s what the thing is for.”
+  That is the requirement the policy has excluded since Friday, because nothing checks it.
 
-  The last thing you write is the first thing Santa will read.
+  Only one other control names the same threat. It’s NP-TIME-01, which reviews the elves’ hours once a week.
 
-  {% include "summary-sentence-scramble.yaml" %}
+  Then you turn to the policy’s list of risks. It still lists `slow-compliance` as mitigated.
 
-  The rest of the summary is one more sentence, and you check it against the whiteboard before you write it: *As of December 22, four kinds of toy have no passing run and stay off the sleigh until they do.*
+  You read all of that aloud to the room.
 
-  You save the audit. It passes the schema on the first try, and Oda checks it herself anyway.
+  Amka puts her pencil down. “That’s Sunday’s risk,” she says. “The toys aren’t ready when the sleigh leaves.”
 
-  Sandabütz takes the printed copy and holds it the way he holds his mug. “Tomorrow,” he says, and goes.
+  “And our policy says it’s handled,” Oda says.
+
+  “Intake keeping up was part of how we handled it,” Amka says. “I took its check out myself, on Friday.”
+
+  Now you have to decide what kind of result this is.
+
+  {% include "intake-result-type-multiple-choice.yaml" %}
+
+  You write the result out in full.
+
+  {% include "intake-gap-fill-in-the-blank.yaml" %}
+
+  “Required,” Amka reads. She copies the recommendation into her notebook, next to Friday’s sticky note. “I’ll take it to Lily.”
+
+  “Can a Gap do that?” Pell asks. “I thought only a Finding made you fix something.”
+
+  {% include "gap-required-true-false.yaml" %}
+
+  The rest of the controls take all afternoon.
+
+  You find one more thing. The controls NP-REC-02 and NP-TIME-01 each answer a threat, and neither one follows any guidance.
+
+  “Is that allowed?” Pell asks.
+
+  It is. Gemara lets a control answer a threat without following guidance. The team wrote those two for its own reasons, and no law asked for them.
+
+  {% include "no-guidance-multiple-choice.yaml" %}
+
+  That makes two results. Nothing else in the design is wrong, and you tell the team so.
+
+  The whiteboard still says 68 when you close the first pile.
+
+  Tomorrow you open the second one.

@@ -1,0 +1,17 @@
+# The false win (Eddie, 2026-12-19): the board counts kinds of toy, and five very popular red kinds are the main
+# gift of about half the world's children. Teaches that the Risk Catalog, not a count, says what a red toy costs. All four options are the
+# published risks, quoted from Day 4's and Day 10's Risk Catalog: `slow-compliance` is Critical in the
+# `christmas-delivery` group (appetite Minimal), and `exploitable-shipped`, the one the gate guards, is High.
+# Options render in file order, so the answer is not first.
+type: multiple-choice
+question: "The gate keeps all five toys off the sleigh until they’re patched. Which risk in the North Pole’s Risk Catalog does that bring on?"
+options:
+  - text: "`exploitable-shipped`: a toy ships with a known vulnerability that can be exploited in it"
+    hint: That’s the risk the gate guards against. A toy that stays off the sleigh can’t ship with anything in it.
+  - text: "`santa-cancels`: delivery is cancelled due to low confidence from Santa"
+    hint: Santa hasn’t lost confidence or cancelled anything. These toys are held back by the gate, which is working as written.
+  - text: "`slow-compliance`: the toys aren’t ready when the sleigh leaves"
+    answer: true
+  - text: "`incomplete-inventory`: the inventory of delivered toys can’t be rebuilt later"
+    hint: All five are in the asset inventory with their bills of materials. That risk is about toys nobody recorded.
+correct: The team rated that risk Critical, a step above the High it gave to shipping a vulnerable toy. A count of kinds treats every red toy alike. The Risk Catalog says what each one costs, and these five are the main gift for half the world’s children.

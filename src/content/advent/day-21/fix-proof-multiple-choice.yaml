@@ -1,0 +1,15 @@
+# Added 2026-12-19 (five or six exercises a day). Teaches that proof of a fix is evidence like any other: the
+# toy's own passing Evaluation Log, written by the plugin and filed where a reader can find it. Every log is
+# about one kind of toy. Options render in file order, so the answer is not first.
+type: multiple-choice
+question: "On Wednesday Pell will tell you a toy is fixed. What can the audit cite to show it?"
+options:
+  - text: A note from Pell saying the fix is done
+    hint: Pell is on the team being audited. His word is a claim, and the audit needs something a reader can check without asking him.
+  - text: The number on Amka’s whiteboard going down
+    hint: The board is a count. It doesn’t say which toy went green, or what it was checked against.
+  - text: The toy’s new Evaluation Log, with every check passing
+    answer: true
+  - text: The patch itself, in the forked code
+    hint: A patch shows that something changed. It takes a check against the catalog to show that the change was enough.
+correct: A fixed toy is proved the same way as any other toy. The plugin checks it against the catalog and writes an Evaluation Log, and the log goes in the record store. Your audit will cite that log as evidence, so anyone can read what you read.

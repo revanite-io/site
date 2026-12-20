@@ -1,23 +1,20 @@
-# FIRST DRAFT by Claude (2026-12-15) from `_plan/calendar.md`. The prose is placeholder: plot beats only, to be
-# rewritten in the series voice. `draft: true` until Eddie has been through it.
+# Story and exercises by Claude (2026-12-19), to `_plan/days-21-24-brief.md`. `draft: true` until Eddie releases it.
 #
-# Goal: an audit's criteria and its evidence are different things, and evidence need not be Gemara.
+# Goal: an audit starts as two piles, criteria and evidence. The criteria are the policy at 2026.12.18 and the
+# two Control Catalogs, so a requirement the policy excludes is still in view (sets up Tuesday's Gap). Evidence
+# need not be Gemara. The team forks the code; the reader audits and fixes nothing.
 #
-# Rulings this follows:
-# - The scare (calendar): nothing new goes wrong. Laying the evidence out by toy shows which toys still have no
-#   green run, set against the calendar. Santa now reads the audit on Wednesday the 23rd (Eddie, 2026-12-15), so
-#   it is two days, not three.
-# - The red count is still Friday's 96 (Eddie, 2026-12-18): nobody worked the toys over the weekend.
-# - What a no from Santa means: the `santa-cancels` risk from Day 4, and the elves' small Christmas (Day 14's
-#   reduced deliveries; a cancellation would be worse). Not every reader took Day 14's walk, so it is told plainly.
-# - Criteria: the policy and the two Control Catalogs. Evidence: the Evaluation Logs, the hand-written reviews
-#   (now Oda's and Amka's VEX reads, not the hours review), and the pipeline's run history.
-#
-# Claude's choices, not ruled. Change freely:
-# - Dropped from the calendar's exercise list: the undeclared-source question (Day 14's decoy already teaches it).
+# Made up, change freely:
+# - Pell forked the story tablet's code before breakfast, and "nobody upstream is answering".
+# - Amka's five lines on the board under the number, with Pell's name beside the story tablet.
+# - The big table at the back of the room.
+# - Sandabütz moving Santa's reading from Wednesday to Thursday morning because the team asked for a day. Day 19
+#   (published) says Wednesday; the brief says Thursday. This one line is the join. Cut it if Day 19 is edited.
+# - Pell offering a note in place of proof, and Oda's "homework rule" line (it echoes hers on Day 20).
+# - In the exercises: see each file's comment.
 title: "December 21: Criteria and Evidence"
-description: "You start collecting for the audit, and laying it out by toy shows exactly what’s left with two days to go."
-summary: "Assembles an audit's inputs: the difference between criteria (the policy and control catalogs a target is held to) and evidence (logs and records that show what happened), citing non-Gemara evidence such as a pipeline run by a declared source and download URL, and when an evidence source can use entry-id."
+description: "The team forks the code nobody else will fix, and you sort everything on the table into two piles."
+summary: "Assembles an audit's inputs: the difference between criteria (the policy and control catalogs a target is held to) and evidence (logs and records that show what happened), why a requirement the policy excludes is still in view when its catalog is declared as criteria, and how to cite non-Gemara evidence such as a pipeline run by a declared source and download URL."
 date: 2026-12-21
 draft: true
 authors: [revanite]
@@ -25,36 +22,64 @@ tags: [gemara]
 image: /images/advent-of-gemara-og-v2.png
 
 story: |
-  On Monday morning you take over the big table in the SD building. The audit is yours to write, and an audit starts as two piles.
+  On Monday morning the whiteboard still says 96.
 
-  One pile is what the team said it would do. The other is what shows whether it did.
+  Under the number, Amka has written five short lines, one for each of the popular toys. Pell’s name is beside the story tablet.
+
+  “I forked its code before breakfast,” Pell says. “Nobody upstream is answering, so the copy is ours to fix now.”
+
+  He turns his screen toward you. “Want to see the first patch?”
+
+  You tell him no. You’re the auditor, and you can’t grade work that you helped with.
+
+  “The homework rule again,” Oda says, without looking up.
+
+  So you leave the toys to the team, and take the big table at the back of the room.
+
+  An audit starts as two piles. One pile is what the team said it would do. The other is what shows whether the team did it.
 
   {% include "criteria-or-evidence-sort.yaml" %}
 
-  The first pile is small and goes straight into the audit’s `criteria`. The second is everything in the record store, plus one thing that isn’t in it at all.
+  The first pile is small. It goes into the audit under `criteria`, where each document is named by the id you gave it at the top of the file.
 
-  “The run history,” Pell says. “That’s where the gate’s decisions are. It isn’t Gemara. Can you even use it?”
+  {% include "audit-criteria-fill-in-the-blank.yaml" %}
 
-  You tell him the audit doesn’t care what format its evidence is in. It cares that a reader can find it.
+  Amka reads the three lines over your shoulder.
+
+  “The policy has excluded intake speed since Friday,” she says. “So that one is out of your audit, right?”
+
+  {% include "excluded-requirement-multiple-choice.yaml" %}
+
+  She writes something in her notebook and doesn’t say what.
+
+  The second pile is much bigger. Most of it is in the record store, where the plugin has filed an Evaluation Log for every kind of toy.
+
+  One part of it isn’t in the record store at all.
+
+  “The gate’s decisions are in the pipeline’s run history,” Pell says. “That isn’t a Gemara document. Can you even use it?”
+
+  You tell him that an audit doesn’t care what format its evidence is in. It cares that a reader can find the same thing again.
 
   {% include "pipeline-run-evidence-fill-in-the-blank.yaml" %}
 
-  Oda compares it with the item you wrote for the snow globe’s log a minute ago, and finds the one field that’s missing.
+  Lunch comes and goes.
 
-  {% include "entry-id-multiple-choice.yaml" %}
+  Sandabütz stops at your table in the afternoon, and reads both piles twice.
 
-  To be sure nothing is missed, you lay the evidence out by toy: 1,012 rows, each with its logs and its latest run. Sorting the rows takes a second. Reading the result takes longer.
+  “Santa reads this on Thursday morning now,” he says. “The team asked me for one more day, so I moved it.”
 
-  Ninety-six rows have no green run.
+  Pell hears that and comes over.
 
-  Nobody had hidden that. Amka’s number on the whiteboard says 96 too, the same as on Friday. But a number on a whiteboard is one thing. Ninety-six named toys in the audit you sign is another, and so is the calendar. The sleigh leaves on Thursday. Santa reads the audit on Wednesday. The audit isn’t written.
+  “When the five are fixed, what do you need from us?” he asks. “I can write you a note saying they’re done.”
 
-  Sandabütz comes by before lunch and reads the rows over your shoulder for a long time.
+  {% include "fix-proof-multiple-choice.yaml" %}
 
-  “If he says no,” he says quietly, “it’s the second risk you all wrote down. *Delivery is cancelled due to low confidence from Santa.* The elves live on Christmas. There was a year when only a fraction of the deliveries went out, and they still talk about it. None of them has seen a year with no deliveries at all.”
+  You tell him a note won’t do. For each fixed toy you need its passing Evaluation Log, written by the plugin and filed in the record store, by Wednesday.
 
-  He straightens up. “And if he says yes and one of those ninety-six is on the sleigh, that’s the other thing. That’s the fine.”
+  “So the same proof as every other toy,” he says.
 
-  Nothing new has gone wrong today. You have only written down what’s left.
+  It is. He goes back to his fork.
 
-  Amka is already dividing the ninety-six among the team. You go back to the table. Tomorrow you write the results.
+  By evening, both piles are in the audit. The whiteboard still says 96.
+
+  Tomorrow you start reading.

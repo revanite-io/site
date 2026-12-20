@@ -1,0 +1,21 @@
+# The reader finds the flawed count (Eddie, 2026-12-19): the board counts kinds of toy, and the Risk Catalog's
+# `Minimal` appetite for the delivery can only be checked by counting what the children are waiting for.
+# Counted by child, not by toy (Eddie, 2026-12-19): the delivery is for every child in the world and most of it
+# has no software, so Day 14's 300,000 software toys can't be half of it. A child has one main gift, so the two
+# rows add. The file keeps its first name, `count-by-toy`.
+# Published: 96 red kinds (Day 18), 1,012 kinds (Day 15). Made up, change freely: 48% and 2%, and that the five
+# are five. Eddie's ruling is "about 5 toys, about half".
+type: fill-in-the-blank
+layout: table
+text: |
+  Counted by | Kinds of toy | Children whose main gift it is
+  The five most asked for, held back | 5 | 48%
+  Every other kind held back | 91 | 2%
+  All held back | {96} | {50%}
+  Out of | 1,012 kinds | every child in the world
+  Share held back | {under a tenth} | {half}
+decoys:
+  "1,012": That’s every kind of toy with software, red or green. This row is only what’s held back, so add the two rows above it.
+  a quarter: Look at the row for all held back. It comes to more than that.
+correct: Both columns are true, and they’re the same ninety-six kinds. Counted by kind, the board looks nearly done. Counted by child, half the world is waiting for a toy that’s held back, and five kinds are almost all of it.
+hint: Some of those are in the wrong place. Add the two rows above to get each total, then say how big each total is.

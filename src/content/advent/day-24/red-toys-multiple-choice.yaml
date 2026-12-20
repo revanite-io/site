@@ -1,8 +1,9 @@
+# Moved from the old Day 23 on 2026-12-19.
 # Recalls Day 6's `non-compliance` field and Day 10's line: "A toy that fails this gate stays off the sleigh
 # until it's patched." The four toys still red are answered for by the policy, not by a new decision.
 # Options render in file order, so the answer is not first.
 type: multiple-choice
-question: "Four kinds of toy are still red. Santa asks what happens to them tomorrow. Where was that decided?"
+question: "Four kinds of toy are still red. Santa asks what happens to them tonight. Where was that decided?"
 options:
   - text: In the audit’s recommendations
     hint: Those say what should change after the audit. What happens to a toy that fails the gate was written down two weeks ago.
