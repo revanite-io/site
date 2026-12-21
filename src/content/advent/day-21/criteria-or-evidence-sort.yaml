@@ -1,17 +1,15 @@
 # Teaches the audit's two piles (auditlog.cue): `criteria` is what the target is held to; `evidence` is what
-# shows whether it was. Ruled by Eddie 2026-12-20: the criteria are the CRA and the December guidance, so the
-# policy and the team's Control Catalogs are in the second pile. Two bins, six terms, one axis; no word is shared
-# between a term and a section name.
+# shows whether it was. Ruled by Eddie 2026-12-20: the criteria are the CRA and the December guidance.
+# The policy and the Control Catalogs are in neither bin (Eddie, 2026-12-21): they are what the audit judges,
+# and the story says so right after this. Two bins, four terms, one axis.
 type: sort
-prompt: Six things the audit will read. Which is the team held to, and which show what the team did about it?
+prompt: Four things the audit will read. Which is the team held to, and which show what the team did?
 bins:
   "Criteria":
     - "The Cyber Resilience Act"
     - "North Pole Guidance for December"
   "Evidence":
-    - "The policy, version 2026.12.18"
-    - "SD Process Control Catalog"
     - "The snow globe’s Evaluation Log"
     - "The pipeline’s run history"
-correct: The criteria are the law and the guidance the team chose to follow. Everything else is what the team did about them. That includes the policy and the catalog, which the team wrote, and the logs and runs, which the work left behind.
-hint: The ones that went back were in the wrong pile. This audit asks whether the law and the guidance were met. Did the team write or produce this thing in order to meet them?
+correct: The criteria are the law and the guidance the team chose to follow. The evidence is what the work left behind, such as a log or a run.
+hint: The ones that went back were in the wrong pile. Was it written to say what must happen, or was it left behind by something that did happen?

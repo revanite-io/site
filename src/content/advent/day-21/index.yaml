@@ -1,7 +1,7 @@
 # Story by Claude (2026-12-19), to `_plan/days-21-24-brief.md`, reworked by Eddie (2026-12-20). Exercises by
 # Claude, with Eddie's edits. Released 2026-12-21.
 #
-# Goal: an audit starts as two piles, criteria and evidence. An audit can be held to a policy or to guidance.
+# Goal: an audit starts as two piles, criteria and evidence, with the team's own documents in neither. An audit can be held to a policy or to guidance.
 # This one is held to guidance (Eddie, 2026-12-20): the CRA and the December Guidance Catalog. The policy at
 # 2026.12.18 is information the audit reads, so each of its exclusions is checked against the criteria (sets up
 # Tuesday). Evidence need not be Gemara. The team forks the code; the reader audits and fixes nothing.
@@ -15,8 +15,8 @@
 # - Pell offering a note in place of proof, and Oda's "homework rule" line (it echoes hers on Day 20).
 # - In the exercises: see each file's comment.
 title: "December 21: Criteria and Evidence"
-description: "The team forks the code nobody else will fix, and you sort everything the audit will read into two piles."
-summary: "Assembles an audit's inputs: the difference between criteria (here the regulation and guidance a target is held to) and evidence (the policy, logs and records that show what was done about them), why an audit of guidance still checks each requirement the policy excludes, and how to cite non-Gemara evidence such as a pipeline run by a declared source and download URL."
+description: "The team forks the code nobody else will fix, and you start the audit with two piles."
+summary: "Assembles an audit's inputs: the difference between criteria (here the regulation and guidance a target is held to) and evidence (the logs and records that show what was done about them), with the policy and catalogs as the documents the audit judges, why an audit of guidance still checks each requirement the policy excludes, and how to cite non-Gemara evidence such as a pipeline run by a declared source and download URL."
 date: 2026-12-21
 draft: false
 authors: [revanite]
@@ -40,6 +40,8 @@ story: |
 
   {% include "criteria-or-evidence-sort.yaml" %}
 
+  The policy and the team’s catalogs are in neither pile. They are what the audit judges.
+
   There are only two criteria. They go into the audit’s `criteria` list, where each document is named by the id you gave it at the top of the file.
 
   {% include "audit-criteria-fill-in-the-blank.yaml" %}
@@ -62,7 +64,7 @@ story: |
 
   {% include "pipeline-run-evidence-fill-in-the-blank.yaml" %}
 
-  With the criteria and the evidence sorted, you lay them out by layer to see whether anything is missing.
+  Then you lay everything out by layer, the team’s own documents included, to see whether anything is missing.
 
   {% include "piles-by-layer-fill-in-the-blank.yaml" %}
 
