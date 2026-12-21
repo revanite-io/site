@@ -1,14 +1,16 @@
-# Sets up Day 22's Gap: the Control Catalogs are criteria in their own right, so NP-INTAKE-02.01, which the
-# policy has excluded since Day 18, is still in view. Options render in file order, so the answer is not first.
+# Sets up Day 22. Ruled by Eddie 2026-12-20: the audit is held to the CRA and the December guidance, and reads
+# the policy as information. So an exclusion in the policy doesn't settle anything: the auditor checks whether
+# the criteria ask for what the policy dropped (NP-INTAKE-02.01, excluded since Day 18). The verdict is Day 22's
+# (ruled: the CRA doesn't ask for it). Options render in file order, so the answer is not first.
 type: multiple-choice
-question: "Since Friday the policy has listed NP-INTAKE-02.01, intake speed, under its exclusions. Is that requirement still part of what your audit is held to?"
+question: "Since Friday the policy has listed NP-INTAKE-02.01, intake speed, under its exclusions. Does that take it out of your audit?"
 options:
-  - text: No. The audit is held to the policy, and the policy leaves it out
-    hint: The policy is one of three documents in the first pile. Look at the other two, and ask which of them this requirement was written in.
-  - text: Yes. The SD Process Control Catalog is one of the criteria, and the requirement is still in it
+  - text: Yes. The policy leaves it out, and the audit follows the policy
+    hint: Look at the two lines under `criteria`. The policy isn’t one of them. It’s one of the things you’re checking.
+  - text: No. You have to check whether the CRA or the guidance asks for what the policy dropped
     answer: true
-  - text: No. A requirement that nothing checks can’t be audited
+  - text: Yes. A requirement that nothing checks can’t be audited
     hint: An audit can say that nothing checks a requirement. Saturday’s sample did that for secret scanning.
-  - text: Yes, but only once Amka puts it back into the policy
-    hint: The policy doesn’t have to change. Another document in the first pile still holds this requirement.
-correct: The exclusion changes what the policy asks for. It doesn’t change the catalog. You named the catalog as criteria in its own right, so every requirement in it is still in view, including the one nobody checks.
+  - text: No. Every requirement in the team’s Control Catalogs is part of the criteria
+    hint: The catalogs aren’t in the `criteria` list. The team wrote them, and you read them to see how the team meets the law and the guidance.
+correct: The policy can stop asking for something. It can’t change what the law and the guidance ask for. So every exclusion goes on your list. If one of them drops something the criteria need, the audit has to say so before Christmas.

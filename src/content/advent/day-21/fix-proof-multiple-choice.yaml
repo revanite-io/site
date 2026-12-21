@@ -2,7 +2,7 @@
 # toy's own passing Evaluation Log, written by the plugin and filed where a reader can find it. Every log is
 # about one kind of toy. Options render in file order, so the answer is not first.
 type: multiple-choice
-question: "On Wednesday Pell will tell you a toy is fixed. What can the audit cite to show it?"
+question: "When Pell tells you a toy is fixed, what can the audit cite to show it?"
 options:
   - text: A note from Pell saying the fix is done
     hint: Pell is on the team being audited. His word is a claim, and the audit needs something a reader can check without asking him.

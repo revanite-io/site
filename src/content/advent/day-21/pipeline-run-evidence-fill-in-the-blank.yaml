@@ -2,7 +2,7 @@
 # #EvidenceType): a non-Gemara item takes a short plain label as its `type`, names a `source` declared in
 # `mapping-references`, and gives a `download-url` when the reference is a system, not the file itself.
 # This is Day 13's choice holding up: the run history is the enforcement record, and the audit can cite it.
-# Not vetted with cue yet. Made up, change freely: the pipeline's id, title, version and address, the run
+# Passes `cue vet` filled in, against Gemara main (38428f8, 2026-12-20). Made up, change freely: the pipeline's id, title, version and address, the run
 # number, the times.
 type: fill-in-the-blank
 layout: code

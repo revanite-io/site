@@ -1,11 +1,13 @@
-# Story and exercises by Claude (2026-12-19), to `_plan/days-21-24-brief.md`. `draft: true` until Eddie releases it.
+# Story by Claude (2026-12-19), to `_plan/days-21-24-brief.md`, reworked by Eddie (2026-12-20). Exercises by
+# Claude, with Eddie's edits. Released 2026-12-21.
 #
-# Goal: an audit starts as two piles, criteria and evidence. The criteria are the policy at 2026.12.18 and the
-# two Control Catalogs, so a requirement the policy excludes is still in view (sets up Tuesday's Gap). Evidence
-# need not be Gemara. The team forks the code; the reader audits and fixes nothing.
+# Goal: an audit starts as two piles, criteria and evidence. An audit can be held to a policy or to guidance.
+# This one is held to guidance (Eddie, 2026-12-20): the CRA and the December Guidance Catalog. The policy at
+# 2026.12.18 is information the audit reads, so each of its exclusions is checked against the criteria (sets up
+# Tuesday). Evidence need not be Gemara. The team forks the code; the reader audits and fixes nothing.
 #
 # Made up, change freely:
-# - Pell forked the first toy's code before breakfast, and "nobody upstream is answering".
+# - Pell forked the first toy's code before breakfast.
 # - Amka's five lines on the board under the number, with Pell's name beside the first. None of the five is named (Eddie, 2026-12-20).
 # - The big table at the back of the room.
 # - Sandabütz moving Santa's reading from Wednesday to Thursday morning because the team asked for a day. Day 19
@@ -13,10 +15,10 @@
 # - Pell offering a note in place of proof, and Oda's "homework rule" line (it echoes hers on Day 20).
 # - In the exercises: see each file's comment.
 title: "December 21: Criteria and Evidence"
-description: "The team forks the code nobody else will fix, and you sort everything on the table into two piles."
-summary: "Assembles an audit's inputs: the difference between criteria (the policy and control catalogs a target is held to) and evidence (logs and records that show what happened), why a requirement the policy excludes is still in view when its catalog is declared as criteria, and how to cite non-Gemara evidence such as a pipeline run by a declared source and download URL."
+description: "The team forks the code nobody else will fix, and you sort everything the audit will read into two piles."
+summary: "Assembles an audit's inputs: the difference between criteria (here the regulation and guidance a target is held to) and evidence (the policy, logs and records that show what was done about them), why an audit of guidance still checks each requirement the policy excludes, and how to cite non-Gemara evidence such as a pipeline run by a declared source and download URL."
 date: 2026-12-21
-draft: true
+draft: false
 authors: [revanite]
 tags: [gemara]
 image: /images/advent-of-gemara-og-v2.png
@@ -24,49 +26,51 @@ image: /images/advent-of-gemara-og-v2.png
 story: |
   On Monday morning the whiteboard still says 96.
 
-  Under the number, Amka has written five short lines, one for each of the popular toys. Pell’s name is beside the first.
+  Under the number, Amka has written five short lines, one for each of the five popular toys that are held back. Pell’s name is beside the first.
 
-  “I forked its code before breakfast,” Pell says. “Nobody upstream is answering, so the copy is ours to fix now.”
+  “I forked its code before breakfast,” Pell says. “We can fix the cloned code and then put that into our toys. It’ll take some time to run them back through the factory floor to get upgrades, but not more than a day.”
 
-  He turns his screen toward you. “Want to see the first patch?”
+  “The CRA says we’ll have to contribute the fix upstream,” Amka reminds him.
 
-  You tell him no. You’re the auditor, and you can’t grade work that you helped with.
-
-  “The homework rule again,” Oda says, without looking up.
+  “Sure,” Pell says dismissively. “This first one shouldn’t take all day. I’ll let you know when I’m finished.”
 
   So you leave the toys to the team, and take the big table at the back of the room.
 
-  An audit starts as two piles. One pile is what the team said it would do. The other is what shows whether the team did it.
+  An audit starts as two piles. One pile is what the team is held to. The other shows what the team did about it.
 
   {% include "criteria-or-evidence-sort.yaml" %}
 
-  The first pile is small. It goes into the audit under `criteria`, where each document is named by the id you gave it at the top of the file.
+  There are only two criteria. They go into the audit’s `criteria` list, where each document is named by the id you gave it at the top of the file.
 
   {% include "audit-criteria-fill-in-the-blank.yaml" %}
 
-  Amka reads the three lines over your shoulder.
+  Amka reads the two lines over your shoulder.
 
   “The policy has excluded intake speed since Friday,” she says. “So that one is out of your audit, right?”
 
   {% include "excluded-requirement-multiple-choice.yaml" %}
 
-  She writes something in her notebook and doesn’t say what.
+  She writes something in her notebook, but doesn’t say what.
 
-  The second pile is much bigger. Most of it is in the record store, where the plugin has filed an Evaluation Log for every kind of toy.
+  There is much more evidence. Most of it is in the record store, where the plugin has filed an Evaluation Log for every kind of toy.
 
   One part of it isn’t in the record store at all.
 
   “The gate’s decisions are in the pipeline’s run history,” Pell says. “That isn’t a Gemara document. Can you even use it?”
 
-  You tell him that an audit doesn’t care what format its evidence is in. It cares that a reader can find the same thing again.
+  You tell him that an audit doesn’t care what format its evidence is in, but the pieces link together easily if they’re all written using Gemara specifications. What the audit really cares about is that a reader can easily find the reference material.
 
   {% include "pipeline-run-evidence-fill-in-the-blank.yaml" %}
 
+  With the criteria and the evidence sorted, you lay them out by layer to see whether anything is missing.
+
+  {% include "piles-by-layer-fill-in-the-blank.yaml" %}
+
   Lunch comes and goes.
 
-  Sandabütz stops at your table in the afternoon, and reads both piles twice.
+  Sandabütz stops at your table in the afternoon, and reads both lists twice.
 
-  “Santa reads this on Thursday morning now,” he says. “The team asked me for one more day, so I moved it.”
+  “Santa reads this on Thursday morning now,” he says. “The team asked me for one more day, so I moved it. Make sure you’re ready.”
 
   Pell hears that and comes over.
 
@@ -74,12 +78,10 @@ story: |
 
   {% include "fix-proof-multiple-choice.yaml" %}
 
-  You tell him a note won’t do. For each fixed toy you need its passing Evaluation Log, written by the plugin and filed in the record store, by Wednesday.
+  You tell him a note won’t do. For each fixed toy you want its passing Evaluation Log, written by the plugin and filed in the record store, so that it connects into the audit more easily.
 
-  “So the same proof as every other toy,” he says.
+  “So the same proof as every other toy,” he mumbles, then goes back to his fork.
 
-  It is. He goes back to his fork.
-
-  By evening, both piles are in the audit. The whiteboard still says 96.
+  By evening, the audit names its criteria, and you know where every piece of evidence is. The whiteboard still says 96.
 
   Tomorrow you start reading.

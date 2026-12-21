@@ -1,0 +1,23 @@
+# The layer table for the third time (Days 2 and 10), now filled with the North Pole's own documents, to show
+# that the audit's criteria and evidence together reach every layer. Asked for by Eddie, 2026-12-20.
+# It does not say an audit needs a document in every layer: #AuditLog requires only `criteria` and `results`,
+# and Day 19's sample audit had one catalog and one log. The claim is about this audit.
+# Layer 6 is the pipeline's run history, since the team wrote no Enforcement Log (Day 13); the exercise just
+# before this one cites a run as evidence. Day 23's Observation is about the same thing, and is not given away.
+# Layer 4 has no artifact (Day 2). Day 20's shipping manifest lives there.
+# The two Layer 3 blanks may go in either order, and so may the two Layer 2 blanks.
+# Written by Claude, change freely: the wording of the Layer 4 and Layer 7 cells.
+type: fill-in-the-blank
+layout: table
+text: |
+  Layer 7 | Audit | The Audit Log you’re writing
+  Layer 6 | Enforcement | {The pipeline’s run history}
+  Layer 5 | Evaluation | {Scanner Outputs|l5}, {Privateer Logs|l5}
+  Layer 4 | Sensitive Activities | The work itself: building, packing and shipping the toys
+  Layer 3 | Policy | {Risk Catalog|l3}, {Policy|l3}
+  Layer 2 | Controls | Capability Catalog, {Threat Catalog|l2}, {Control Catalogs|l2}
+  Layer 1 | Guidance | {Guidance Catalog}, CRA Legislation
+decoys:
+  Enforcement Log: Gemara has a spec for this, but the team chose not to use it yet. Links to the CI gate’s decisions are still Layer 6 assets, even if they’re not to spec.
+correct: Your criteria and your evidence reach every layer. The criteria are Layer 1. Everything the team wrote or produced to meet them sits in Layers 2 to 6, and this audit reads all of it. Your own document goes on top.
+hint: Some words are in the wrong blanks. Layer 2 says what could go wrong and what to check. Layer 3 says how much risk is acceptable and what the team will do. Layers 5 and 6 hold what the work left behind.
