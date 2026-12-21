@@ -3,8 +3,7 @@
 # policy used under `contacts`. Every role `owner` names must be declared in `stakeholders.roles` (auditlog.cue).
 # The auditor is the reader (Eddie, 2026-12-13). The three role blanks, `consulted` and the team's names are
 # Eddie's (2026-12-19).
-# NOT VETTED in this shape. An earlier version passed `cue vet` against Gemara main (420cb57, 2026-12-18) with the
-# parties and roles written out; `consulted` is in #RACI on main (93f27b5).
+# Passes `cue vet` against Gemara main (38428f8, 2026-12-20) with the parties and roles written out.
 # Made up, change freely: the audit's id, the reader's party id and name, the role ids, and the target (type
 # Group; Gemara main has `Group`, the published v1.6.0 may not).
 type: fill-in-the-blank

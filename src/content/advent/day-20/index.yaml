@@ -1,10 +1,10 @@
 # Story by Eddie (2026-12-19 and 20), line edits by Claude. Exercises by Claude; Eddie reworked the owner one.
-# `draft: true` until Eddie releases it.
+# Released 2026-12-20.
 #
 # Goal: who owns the audit, and the false win: counted by child, half the world is waiting for a held-back toy.
 #
-# From "Before I start" to "starts a new risk", and the line where Amka stops at severity, are still Claude's
-# placeholder beats (2026-12-19), for Eddie to rewrite. The reveal after that is Eddie's (2026-12-20).
+# The second half, from "Then you should all know", is Claude's version over Eddie's reveal, kept by Eddie
+# (2026-12-20) except his own line "Is there an even distribution of toys per type?".
 #
 # Rulings this follows:
 # - The auditor is the reader (Eddie, 2026-12-13).
@@ -68,27 +68,37 @@ story: |
 
   “And I answer for it,” Sandabütz says, reading his own name. He doesn’t sound unhappy about it.
 
-  “Before I start, you should know what an audit looks at,” you tell them. “Everything goes under the microscope, from the policy up.”
+  “Then you should all know what I’ll be reading,” you say. “It isn’t only the logs. An audit reads every document you’ve written, starting with the policy and working up.”
 
-  You take one line of the policy to show them. *A toy that fails this gate stays off the sleigh until it’s patched.*
+  “Up to what?” Amka asks.
 
-  “That line costs something,” you say. “Every toy it holds back is a gift that doesn’t go out. So the Risk Catalog should say how much of that you’re willing to accept.”
+  “Up to whatever each document rests on. I’ll show you with one line.”
+
+  You open the policy and read its `non-compliance` line aloud. *A toy that fails this gate stays off the sleigh until it’s patched.*
+
+  “That line has a cost,” you say. “Every toy it holds back is a gift that doesn’t go out. So I go up one document, and ask whether you decided how much of that cost you can live with.”
 
   {% include "appetite-field-multiple-choice.yaml" %}
 
-  The Christmas Delivery group’s appetite is `Minimal`. The elves will accept almost no risk to the delivery.
+  The Christmas Delivery group’s appetite is `Minimal`. The elves wrote down that they’ll accept almost no risk to the delivery.
 
-  Then you read the risks in that group. One is about the team being too slow. The other is about Santa cancelling. Neither is about a toy that the gate holds back.
+  Next you read the risks in that group. There are two. One is the team working too slowly. The other is Santa cancelling.
 
-  “We never wrote that one down,” Amka says. She opens the catalog on her own screen and starts a new risk.
+  Neither one is a toy stopped by the team’s own gate.
+
+  “We never wrote that one down,” Amka says. She opens the catalog on her laptop and starts a new risk.
 
   {% include "held-back-risk-fill-in-the-blank.yaml" %}
 
   She stops at the last line. A risk needs a severity, and a severity weighs how likely the risk is against how much it would cost.
 
-  “Low,” she says. “We don’t want many toys held back, but only ninety-six kinds are, out of a thousand and twelve. That’s under a tenth. Santa won’t mind keeping toys off the sleigh, and a 10% decrease in energy next year will be a mild inconvenience.”
+  “Likely is easy. It’s happening right now,” she says. “So it comes down to cost. Ninety-six kinds of toy are held back, out of a thousand and twelve. That’s under a tenth.”
 
-  It occurs to you then that she’s talking about toy types.
+  She looks around the fire. “Santa won’t mind keeping toys off the sleigh. For us, fewer gifts means less energy next year. We can live with a tenth less. I’d call it Low.”
+
+  Nobody argues with her.
+
+  But something in her sum bothers you. She counted kinds of toy.
 
   “Is there an even distribution of toys per type?”
 
@@ -96,28 +106,36 @@ story: |
 
   But Tov understands. His eyes light up, and then he speaks quietly.
 
-  “Ten percent of toy types could account for two percent of the toys delivered,” he says. “Or a lot... lot more.”
+  “Ten percent of the kinds could be two percent of the toys delivered,” he says. “Or a lot... lot more.”
 
   Everyone turns to look at Sandabütz.
 
   “Oda, show us that list,” he says.
 
-  The group spends the next ten minutes looking over the list of 96 kinds of toy that are expected to be held back. You notice Pell and Oda beginning to mutter to each other, while stealing glances at their boss.
+  The group spends the next ten minutes on the list of ninety-six kinds of toy that are held back. Pell and Oda begin to mutter to each other, and steal glances at their boss.
 
-  “Okay,” Oda says finally. “We cross-referenced the failing evaluation logs against the drafts of the shipping manifest, the list of what goes to each child. I admit this is bad.”
+  “Okay,” Oda says finally. “We compared the failing Evaluation Logs with the draft shipping manifest. That’s the list of what goes to each child. I admit this is bad.”
 
-  “Five toys,” Pell turns his laptop around to show five system identifiers. “Half the children in the world asked for at least one of these five toys.”
+  Pell turns his laptop around to show five system identifiers. “Five toys. Half the children in the world asked for at least one of these five.”
 
-  “This isn’t just bad,” Lily says in a very uncharacteristic tone. “This is beyond bad. It’s catastrophic. I haven’t seen anything like this since the year we missed Christmas.”
+  “This isn’t just bad,” Lily says, in a tone you’ve never heard from her. “It’s catastrophic. I haven’t seen anything like this since the year we missed Christmas.”
 
-  Oda recaps the situation. “These five are on the list slotted to be held back because they contain unpatched vulnerabilities. Unmaintained open source components.”
+  Oda recaps for Sandabütz. “All five are on the list to be held back. They contain unpatched vulnerabilities, in open source components that nobody maintains.”
 
-  Sandabütz is becoming impatient. “Why didn’t we see this earlier?”
+  Sandabütz is losing his patience. “Why didn’t we see this earlier?”
+
+  “Because the board counts kinds,” Amka says. “Everything we built counts kinds.”
+
+  You ask them where a count of toys could have come from.
 
   {% include "where-counts-live-multiple-select.yaml" %}
 
-  “I know I keep saying that Santa won’t mind keeping a few toys off,” Amka says. “But *we* mind if half the deliveries are cancelled. That will leave us with half the energy to spread across all of the elves next year.”
+  “I know I keep saying that Santa won’t mind keeping a few toys off,” Amka says. “But *we* mind if half the deliveries are cancelled. That leaves us half the energy to spread across all of the elves next year.”
 
   {% include "held-back-severity-multiple-choice.yaml" %}
 
-  “These don’t have patches available. But if we don’t patch them, we’re gonna be seriously hurting next year,” Pell says. “We need a plan by tomorrow to get these toys on the sleigh.”
+  She types `Critical` and saves the catalog.
+
+  Now the two documents disagree. The catalog says the elves will accept almost none of this risk, and one line of their own policy is causing it.
+
+  “These don’t have patches available,” Pell says. “But if we don’t patch them, we’re gonna be seriously hurting next year. We need a plan by tomorrow to get these toys on the sleigh.”
