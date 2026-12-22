@@ -26,7 +26,7 @@ title: "December 22: The Elves’ Own Risks"
 description: "The policy keeps Santa out of trouble. Now you ask whether it does the same for the elves."
 summary: "Reviews a Gemara policy against its own Risk Catalog: telling a design review from an operation review, handling a risk that the policy’s own gate causes, noticing a risk still listed as mitigated after its check was excluded, and writing that up as an Observation whose recommendation is advice. Also records controls that follow no guidance."
 date: 2026-12-22
-draft: false
+draft: true
 authors: [revanite]
 tags: [gemara]
 image: /images/advent-of-gemara-og-v2.png
