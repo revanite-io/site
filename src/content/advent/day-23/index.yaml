@@ -1,4 +1,5 @@
-# Story by Claude (2026-12-19), to `_plan/days-21-24-brief.md`. Exercises moved from the old Day 22 and reworked.
+# Story by Claude (2026-12-19), to `_plan/days-21-24-brief.md`. Exercises reworked 2026-12-22 into
+# audit work on the story's own evidence (Eddie: more simulated examples).
 # `draft: true` until Eddie releases it.
 #
 # Goal: the operation review. The auditor reads the logs and runs against the policy and writes what they show
@@ -13,13 +14,14 @@
 #   four kinds that stay behind, because the audit has to say so.
 # - The times: the second of the five goes green a little after two, the last three an hour later (the first was Tuesday).
 # - Pell and Oda working at Pell's desk, and Amka's line about holding the last four.
-# - The summary's wording, here and in the scramble ("The North Pole met its requirements with one exception."), and
-#   its last sentence with the count as of December 23.
+# - The summary's wording, in `summary-for-santa` ("The North Pole met its requirements with one exception...").
+# - Which three logs the reader tests. The bear (Day 13), the snow globe (Day 15) and the first popular toy (Day 22) are
+#   all in the story already.
 # - Sandabütz carries the audit on a tablet (Day 19: Pell says to bring Santa a digital copy).
 # - In the exercises: see each file's comment.
 title: "December 23: What the Evidence Shows"
 description: "The last of the five popular toys go green, and Sandabütz asks you to leave one result out."
-summary: "Writes the operation results of a Gemara Audit Log: classifying what the evidence shows as a Strength, Finding or Observation, building one complete result with a criteria reference, evidence and a required recommendation, recording a remediation as a result whose evidence cites the passing logs, writing the summary last, and keeping a finding that has since been fixed."
+summary: "Walks through the operation half of an audit with worked examples: writing down what a gate should have done before looking at what it did, counting logs against an independent list to find anything that was never checked, building a complete Finding with its criteria, evidence and required recommendation, recording a remediation as a result whose evidence cites the passing logs, choosing a summary a decision-maker can use, and keeping a finding that has since been fixed."
 date: 2026-12-23
 draft: true
 authors: [revanite]
@@ -31,19 +33,29 @@ story: |
 
   Pell and Oda are both at Pell’s desk, and neither of them looks up.
 
-  You’ve finished with the documents. Today is the operation review: you read the logs and the runs, and write down what state the toys are really in.
+  You’ve finished with the documents. Today you read the logs and the runs, and find out what state the toys are really in.
 
-  The morning goes by in logs.
+  You start with the gate. The policy says that it stops every toy that isn’t ready, and you want to see for yourself whether it did.
 
-  By noon you have three statements. Each one is about something everyone in the room watched happen.
+  You take three toys’ Evaluation Logs from the record store. Before you look at the pipeline’s run history, you write down what the gate *should* have done with each one. That way, you can’t talk yourself into agreeing with whatever you find.
 
-  {% include "results-to-types-match-pairs.yaml" %}
+  {% include "gate-test-fill-in-the-blank.yaml" %}
 
-  Each statement has to be written out as a full result. You start with the one that will get the most attention.
+  Then you open the run history. All three runs match what you wrote.
+
+  You do the same with every other log that didn’t pass. It takes most of the morning, and every run matches. That’s a Strength, and you write it into the audit.
+
+  But you’ve only tested toys that have a log. If a toy was never checked at all, there would be nothing in the record store to tell you.
+
+  {% include "count-against-multiple-choice.yaml" %}
+
+  You count both. The assembly orders list 1,012 kinds of toy, and all 1,012 have an Evaluation Log. Nothing is missing today.
+
+  Then you look at the older logs, and it wasn’t always true. On December 15, the first sweep wrote logs for only 974 toys. The other thirty-eight had no bill of materials. The second sweep logged every one of them as `Failed`.
 
   {% include "finding-result-fill-in-the-blank.yaml" %}
 
-  The Strength needs no recommendation. The Observation gets none either, since the policy never asked for an Enforcement Log.
+  You write down one more thing before lunch. The gate’s decisions are kept in the pipeline’s run history, and the team doesn’t write an Enforcement Log. The policy never asked for one, so it’s an Observation with no recommendation. The next auditor will want to know where to look.
 
   A little after two o’clock, Pell stands up.
 
@@ -73,11 +85,11 @@ story: |
 
   Now you can write the summary. It comes last, because every word in it needs a result underneath.
 
-  {% include "summary-sentence-scramble.yaml" %}
+  Santa will read it first, and he might not read anything else.
 
-  The next sentence names the exception, which is the Finding, and says that it’s fixed. The one after that passes on Tuesday’s advice about the policy’s list of risks.
+  {% include "summary-for-santa-multiple-choice.yaml" %}
 
-  You check the last sentence against the record store before you write it: *As of December 23, four kinds of toy have no passing log and stay off the sleigh until they do.*
+  You check each part of it against your results, and count the four in the record store yourself. Then you add one more line, which passes on Tuesday’s advice about the policy’s list of risks.
 
   Sandabütz arrives as you finish, and reads the whole audit twice.
 

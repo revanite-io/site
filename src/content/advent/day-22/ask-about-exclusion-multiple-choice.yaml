@@ -1,0 +1,15 @@
+# Audit work: interviewing the person who made a change. Teaches asking an open question about one specific thing,
+# not a leading or an accusing one. Amka's answer in the story follows from the right question.
+# Options render in file order, so the answer is not first.
+type: multiple-choice
+question: "You want to find out what dropping that check did to the risk. What do you ask Amka?"
+options:
+  - text: "“Slow compliance is still under control, isn’t it?”"
+    hint: "She can say yes, and you’ve learned nothing. The question already told her which answer you wanted."
+  - text: "“Why did you leave the policy with a mistake in it?”"
+    hint: "You’ve decided what happened before asking her. People who feel blamed defend themselves, and you need her to explain."
+  - text: "“What was the intake check there to do, before you took it out?”"
+    answer: true
+  - text: "“Can you put the intake check back?”"
+    hint: "That’s a fix, and you don’t know yet what the problem is."
+correct: "It’s about one specific thing, and she can’t answer it with a yes or a no. She has to tell you what she knows, and then you can compare her answer with what the documents say."

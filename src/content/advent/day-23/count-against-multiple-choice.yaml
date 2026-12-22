@@ -1,0 +1,15 @@
+# Audit work: testing completeness. A log can't show what was never checked, so the count has to come from a list
+# that doesn't depend on the thing being tested. This is Day 15's lesson, used by the auditor.
+# Options render in file order, so the answer is not first.
+type: multiple-choice
+question: "You want to know whether any toy was never checked. What do you count the logs against?"
+options:
+  - text: The pipeline’s run history
+    hint: A toy that never went through the pipeline has no run either. It would be missing from both, and the two counts would still match.
+  - text: The bills of materials on file
+    hint: That’s what the first sweep used. A toy without one was never checked, so the two counts matched and thirty-eight toys went unnoticed.
+  - text: The workshops’ assembly orders
+    answer: true
+  - text: The number of toys that passed
+    hint: Those toys all have logs already. You’re looking for the ones that don’t.
+correct: The assembly orders come from the workshops, and a toy is on them whether or not anybody ever checked it. When you want to know what’s missing, count against a list that somebody else keeps for their own reasons.

@@ -1,0 +1,16 @@
+# The audit's `summary` (required on #AuditLog), written last. Audit work: choosing words that a decision-maker can use
+# and that the results support. Replaces the sentence scramble (2026-12-22).
+# Day 24 has Santa quote "with one exception" and "four kinds of toy": change them together.
+# Options render in file order, so the answer is not first.
+type: multiple-choice
+question: "Which summary do you give Santa?"
+options:
+  - text: "Every toy on the sleigh is safe, and the team did a wonderful job."
+    hint: "No audit can promise that every toy is safe. And he’d find the Finding by himself, one page later."
+  - text: "All 1,012 targets were evaluated against NP-VULN-01 and NP-INV-01. See the results below."
+    hint: "It’s true, but Santa still doesn’t know whether he can leave. Say what you concluded, in words he uses."
+  - text: "The North Pole met its requirements with one exception, which has been fixed. As of December 23, four kinds of toy have no passing log, and they stay off the sleigh until they do."
+    answer: true
+  - text: "Thirty-eight toys had no bill of materials."
+    hint: "That was true on the 15th. By itself, it hides that they’re fixed, and that almost everything else went well."
+correct: "It gives your conclusion first, then what went wrong, then what’s still open and on which date. Every part of it has a result or a log behind it, so Santa can ask about any of it."

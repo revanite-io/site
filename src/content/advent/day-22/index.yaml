@@ -10,6 +10,9 @@
 # CRA and the December guidance, and neither asks for intake speed or a list of risks, so it is an Observation, and
 # its recommendations are advice. The two exercises about the Gap are gone.
 #
+# The exercises are audit work on the story's own documents, not questions about audits (Eddie, 2026-12-22: the
+# design-or-operation sort "didn't seem practical").
+#
 # Joins:
 # - Day 21: Amka's notebook line, and the fix sent upstream.
 # - Day 20: "Now the two documents disagree."
@@ -20,11 +23,12 @@
 #   no longer matters, so Days 22 and 23 track the five).
 # - The first toy passes on Tuesday morning, as Pell promised on Day 21. The other four pass on Wednesday.
 # - What Amka wrote in her notebook.
+# - The copied-out policy excerpt. Its content is Days 10 and 18; the wording is shortened.
 # - The Strength, as the audit's first result.
 # - In the exercises: see each file's comment.
 title: "December 22: The Elves’ Own Risks"
 description: "The policy keeps Santa out of trouble. Now you ask whether it does the same for the elves."
-summary: "Reviews a Gemara policy against its own Risk Catalog: telling a design review from an operation review, handling a risk that the policy’s own gate causes, noticing a risk still listed as mitigated after its check was excluded, and writing that up as an Observation whose recommendation is advice. Also records controls that follow no guidance."
+summary: "Walks through the design half of an audit with worked examples: tracing each risk in a Risk Catalog to what the policy does about it, telling a claim of mitigation from something that backs it up, asking the person who made a change an open question, recommending what to do about a risk the policy’s own gate causes, and writing the result up as an Observation. Also records controls that follow no guidance."
 date: 2026-12-22
 draft: true
 authors: [revanite]
@@ -50,15 +54,33 @@ story: |
 
   Pell looks up from his desk. “Don’t you need our logs for that?”
 
-  {% include "design-or-operation-sort.yaml" %}
+  “Tomorrow,” you say. “The logs will tell me whether you did what you planned. Today I’m looking for holes in the plan.”
 
-  “Tomorrow I’ll read the logs,” you tell him. “Today I only need two documents.”
+  The Risk Catalog is where the elves wrote down what they’re afraid of. You’re going to take each risk in it, and follow it to whatever the policy does about it.
 
-  You put the Risk Catalog and the policy next to each other. The catalog is where the elves wrote down what they’re afraid of. The policy has a list called `risks`, where it says which of those it has dealt with.
+  You start by copying out the parts of the policy that you need.
 
-  You start with the risk that Amka added on Sunday, `held-back-toys`. The catalog says that it’s `Critical`, and that the elves will accept almost none of it.
+  <aside class="elf-note">
 
-  The policy doesn’t mention it at all.
+  **From the policy, version 2026.12.18**
+
+  **Risks it lists as mitigated:** an exploitable toy ships, incomplete inventory, slow compliance, Santa cancels
+
+  **What it asks for:**
+
+  - Every toy is scanned, and the gate stops any toy with a vulnerability nobody has answered
+  - Every toy has a bill of materials
+  - Every finding gets a response within one day
+  - The elves’ hours are reviewed every week
+  - Every record can be found in the record store
+
+  **What it excludes:** intake decisions recorded within one day
+
+  </aside>
+
+  {% include "risk-trace-fill-in-the-blank.yaml" %}
+
+  One row says *Nothing*. It’s the risk that Amka added on Sunday, `held-back-toys`. The catalog says that it’s `Critical`, and that the elves will accept almost none of it. The policy doesn’t mention it at all.
 
   “It’s worse than that,” Oda says. “Our gate is what holds them back. The policy is *causing* it.”
 
@@ -68,15 +90,21 @@ story: |
 
   {% include "held-back-recommendation-multiple-choice.yaml" %}
 
-  Amka nods slowly. Then she opens her notebook to the line she wrote yesterday, and turns it around so that you can read it.
+  You go back to your table. The row for slow compliance bothers you too. It has something in it, but the policy used to do more. The deadline for intake decisions is on the excluded list now.
+
+  Amka is the one who excluded it, so you go and sit down at her desk.
+
+  {% include "ask-about-exclusion-multiple-choice.yaml" %}
+
+  Amka doesn’t answer right away. She opens her notebook to the line she wrote yesterday, and turns it around so that you can read it.
 
   *If the law doesn’t need it, why did we check intake speed?*
 
   “I was up half the night with that,” she says. “Then I remembered. It was never for Santa. It was for us. If intake gets slow, everything behind it gets slow, and the toys aren’t ready in time.”
 
-  That’s another risk in the catalog, `slow-compliance`. You find it in the policy’s list, under `mitigated`.
+  “And the policy still lists that risk as mitigated,” you say.
 
-  “It still says we’ve handled it,” Amka says. “But on Friday I took out one of the checks that handled it, and I never came back to this list.”
+  She finds the line. “It does,” she says. “On Friday I took out one of the checks that handled it, and I never came back to this list.”
 
   So the list is wrong in two places. One risk is missing, and another isn’t handled as well as the policy says.
 

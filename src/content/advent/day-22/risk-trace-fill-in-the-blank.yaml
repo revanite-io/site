@@ -1,0 +1,18 @@
+# Audit work: a trace from each risk in the Risk Catalog (Day 10, plus Day 20's `held-back-toys`) to what the policy
+# (2026.12.18) does about it, using the excerpt printed just above. The reader finds the missing risk; the story
+# names it afterward. The two decoys are the two mistakes an auditor makes here: counting an excluded check, and
+# taking the word "mitigated" as proof. The Santa row is filled in as the worked example.
+type: fill-in-the-blank
+layout: table
+text: |
+  The risk | What the policy does about it
+  Santa cancels because he can’t see that the toys are compliant | Keeps every record where he can ask to see it
+  A toy ships with a vulnerability that can be exploited | {Scans every toy, and stops it at the gate}
+  Nobody can say which software is in a delivered toy | {Asks for a bill of materials for every toy}
+  Compliance work is so slow that the toys aren’t ready | {Sets a response deadline, and reviews the elves’ hours}
+  Toys are held back at the gate and miss the delivery | {Nothing}
+decoys:
+  Asks for intake decisions within one day: Look at the last line of your notes. The policy excluded that on Friday, so it can’t count as an answer to anything.
+  Lists it as mitigated: That’s the policy’s claim. You’re looking for whatever backs the claim up.
+correct: Auditors call this a trace. Four of the risks lead to something the policy really does. One leads nowhere, and you’d never have seen that by reading either document alone.
+hint: Some of these are in the wrong rows. For each risk, ask which line in your notes would make it less likely. If no line would, say so.
