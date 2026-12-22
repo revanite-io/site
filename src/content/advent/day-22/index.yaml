@@ -18,7 +18,7 @@
 # Made up, change freely:
 # - Amka wipes the 96 off the board and leaves Monday's five lines (Eddie, 2026-12-22: after Day 20 the count of kinds
 #   no longer matters, so Days 22 and 23 track the five).
-# - The first toy is fixed but still on the factory floor, because there are so many of it.
+# - The first toy passes on Tuesday morning, as Pell promised on Day 21. The other four pass on Wednesday.
 # - What Amka wrote in her notebook.
 # - The Strength, as the audit's first result.
 # - In the exercises: see each file's comment.
@@ -32,13 +32,11 @@ tags: [gemara]
 image: /images/advent-of-gemara-og-v2.png
 
 story: |
-  On Tuesday morning, the 96 is gone from the whiteboard. Only the five lines are left.
+  On Tuesday morning, the 96 is gone from the whiteboard. Only the five lines are left, and the first one is crossed off.
 
   “I wiped it off,” Amka says. “We were counting the wrong thing.”
 
-  None of the five is crossed off yet.
-
-  “I’ve fixed the code for the first one,” Pell says. “But we made a lot of that toy, and every single one has to go back through the factory floor. That won’t be done until tomorrow. I’m starting on the other four now.”
+  “The first toy went back through the factory floor overnight,” Pell says. “It passed this morning. I’m starting on the other four now.”
 
   “Did you send the fix upstream?” Amka asks him.
 
@@ -106,6 +104,6 @@ story: |
 
   By evening the audit has three results in it, and you’ve finished with the documents.
 
-  All five lines are still on the whiteboard.
+  There are still four lines left on the whiteboard.
 
   Tomorrow you read the logs.

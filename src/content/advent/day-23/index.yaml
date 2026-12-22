@@ -11,14 +11,14 @@
 # Made up, change freely:
 # - The board: Amka crosses off the five lines. There is no running count (Eddie, 2026-12-22). The only number is the
 #   four kinds that stay behind, because the audit has to say so.
-# - The times: the first of the five goes green a little after two, the other four an hour later.
+# - The times: the second of the five goes green a little after two, the last three an hour later (the first was Tuesday).
 # - Pell and Oda working at Pell's desk, and Amka's line about holding the last four.
 # - The summary's wording, here and in the scramble ("The North Pole met its requirements with one exception."), and
 #   its last sentence with the count as of December 23.
 # - Sandabütz carries the audit on a tablet (Day 19: Pell says to bring Santa a digital copy).
 # - In the exercises: see each file's comment.
 title: "December 23: What the Evidence Shows"
-description: "The five toys half the world is waiting for go green, and Sandabütz asks you to leave one result out."
+description: "The last of the five popular toys go green, and Sandabütz asks you to leave one result out."
 summary: "Writes the operation results of a Gemara Audit Log: classifying what the evidence shows as a Strength, Finding or Observation, building one complete result with a criteria reference, evidence and a required recommendation, recording a remediation as a result whose evidence cites the passing logs, writing the summary last, and keeping a finding that has since been fixed."
 date: 2026-12-23
 draft: true
@@ -27,7 +27,7 @@ tags: [gemara]
 image: /images/advent-of-gemara-og-v2.png
 
 story: |
-  On Wednesday morning, all five lines are still on the whiteboard.
+  On Wednesday morning, there are still four lines left on the whiteboard.
 
   Pell and Oda are both at Pell’s desk, and neither of them looks up.
 
@@ -47,11 +47,11 @@ story: |
 
   A little after two o’clock, Pell stands up.
 
-  “The first one is green,” he says.
+  “The second one is green,” he says.
 
-  Amka crosses off the first line.
+  Amka crosses it off.
 
-  An hour later, the other four are green too, and she crosses off the rest.
+  An hour later, the last three are green too, and she crosses off the rest.
 
   Pell brings you what you asked for on Monday. He has five passing Evaluation Logs, one for each toy, each written by the plugin and filed in the record store.
 
