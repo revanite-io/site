@@ -1,7 +1,0 @@
-# Added 2026-12-19 (five or six exercises a day). Recalls Day 19: `required` sits on the recommendation, and a
-# result of any type can carry a required fix. Applied to the Gap the reader has just written.
-type: true-false
-statement: This result is a Gap and not a Finding, so its recommendation can only be advice.
-answer: false
-correct: Right. The result’s type says what the evidence shows. Whether the fix is mandatory is a separate true or false on the recommendation. This Gap carries a required fix, the way Saturday’s sample did.
-hint: Think back to Saturday’s sample audit. Its only result was a Gap, and Sandabütz still found a fix that had to be made.

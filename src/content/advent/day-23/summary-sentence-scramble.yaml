@@ -1,11 +1,11 @@
 # The audit's `summary` (required on #AuditLog), written last. The scramble is its first sentence only; the story
-# adds the rest. Eight words, no comma, so the fronted order uses the same tiles and both are accepted.
-# Day 24 has Santa quote "with two exceptions": change both together.
+# adds the rest. Nine words, no comma, so the fronted order uses the same tiles and both are accepted.
+# Day 24 has Santa quote "with one exception": change both together.
 # Made up, change freely: the sentence.
 type: sentence-scramble
 prompt: The summary is written last, and Santa reads it first. Put its opening sentence in order.
 answer:
-  - The team followed its policy with two exceptions.
-  - With two exceptions the team followed its policy.
-correct: That’s one sentence, and each part of it has a result underneath. The two exceptions are the Finding and the Gap, and the summary names them next.
-hint: Start with who was audited, then what they did, and end with how many things Santa will ask about.
+  - The North Pole met its requirements with one exception.
+  - With one exception the North Pole met its requirements.
+correct: That’s one sentence, and each part of it has a result underneath. The one exception is the Finding, and the summary names it next. Tuesday’s Observation isn’t an exception, because it didn’t break any requirement.
+hint: Start with who was audited, then what they did, and end with what went wrong along the way.

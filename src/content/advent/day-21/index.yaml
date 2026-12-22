@@ -1,22 +1,28 @@
-# Story by Claude (2026-12-19), to `_plan/days-21-24-brief.md`, reworked by Eddie (2026-12-20). Exercises by
-# Claude, with Eddie's edits. Released 2026-12-21.
+# Story by Claude (2026-12-19), reworked by Eddie (2026-12-20), released 2026-12-21. Restructured by Claude at Eddie's
+# request on 2026-12-22, around the Lexicon's definition of an audit.
 #
-# Goal: an audit starts as two piles, criteria and evidence, with the team's own documents in neither. An audit can be held to a policy or to guidance.
-# This one is held to guidance (Eddie, 2026-12-20): the CRA and the December Guidance Catalog. The policy at
-# 2026.12.18 is information the audit reads, so each of its exclusions is checked against the criteria (sets up
-# Tuesday). Evidence need not be Gemara. The team forks the code; the reader audits and fixes nothing.
+# Goal: an audit reviews Policies and posture. Policies first: would following the policy keep Santa from a fine?
+# Then posture: what shows the state the toys are really in? The criteria are the CRA and the December Guidance
+# Catalog (Eddie, 2026-12-20); the policy at 2026.12.18 is reviewed, so it is not one of them. The team forks the
+# code; the reader audits and fixes nothing. Day 22 takes the policy against the elves' own risks.
+#
+# The two piles and their sort are gone (2026-12-22): the definition does that job.
+#
+# Joins:
+# - Oda's question about the policy is Eddie's line (2026-12-22).
+# - Amka writes in her notebook. Day 22 opens the notebook and shows the line.
+# - Sandabütz moves Santa's reading from Wednesday (Day 19) to Thursday. This one line is the join.
+# - Amka says the CRA wants the fix sent upstream. Day 22 has Pell send it. No document of the team's asks for it.
 #
 # Made up, change freely:
-# - Pell forked the first toy's code before breakfast.
-# - Amka's five lines on the board under the number, with Pell's name beside the first. None of the five is named (Eddie, 2026-12-20).
-# - The big table at the back of the room.
-# - Sandabütz moving Santa's reading from Wednesday to Thursday morning because the team asked for a day. Day 19
-#   (published) says Wednesday; the brief says Thursday. This one line is the join. Cut it if Day 19 is edited.
-# - Pell offering a note in place of proof, and Oda's "homework rule" line (it echoes hers on Day 20).
+# - Pell forked the first toy's code before breakfast. Amka's five lines on the board, none of them named
+#   (Eddie, 2026-12-20).
+# - The big table, and Oda sitting down to watch.
+# - Pell offering a note in place of proof.
 # - In the exercises: see each file's comment.
 title: "December 21: Criteria and Evidence"
-description: "The team forks the code nobody else will fix, and you start the audit with two piles."
-summary: "Assembles an audit's inputs: the difference between criteria (here the regulation and guidance a target is held to) and evidence (the logs and records that show what was done about them), with the policy and catalogs as the documents the audit judges, why an audit of guidance still checks each requirement the policy excludes, and how to cite non-Gemara evidence such as a pipeline run by a declared source and download URL."
+description: "The team forks the code nobody else will fix, and you ask whether their policy would really keep Santa out of trouble."
+summary: "Starts an audit from the Gemara Lexicon’s definition, a review of both Policies and posture: listing the law and guidance as the audit’s criteria, tracing what the law asks for to the documents that answer it, checking a requirement the policy excludes against the criteria, and citing evidence of posture, including non-Gemara evidence such as a pipeline run."
 date: 2026-12-21
 draft: false
 authors: [revanite]
@@ -34,45 +40,69 @@ story: |
 
   “Sure,” Pell says dismissively. “This first one shouldn’t take all day. I’ll let you know when I’m finished.”
 
-  So you leave the toys to the team, and take the big table at the back of the room.
+  The toys are the team’s job this week. Yours is the audit. You take the big table at the back of the room, and Oda pulls up a chair to watch.
 
-  An audit starts as two piles. One pile is what the team is held to. The other shows what the team did about it.
+  “So where do you start?” she asks.
 
-  {% include "criteria-or-evidence-sort.yaml" %}
+  You start by making sure that you both mean the same thing by the word *audit*, and open the Gemara Lexicon.
 
-  The policy and the team’s catalogs are in neither pile. They are what the audit judges.
+  {% include "audit-definition-multiple-choice.yaml" %}
 
-  There are only two criteria. They go into the audit’s `criteria` list, where each document is named by the id you gave it at the top of the file.
+  “*Established requirements*,” Oda reads. “We have a lot of those. Which ones are you using?”
+
+  “The ones Santa is worried about,” you say. “He brought me here because he doesn’t want a fine. So I’m using the law, and the guidance your team chose to help you follow it.”
+
+  In an Audit Log, those are called the `criteria`. You list them first, and write down exactly which version of the policy you’re about to review.
 
   {% include "audit-criteria-fill-in-the-blank.yaml" %}
 
-  Amka reads the two lines over your shoulder.
+  Oda frowns at the list. “You left out the policy,” she says. “What was the whole point of making a policy if it’s not to audit our compliance with it?”
 
-  “The policy has excluded intake speed since Friday,” she says. “So that one is out of your audit, right?”
+  “I’ll get to that,” you say. “But imagine that the policy forgot something the law asks for. You could follow it perfectly, and Santa would still get his fine. So I have to check the policy itself first.”
+
+  She thinks about it, then slides the policy across the table to you.
+
+  You open the CRA beside it. Since the first week, the team has been working on three things that the law asks for. You go looking for the place where the team’s documents answer each one.
+
+  {% include "law-to-documents-match-pairs.yaml" %}
+
+  “So nothing’s missing,” Oda says.
+
+  “Not from those three,” you say.
+
+  Amka has been listening from her desk. “What about the thing we took out?” she asks. “The policy has excluded intake speed since Friday. So that one is out of your audit, right?”
 
   {% include "excluded-requirement-multiple-choice.yaml" %}
 
+  You check both. The guidance says that every intake decision has to be recorded with its basis, and the team still does that. Neither the guidance nor the law says how quickly.
+
+  “So Santa won’t get fined because I dropped it,” Amka says.
+
+  “Not for that,” you agree.
+
   She writes something in her notebook, but doesn’t say what.
 
-  There is much more evidence. Most of it is in the record store, where the plugin has filed an Evaluation Log for every kind of toy.
+  That’s enough about the policy for one day. But the definition also said *posture*, and a good policy won’t help Santa if the toys don’t live up to it. Now you need evidence of what state the toys are really in.
 
-  One part of it isn’t in the record store at all.
+  Most of it is in the record store, where the plugin has filed an Evaluation Log for every kind of toy. But those logs don’t show what the gate did with each toy.
 
-  “The gate’s decisions are in the pipeline’s run history,” Pell says. “That isn’t a Gemara document. Can you even use it?”
+  “The gate’s decisions are in the pipeline’s run history,” Pell calls over. “That isn’t a Gemara document, though. Can you even use it?”
 
-  You tell him that an audit doesn’t care what format its evidence is in, but the pieces link together easily if they’re all written using Gemara specifications. What the audit really cares about is that a reader can easily find the reference material.
+  You tell him that an audit doesn’t care what format its evidence is in. What matters is that a reader can find the same thing you were looking at.
 
   {% include "pipeline-run-evidence-fill-in-the-blank.yaml" %}
 
-  Then you lay everything out by layer, the team’s own documents included, to see whether anything is missing.
+  Oda looks over everything you have open. “That’s a lot of documents,” she says. “How do you know you haven’t forgotten one?”
+
+  It’s a fair question. You draw the seven layers on a sheet of paper, and put each document where it belongs.
 
   {% include "piles-by-layer-fill-in-the-blank.yaml" %}
 
   Lunch comes and goes.
 
-  Sandabütz stops at your table in the afternoon, and reads both lists twice.
+  In the afternoon, Sandabütz stops at your table and reads the sheet twice.
 
-  “Santa reads this on Thursday morning now,” he says. “The team asked me for one more day, so I moved it. Make sure you’re ready.”
+  “Santa reads the audit on Thursday morning now,” he says. “The team asked me for one more day, so I moved it. Make sure you’re ready.”
 
   Pell hears that and comes over.
 
@@ -80,10 +110,10 @@ story: |
 
   {% include "fix-proof-multiple-choice.yaml" %}
 
-  You tell him a note won’t do. For each fixed toy you want its passing Evaluation Log, written by the plugin and filed in the record store, so that it connects into the audit more easily.
+  You tell him a note won’t do. For each fixed toy you want its passing Evaluation Log, written by the plugin and filed in the record store.
 
   “So the same proof as every other toy,” he mumbles, then goes back to his fork.
 
-  By evening, the audit names its criteria, and you know where every piece of evidence is. The whiteboard still says 96.
+  By evening, you know that the policy answers those three parts of the law, and you know where to find the evidence for the rest of the audit.
 
-  Tomorrow you start reading.
+  The whiteboard still says 96, and Amka is still frowning at her notebook.

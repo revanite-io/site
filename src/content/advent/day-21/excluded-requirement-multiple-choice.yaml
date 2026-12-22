@@ -1,7 +1,7 @@
 # Sets up Day 22. Ruled by Eddie 2026-12-20: the audit is held to the CRA and the December guidance, and reads
 # the policy as information. So an exclusion in the policy doesn't settle anything: the auditor checks whether
-# the criteria ask for what the policy dropped (NP-INTAKE-02.01, excluded since Day 18). The verdict is Day 22's
-# (ruled: the CRA doesn't ask for it). Options render in file order, so the answer is not first.
+# the criteria ask for what the policy dropped (NP-INTAKE-02.01, excluded since Day 18). The story gives
+# the verdict right after: neither asks for it (the CRA is ruled; NPG-05 asks only for the decision and its basis). Options render in file order, so the answer is not first.
 type: multiple-choice
 question: "Since Friday the policy has listed NP-INTAKE-02.01, intake speed, under its exclusions. Does that take it out of your audit?"
 options:

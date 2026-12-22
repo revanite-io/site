@@ -1,0 +1,13 @@
+# Recalls Day 2's Lexicon definition of an audit, word for word, with new wrong answers. The point today is that
+# the definition names the Policies as part of what is reviewed, so the policy is
+# reviewed before the toys are (Eddie, 2026-12-22).
+type: multiple-choice
+question: "How does the Gemara Lexicon define an audit?"
+options:
+  - text: "A check of every product’s logs, to confirm that the team followed its Policy."
+    hint: "That’s only part of it. An audit doesn’t take the Policy for granted."
+  - text: "A formal, opinionated review of an organization’s Policies and posture, conducted at a specific point in time to verify that established requirements are met."
+    answer: true
+  - text: "An ongoing process that collects results over time, to catch non-compliance as it happens."
+    hint: "That’s closer to continuous monitoring. Santa needs one answer before the sleigh leaves."
+correct: "An audit looks at two things. One is the Policies the team wrote. The other is its posture, which is the state things are really in. Both get compared with requirements that were established beforehand."

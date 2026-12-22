@@ -1,8 +1,8 @@
-# What an audit does and doesn't claim: a scoped opinion that the policy was followed. The policy asks for no
+# What an audit does and doesn't claim: a scoped opinion that requirements were met. The law asks for no
 # known exploitable vulnerabilities at Distribution (Day 6), and the monitoring policy exists for what is
 # published afterward (Day 18).
 type: true-false
 statement: The audit supports a yes, so no toy on the sleigh has a vulnerability in it.
 answer: false
-correct: Right. The audit says the team did what its policy says. The policy asks that no toy leaves with a known vulnerability that can be exploited in it. One that’s published in January isn’t known yet, which is why a second policy takes over at midnight.
+correct: Right. The audit says that the North Pole met its requirements. The law asks that no toy leaves with a known vulnerability that can be exploited in it. One that’s published in January isn’t known yet, which is why a second policy takes over at midnight.
 hint: Think back to the first Sunday, and the difference between every vulnerability and the ones the law asks about. Then think about what gets published after the sleigh has gone.

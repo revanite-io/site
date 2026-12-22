@@ -1,0 +1,12 @@
+# The Policies half of the audit: does what the team wrote cover what the law asks for? Three obligations, each
+# published in the story already: Annex I Part I(2)(a) and Part II(1) are the clauses Day 8's controls cite, and
+# Article 14 reporting is in the monitoring policy (Days 5 and 18). The story says "three things", not "everything":
+# sending a fix upstream (Amka, today) is also in the CRA, and none of the team's documents asks for it.
+type: match-pairs
+prompt: Match each thing the law asks for to the place where the team’s documents answer it.
+pairs:
+  - ["Don’t ship a toy with a known exploitable vulnerability", "The scan and gate, under NP-VULN-01"]
+  - ["Know which software components are in every toy", "The bill of materials, under NP-INV-01"]
+  - ["Report a vulnerability that attackers are using in toys already delivered", "The monitoring policy’s 24-hour deadline"]
+correct: Each one has an answer. The first two are controls that the December policy imports. The third is about toys that have already left, so it’s in the monitoring policy.
+hint: Not all of those are right. Which one stops a toy, which one lists what’s inside it, and which one is about toys that are already gone?

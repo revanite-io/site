@@ -1,23 +1,30 @@
-# Story and exercises by Claude (2026-12-19), to `_plan/days-21-24-brief.md`. `draft: true` until Eddie releases it.
+# Story and exercises by Claude, restructured 2026-12-22 at Eddie's request to follow the new Day 21. Released the
+# same day.
 #
-# Goal: the design review. Before asking whether the team followed its documents, the auditor asks whether the
-# documents hold together, each judged against the layer it cites. Exactly two results, both true of the
-# published documents: a Gap (NP-THR-02 / NP-INTAKE-02.01 excluded / `slow-compliance` still listed as
-# mitigated) with a required recommendation, and an Observation (NP-REC-02 and NP-TIME-01 follow no guidance)
-# with none.
+# Goal: Day 21 held the policy up against the law (Santa's worry). Today it is held up against the elves' own Risk
+# Catalog (their worry), which is where Sunday ended: the catalog accepts almost none of `held-back-toys`, and the
+# policy's own gate causes it. The same reading finds `slow-compliance` still listed as mitigated after its check
+# was excluded.
+#
+# Changed from the earlier draft: the intake item was a Gap held to `sd-process-controls`. The criteria are now the
+# CRA and the December guidance, and neither asks for intake speed or a list of risks, so it is an Observation, and
+# its recommendations are advice. The two exercises about the Gap are gone.
+#
+# Joins:
+# - Day 21: Amka's notebook line, and the fix sent upstream.
+# - Day 20: "Now the two documents disagree."
+# - Day 23's summary and Day 24's Santa both mention the advice about the list of risks. Lily has REC-01 on Day 24.
 #
 # Made up, change freely:
-# - The board: 68. Twenty-eight kinds went green overnight from the first forked fix, because they share one old
-#   library. None of them is one of the five.
-# - Pell's "The five are harder. Tomorrow." and his "Can a Gap do that?" (the lead-in to the true-false).
-# - Amka's lines: that intake keeping up was part of how the team handled `slow-compliance`, and that she will
-#   take the recommendation to Lily.
-# - The order of the review (threats first, then the policy's risks, then the rest of the controls in the
-#   afternoon), and that the first threat is fine.
+# - The board: 71. Twenty-five kinds went green overnight from the first forked fix. The popular toy it was meant for
+#   is still on the factory floor, because there are so many of it. (Not twenty-seven: that is Day 17's count of toys
+#   with the font library.)
+# - What Amka wrote in her notebook.
+# - The Strength, as the audit's first result.
 # - In the exercises: see each file's comment.
-title: "December 22: The Design Review"
-description: "The first fixed toys go green, and you find a hole in the documents right beside the risk the team wrote down on Sunday."
-summary: "Reviews the design of a set of Gemara documents before their operation: judging each document against the layer it cites, tracing a threat to its control, its requirement and the policy's exclusion, writing that as a Gap with a required recommendation, and recording controls that follow no guidance as an Observation with none."
+title: "December 22: The Elves’ Own Risks"
+description: "The policy keeps Santa out of trouble. Now you ask whether it does the same for the elves."
+summary: "Reviews a Gemara policy against its own Risk Catalog: telling a design review from an operation review, handling a risk that the policy’s own gate causes, noticing a risk still listed as mitigated after its check was excluded, and writing that up as an Observation whose recommendation is advice. Also records controls that follow no guidance."
 date: 2026-12-22
 draft: true
 authors: [revanite]
@@ -25,70 +32,80 @@ tags: [gemara]
 image: /images/advent-of-gemara-og-v2.png
 
 story: |
-  On Tuesday morning the whiteboard says 68.
+  On Tuesday morning the whiteboard says 71.
 
-  The first forked fix went into twenty-eight kinds of toy overnight. Each of them has a new Evaluation Log, and each log is green.
+  “The library I fixed was in twenty-five other kinds of toy,” Pell says. “They all went back through the factory floor overnight, and they’re all green.”
 
-  None of the twenty-eight is one of the five.
+  “And the popular one?” you ask.
 
-  “Those all shared one old library,” Pell says. “The five are harder. Tomorrow.”
+  “It’s fixed, but there are a lot more of it than the others. The factory floor won’t be done with it until tomorrow.”
 
-  You leave him to it, and open the first pile.
+  “Did you send the fix upstream?” Amka asks him.
 
-  Before you ask whether the team followed its documents, you ask whether the documents hold together. That’s the design review.
+  “This morning,” Pell says. “I don’t know if anybody’s there to read it.”
 
-  Each document is judged against the layer it cites. The controls cite threats and guidance. The policy cites risks.
+  You sit down at the big table and write the first result into the audit. It’s a Strength. The policy answers the three things you looked for in the law.
 
-  Whether the team did what the documents say is a second question, called the operation review. That one waits for tomorrow.
+  “So the policy’s fine,” Oda says.
+
+  “It’s fine for Santa,” you say. “Yesterday I checked whether it would keep him from getting a fine. Today I want to know whether it’s any good for you.”
+
+  Pell looks up from his desk. “Don’t you need our logs for that?”
 
   {% include "design-or-operation-sort.yaml" %}
 
-  You start with the threats, and check that each one has a control to answer it.
+  “Tomorrow I’ll read the logs,” you tell him. “Today I only need two documents.”
 
-  The first threat is fine. The second is NP-THR-02, the intake bottleneck.
+  You put the Risk Catalog and the policy next to each other. The catalog is where the elves wrote down what they’re afraid of. The policy has a list called `risks`, where it says which of those it has dealt with.
 
-  One control was written for it: NP-INTAKE-02, “Intake keeps up.” That control has a single requirement, NP-INTAKE-02.01, which says every intake decision must be recorded within one day.
+  You start with the risk that Amka added on Sunday, `held-back-toys`. The catalog says that it’s `Critical`, and that the elves will accept almost none of it.
 
-  That is the requirement the policy has excluded since Friday, because nothing checks it.
+  The policy doesn’t mention it at all.
 
-  Only one other control names the same threat. It’s NP-TIME-01, which reviews the elves’ hours once a week.
+  “It’s worse than that,” Oda says. “Our gate is what holds them back. The policy is *causing* it.”
 
-  Then you turn to the policy’s list of risks. It still lists `slow-compliance` as mitigated.
+  Everyone looks at the frame on the wall.
 
-  You read all of that aloud to the room.
+  “So what are you going to tell us to do?” Pell asks. “Get rid of the gate?”
 
-  Amka puts her pencil down. “That one sits right beside the risk we wrote on Sunday,” she says. “The toys aren’t ready when the sleigh leaves.”
+  {% include "held-back-recommendation-multiple-choice.yaml" %}
 
-  “And our policy says it’s handled,” Oda says.
+  Amka nods slowly. Then she opens her notebook to the line she wrote yesterday, and turns it around so that you can read it.
 
-  “Intake keeping up was part of how we handled it,” Amka says. “I took its check out myself, on Friday.”
+  *If the law doesn’t need it, why did we check intake speed?*
 
-  Now you have to decide what kind of result this is.
+  “I was up half the night with that,” she says. “Then I remembered. It was never for Santa. It was for us. If intake gets slow, everything behind it gets slow, and the toys aren’t ready in time.”
 
-  {% include "intake-result-type-multiple-choice.yaml" %}
+  That’s another risk in the catalog, `slow-compliance`. You find it in the policy’s list, under `mitigated`.
 
-  You write the result out in full.
+  “It still says we’ve handled it,” Amka says. “But on Friday I took out one of the checks that handled it, and I never came back to this list.”
 
-  {% include "intake-gap-fill-in-the-blank.yaml" %}
+  So the list is wrong in two places. One risk is missing, and another isn’t handled as well as the policy says.
 
-  “Required,” Amka reads. She copies the recommendation into her notebook, next to Friday’s sticky note. “I’ll take it to Lily.”
+  “Are we in trouble?” Pell asks.
 
-  “Can a Gap do that?” Pell asks. “I thought only a Finding made you fix something.”
+  “No,” you say. “The law doesn’t care whether the elves get enough energy next year, and your guidance doesn’t say which risks to list. You haven’t broken anything that I’m checking you against. But I’d be a bad auditor if I saw this and didn’t write it down.”
 
-  {% include "gap-required-true-false.yaml" %}
+  “Do we have to fix it?” Amka asks.
 
-  The rest of the controls take all afternoon.
+  “You don’t have to. I’m advising you to.”
 
-  You find one more thing. The controls NP-REC-02 and NP-TIME-01 each answer a threat, and neither one follows any guidance.
+  {% include "risk-list-observation-fill-in-the-blank.yaml" %}
+
+  Amka copies both recommendations into her notebook, under yesterday’s question. “I’ll take the first one to Lily,” she says. “Her policy is the next one.”
+
+  You spend the afternoon on the two Control Catalogs.
+
+  Most of the controls name the guidance they follow. Two of them don’t. NP-REC-02 keeps North Pole secrets out of the records, and NP-TIME-01 keeps an eye on the elves’ hours. Each one names a threat that it answers, and no guidance.
 
   “Is that allowed?” Pell asks.
 
-  It is. Gemara lets a control answer a threat without following guidance. The team wrote those two for its own reasons, and no law asked for them.
+  It is. The team wrote those two for its own reasons, and Gemara lets a control answer a threat without following any guidance.
 
   {% include "no-guidance-multiple-choice.yaml" %}
 
-  That makes two results. Nothing else in the design is wrong, and you tell the team so.
+  By evening the audit has three results in it, and you’ve finished with the documents.
 
-  The whiteboard still says 68 when you close the first pile.
+  The whiteboard still says 71. Five of those are the ones that half the world is waiting for.
 
-  Tomorrow you open the second one.
+  Tomorrow you read the logs.

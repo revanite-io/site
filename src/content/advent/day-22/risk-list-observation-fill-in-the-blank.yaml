@@ -1,0 +1,39 @@
+# One complete #AuditResult for the policy's list of risks. Teaches that a result points at one of the declared
+# criteria (here the December guidance) while its evidence points at the document under review (the policy), and that
+# a recommendation is only advice unless `required` is true. Observation: the criteria are not broken.
+# NPG-03 (rules written down and shared) is the closest guideline; #AuditResult needs a criteria-reference. It is
+# printed, not a blank. The filled-in result passes `cue vet` against Gemara main (73da5fd, 2026-12-22).
+# Made up, change freely: the ids, title, time and wording.
+type: fill-in-the-blank
+layout: code
+text: |
+  results:
+    # ... RES-01, the Strength ...
+    - id: RES-02
+      title: The policy's list of risks is out of date
+      type: {Observation}
+      description: The policy doesn't list held-back-toys, a Critical risk that its own gate causes. It lists slow-compliance as mitigated, but it no longer checks intake speed.
+      criteria-reference:
+        reference-id: {north-pole-guidance}
+        entries:
+          - reference-id: NPG-03
+      evidence:
+        - id: policy-risk-list
+          type: Policy
+          collected-at: 2026-12-22T11:30:00Z
+          source:
+            reference-id: {sd-toy-software-policy}
+      {recommendations}:
+        - id: REC-01
+          text: Name what checks intake speed in the monitoring policy.
+          required: {false}
+        - id: REC-02
+          text: Before next December, add held-back-toys to the gate policy's risks, and say how a held-back toy gets fixed in time.
+          required: false
+decoys:
+  Finding: A Finding says the criteria were not met. The law and the guidance don’t say which risks the policy has to list.
+  Gap: A Gap says the evidence can’t settle the question. You can read the list, so there’s nothing left to settle.
+  "true": That would make the fix mandatory. You told Amka that this one is advice.
+  eu-cra: Look at the entry right below it. NPG-03 is one of the team’s December guidelines, and it isn’t in the CRA.
+correct: The result points at the guidance it was compared with, and its evidence points at the policy you were reading. Nothing you’re checking against was broken, so it’s an Observation, and the team decides what to do with the advice.
+hint: Some words are in the wrong blanks. NPG-03 comes from the December guidance. The evidence is the document with the list in it. And you told Amka whether she has to fix this.

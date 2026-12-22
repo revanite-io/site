@@ -1,0 +1,13 @@
+# Pays off Day 20's ending: the Risk Catalog and the policy disagree about `held-back-toys`. Teaches that a policy's
+# `risks` list is where it answers for the risks in the catalog, and that the gate and the appetite both stay put.
+# Options render in file order, so the answer is not first.
+type: multiple-choice
+question: "The gate is causing a risk that the elves will accept almost none of. What do you recommend?"
+options:
+  - text: "Loosen the gate, so the popular toys can go out as they are"
+    hint: "Those toys have known vulnerabilities in them. Sending them out is what would get Santa his fine."
+  - text: "Raise the appetite in the Risk Catalog, so the two documents agree"
+    hint: "They’d agree on paper, and half the world’s children would still be missing a gift. The elves wrote down what they can live with, and that hasn’t changed."
+  - text: "Keep the gate, add the risk to the policy, and say how a toy that gets held back will be fixed in time"
+    answer: true
+correct: "The law needs the gate, so the gate stays. What the policy never said is what happens next, after a toy is stopped. The team worked that out on Monday, when Pell forked the code. Now the policy should say it too."

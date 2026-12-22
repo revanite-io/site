@@ -12,7 +12,7 @@
 # - The board: 31 in the morning, 26 once the five are green, 4 by nine at night.
 # - The times: the first of the five goes green a little after two, the other four an hour later.
 # - Pell and Oda working at Pell's desk, and Amka's line about holding the last four.
-# - The summary's wording, here and in the scramble ("The team followed its policy with two exceptions."), and
+# - The summary's wording, here and in the scramble ("The North Pole met its requirements with one exception."), and
 #   its last sentence with the count as of December 23.
 # - Sandabütz carries the audit on a tablet (Day 19: Pell says to bring Santa a digital copy).
 # - In the exercises: see each file's comment.
@@ -30,7 +30,7 @@ story: |
 
   None of the five popular toys is green yet. Pell and Oda are both at Pell’s desk, and neither of them looks up.
 
-  You open the second pile. Today is the operation review: you read the logs and the runs against the policy, and write down what they show.
+  You’ve finished with the documents. Today is the operation review: you read the logs and the runs, and write down what state the toys are really in.
 
   The morning goes by in logs.
 
@@ -74,7 +74,7 @@ story: |
 
   {% include "summary-sentence-scramble.yaml" %}
 
-  The next two sentences name the exceptions: the Finding, which is fixed, and Tuesday’s Gap, with its required fix due in January.
+  The next sentence names the exception, which is the Finding, and says that it’s fixed. The one after that passes on Tuesday’s advice about the policy’s list of risks.
 
   You check the last sentence against the whiteboard before you write it: *As of December 23, four kinds of toy have no passing log and stay off the sleigh until they do.*
 
