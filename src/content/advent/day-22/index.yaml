@@ -16,9 +16,9 @@
 # - Day 23's summary and Day 24's Santa both mention the advice about the list of risks. Lily has REC-01 on Day 24.
 #
 # Made up, change freely:
-# - The board: 71. Twenty-five kinds went green overnight from the first forked fix. The popular toy it was meant for
-#   is still on the factory floor, because there are so many of it. (Not twenty-seven: that is Day 17's count of toys
-#   with the font library.)
+# - Amka wipes the 96 off the board and leaves Monday's five lines (Eddie, 2026-12-22: after Day 20 the count of kinds
+#   no longer matters, so Days 22 and 23 track the five).
+# - The first toy is fixed but still on the factory floor, because there are so many of it.
 # - What Amka wrote in her notebook.
 # - The Strength, as the audit's first result.
 # - In the exercises: see each file's comment.
@@ -32,13 +32,13 @@ tags: [gemara]
 image: /images/advent-of-gemara-og-v2.png
 
 story: |
-  On Tuesday morning the whiteboard says 71.
+  On Tuesday morning, the 96 is gone from the whiteboard. Only the five lines are left.
 
-  “The library I fixed was in twenty-five other kinds of toy,” Pell says. “They all went back through the factory floor overnight, and they’re all green.”
+  “I wiped it off,” Amka says. “We were counting the wrong thing.”
 
-  “And the popular one?” you ask.
+  None of the five is crossed off yet.
 
-  “It’s fixed, but there are a lot more of it than the others. The factory floor won’t be done with it until tomorrow.”
+  “I’ve fixed the code for the first one,” Pell says. “But we made a lot of that toy, and every single one has to go back through the factory floor. That won’t be done until tomorrow. I’m starting on the other four now.”
 
   “Did you send the fix upstream?” Amka asks him.
 
@@ -106,6 +106,6 @@ story: |
 
   By evening the audit has three results in it, and you’ve finished with the documents.
 
-  The whiteboard still says 71. Five of those are the ones that half the world is waiting for.
+  All five lines are still on the whiteboard.
 
   Tomorrow you read the logs.

@@ -9,7 +9,8 @@
 # type Strength."). No exercise depends on it. Change that line, or cut it, once it is ruled.
 #
 # Made up, change freely:
-# - The board: 31 in the morning, 26 once the five are green, 4 by nine at night.
+# - The board: Amka crosses off the five lines. There is no running count (Eddie, 2026-12-22). The only number is the
+#   four kinds that stay behind, because the audit has to say so.
 # - The times: the first of the five goes green a little after two, the other four an hour later.
 # - Pell and Oda working at Pell's desk, and Amka's line about holding the last four.
 # - The summary's wording, here and in the scramble ("The North Pole met its requirements with one exception."), and
@@ -26,9 +27,9 @@ tags: [gemara]
 image: /images/advent-of-gemara-og-v2.png
 
 story: |
-  On Wednesday morning the whiteboard says 31.
+  On Wednesday morning, all five lines are still on the whiteboard.
 
-  None of the five popular toys is green yet. Pell and Oda are both at Pell’s desk, and neither of them looks up.
+  Pell and Oda are both at Pell’s desk, and neither of them looks up.
 
   You’ve finished with the documents. Today is the operation review: you read the logs and the runs, and write down what state the toys are really in.
 
@@ -48,9 +49,9 @@ story: |
 
   “The first one is green,” he says.
 
-  An hour later, the other four are green too.
+  Amka crosses off the first line.
 
-  Amka wipes the number off the whiteboard and writes 26.
+  An hour later, the other four are green too, and she crosses off the rest.
 
   Pell brings you what you asked for on Monday. He has five passing Evaluation Logs, one for each toy, each written by the plugin and filed in the record store.
 
@@ -64,11 +65,11 @@ story: |
 
   You give it the type Strength.
 
-  The team keeps working into the evening, and the number keeps changing.
+  The team spends the evening on the less popular toys that the gate is still holding back.
 
-  At nine o’clock that night, the whiteboard says 4.
+  At nine o’clock that night, Amka tells everyone to stop.
 
-  “Those four won’t make it,” Amka says. “I would sooner hold them back than rush them.”
+  “There are four kinds that won’t make it,” she says. “I would sooner hold them back than rush them.”
 
   Now you can write the summary. It comes last, because every word in it needs a result underneath.
 
@@ -76,7 +77,7 @@ story: |
 
   The next sentence names the exception, which is the Finding, and says that it’s fixed. The one after that passes on Tuesday’s advice about the policy’s list of risks.
 
-  You check the last sentence against the whiteboard before you write it: *As of December 23, four kinds of toy have no passing log and stay off the sleigh until they do.*
+  You check the last sentence against the record store before you write it: *As of December 23, four kinds of toy have no passing log and stay off the sleigh until they do.*
 
   Sandabütz arrives as you finish, and reads the whole audit twice.
 
