@@ -2,7 +2,7 @@
 # review reads the evidence against the documents. Two bins, six terms, one axis (documents only, or logs and
 # runs); no word is shared between a term and a section name.
 type: sort
-prompt: Six questions an auditor asks. Which can you answer by reading only the documents, and which need the logs and runs?
+prompt: Here are questions an auditor might ask. Which can you answer by reading only the documents, and which need the logs and runs?
 bins:
   "Design review":
     - "Does every threat have a control that answers it?"
