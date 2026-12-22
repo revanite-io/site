@@ -30,7 +30,7 @@ title: "December 22: The Elves’ Own Risks"
 description: "The policy keeps Santa out of trouble. Now you ask whether it does the same for the elves."
 summary: "Walks through the design half of an audit with worked examples: tracing each risk in a Risk Catalog to what the policy does about it, telling a claim of mitigation from something that backs it up, asking the person who made a change an open question, recommending what to do about a risk the policy’s own gate causes, and writing the result up as an Observation. Also records controls that follow no guidance."
 date: 2026-12-22
-draft: true
+draft: false
 authors: [revanite]
 tags: [gemara]
 image: /images/advent-of-gemara-og-v2.png
@@ -39,6 +39,8 @@ story: |
   On Tuesday morning, the 96 is gone from the whiteboard. Only the five lines are left, and the first one is crossed off.
 
   “I got rid of the big number,” Amka says. “We were counting the wrong thing.”
+
+  She replaces it with the name of five toys, with the tablet toy on top.
 
   “The first toy went back through the factory floor overnight,” Pell says. “It passed this morning. I’m starting on the other four now.”
 
