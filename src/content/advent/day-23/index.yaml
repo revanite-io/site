@@ -14,7 +14,9 @@
 #
 # Made up, change freely:
 # - The nine o'clock loading deadline and the six hours on the factory floor.
-# - One toy stopped at the gate at two, because the vulnerable code is in it twice. Tov spots the second copy.
+# - Order: patch, then the pipeline checks it, then the workshops update every copy (Eddie, 2026-12-22). Amka crosses a
+#   toy off when its copies are updated.
+# - The last patch fails its run just after two, because the vulnerable code is in it twice. Tov spots the second copy.
 # - Oda moving the last builds into the pipeline (Friday's board had 12 kinds waiting for a bill of materials).
 # - 79 kinds stay behind: Friday's 84 waiting for software fixes, less the five popular ones (the other 12 got their bills of
 #   materials). It was 4 before, which
@@ -40,9 +42,9 @@ story: |
 
   When you enter the office, there are four lines left on the whiteboard. Above them, Amka has written *NINE O’CLOCK* and underlined it three times.
 
-  “That’s when they finish loading the sleigh,” she tells you. “The factory floor needs six hours to update a toy, so they need our patches by three. Any toy that isn’t through the gate by nine tonight stays here.”
+  “That’s when they finish loading the sleigh,” she tells you. “The factory floor needs six hours to update every copy of a toy, so each patch has to pass by three. Any toy that isn’t updated by nine tonight stays here.”
 
-  She takes you through what’s left. Last night, Pell and Tov patched two of the four toys, and those two just went down to the factory floor. The other two still need patches.
+  She takes you through what’s left. Last night, Pell and Tov patched two of the four toys. Both patches passed, and the workshops have just started updating those toys. The other two still need patches.
 
   Sandabütz stands in the doorway, watching helplessly.
 
@@ -66,7 +68,7 @@ story: |
 
   At noon, Pell shouts in exultation, and you nearly drop your tablet.
 
-  The other two patches are done. Tov is already calling down to the workshops to tell them they can start the tedious process of updating the software on the countless pallets of toys.
+  The third patch is done, and its pipeline run just turned green. Tov is already calling down to the workshops to tell them they can start the tedious process of updating the software on the countless pallets of toys.
 
   You go back to your audit. So far, you’ve only looked at toys that have a log. If a toy was never checked at all, there would be no log to tell you.
 
@@ -92,19 +94,19 @@ story: |
 
   {% include "observation-result-fill-in-the-blank.yaml" %}
 
-  At two o’clock, the workshops call. They’ve finished updating the two toys that were patched last night.
+  At two o’clock, the workshops call. The two toys from last night are updated and ready to load.
 
-  Pell starts the pipeline run for both toys. Everybody crowds around his screen.
+  Amka crosses them both off so hard that the pen squeaks.
 
-  The first run turns green. Amka crosses that toy off so hard that the pen squeaks.
+  A few minutes later, Pell finishes the last patch. He starts the pipeline run, and everybody crowds around his screen.
 
-  The second one turns red.
+  The run turns red.
 
   “No,” Pell says. “No, no. I *fixed* that one.”
 
-  He opens the log. The vulnerability he spent all night on is still there.
+  He opens the log. The vulnerability he just fixed is still there.
 
-  “We know what it is,” he says to Amka. “We know how to fix it. Can’t we let it through, just this once, and patch it later?”
+  “We know what it is,” he says to Amka. “We know how to fix it. Can’t we send it to the workshops anyway, just this once, and patch it later?”
 
   Amka looks at the clock, and then at the frame on the wall with the policy in it.
 
@@ -116,19 +118,19 @@ story: |
 
   Pell stares at it. Then they both start typing.
 
-  At ten minutes to three, Tov calls the workshops again. They have to start that toy over.
+  At ten minutes to three, Pell starts the run again.
+
+  It turns green.
+
+  Tov is already on the phone with the workshops.
 
   After that, there’s nothing to do but wait.
 
-  At six o’clock, the workshops call about the two toys that were patched at noon. Pell starts the runs, and both turn green.
-
-  There is one line left on the whiteboard.
+  At six o’clock, the third toy is ready. There is one line left on the whiteboard.
 
   Nobody eats dinner. Sandabütz stops asking how it’s going, and sits down on the floor by the door.
 
-  At ten minutes to nine, the workshops call about the last toy. Pell starts the run.
-
-  It turns green.
+  At ten minutes to nine, the workshops call. The last toy is ready.
 
   Pell puts his head down on his desk. Oda is hugging Lily. Sandabütz is already shouting down the stairs for somebody to load it.
 

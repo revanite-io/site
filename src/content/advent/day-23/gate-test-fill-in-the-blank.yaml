@@ -1,13 +1,13 @@
 # Audit work: re-performing a control. The reader works out the expected outcome from the log before seeing what the
 # gate did. The rule is Day 13's (Failed, Needs Review and Unknown stop the toy; Passed goes on). The bear's run is
-# published on Day 13, the snow globe's on Day 15; the popular toy passed on Day 22 (draft).
+# published on Day 13, the snow globe's on Day 15; the popular toy passed on Monday, as Pell says on Day 22.
 type: fill-in-the-blank
 layout: table
 text: |
   The toy | Its log says | What the gate should have done
   Talking bear, December 13 | Needs Review | {Stopped it until an elf answered the question}
   Singing snow globe, December 15 | Failed | {Stopped it until the problem was fixed}
-  The first popular toy, December 22 | Passed | {Let it through}
+  The first popular toy, December 21 | Passed | {Let it through}
 decoys:
   Let it through with a warning: The gate doesn’t give warnings. A toy stops or it goes on.
 correct: Now you have something to compare the run history with. If a run doesn’t match, then either the gate got it wrong or you’ve misunderstood the rule, and both are worth knowing.
