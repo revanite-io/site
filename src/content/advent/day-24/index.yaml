@@ -3,13 +3,13 @@
 # exactly as they were.
 #
 # Goal: Santa reads the audit, and every question he asks is answered by one document a layer down, as far as the
-# law. The four red kinds are answered for by the policy's own line. A good audit doesn't claim nothing can go
+# law. The 79 red kinds are answered for by the policy's own line. A good audit doesn't claim nothing can go
 # wrong. Then Christmas Eve: Lily's monitoring policy takes over at midnight, and the sleigh leaves.
 #
 # Made up, change freely:
 # - Santa's office (small, warm), the SD team waiting in the corridor, and the hour the questions take.
 # - Santa's lines, and Sandabütz's answer for the Finding ("I asked to have it taken out... I'm glad I was").
-# - Santa asking about the advice on the list of risks, and whether any of the four red kinds is one of the five (none is).
+# - Santa asking about the advice on the list of risks, and whether any of the 79 red kinds is one of the five (none is).
 # - Lily arriving in the afternoon, already holding the intake recommendation, and her lines.
 # - The sleighs beat: a long row of them on the ice, and Pell's answer. No count is given.
 # - Santa quotes the summary as "with one exception", which is in Day 23's `summary-for-santa`. Change both together.
@@ -23,7 +23,7 @@ tags: [gemara]
 image: /images/advent-of-gemara-og-v2.png
 
 story: |
-  On Thursday morning, four kinds of toy are still held back, and nobody expects that to change.
+  On Thursday morning, seventy-nine kinds of toy are still held back, and nobody expects that to change.
 
   Santa’s office is smaller than you expected, and warmer.
 
@@ -55,13 +55,13 @@ story: |
 
   Santa nods, and picks the tablet up again.
 
-  “Your summary says four kinds of toy are still red.”
+  “Your summary says seventy-nine kinds of toy are still red.”
 
   {% include "red-toys-multiple-choice.yaml" %}
 
-  “Four kinds, out of a thousand and twelve,” Santa says slowly. “Is any of them one of the five?”
+  “Seventy-nine kinds, out of a thousand and twelve,” Santa says slowly. “Is any of them one of the five?”
 
-  “None,” Sandabütz says. “All five have been green since yesterday.”
+  “None,” Sandabütz says. “All five have been green since last night.”
 
   Santa weighs the tablet in his hand.
 
@@ -75,7 +75,7 @@ story: |
 
   He listens to all of it.
 
-  “Then yes,” Santa says. He stands, and the room gets smaller. “They’ll get their delivery. All of it but four.”
+  “Then yes,” Santa says. He stands, and the room gets smaller. “They’ll get their delivery. All of it but those.”
 
   Sandabütz lets out a long breath.
 
@@ -103,7 +103,7 @@ story: |
 
   “It’s a figure of speech,” Pell says. “We’ve always said it that way. Did you think it all fit on one?”
 
-  Four kinds of toy are not on the sleigh, and nobody had to argue about which.
+  Seventy-nine kinds of toy are not on the sleigh, and nobody had to argue about which.
 
   Santa finds you in the crowd.
 
