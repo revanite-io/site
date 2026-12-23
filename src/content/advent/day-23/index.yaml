@@ -28,7 +28,7 @@
 # - In the exercises: see each file's comment.
 title: "December 23: What the Evidence Shows"
 description: "The last four toys have until nine o’clock tonight. You have until then to finish the audit."
-summary: "Walks through the operation half of an audit with worked examples: writing down what a gate should have done before looking at what it did, counting logs against an independent list to find anything that was never checked, building a complete Observation with its criteria, evidence and recommendation, using a fix as evidence that a gate works, choosing a summary a decision-maker can use, naming the parts of a whole Audit Log from top to bottom, and keeping a true result that the audited team would rather leave out."
+summary: "Walks through the operation half of an audit with worked examples: writing down what a gate should do before looking at what it did, counting logs against an independent list to find anything that was never checked, building a complete Observation with its criteria, evidence and recommendation, using a fix as evidence that a gate works, choosing a summary a decision-maker can use, naming the parts of a whole Audit Log from top to bottom, and keeping a true result that the audited team would rather leave out."
 date: 2026-12-23
 draft: false
 authors: [revanite]

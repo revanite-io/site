@@ -12,4 +12,4 @@ options:
     answer: true
   - text: "Layer 7, Audit"
     hint: "That’s the document you’re writing. It needs evidence from another layer to rest on."
-correct: "Evaluation finds out whether a toy is ready. Enforcement is what happens because of it, like the gate stopping that toy. To test the gate, you need both: Layer 5 tells you what it should have done, and Layer 6 tells you what it did."
+correct: "Evaluation finds out whether a toy is ready. Enforcement is what happens because of it, like the gate stopping that toy. To test the gate, you need both: Layer 5 tells you what it should do, and Layer 6 tells you what it did."

@@ -4,7 +4,7 @@
 type: fill-in-the-blank
 layout: table
 text: |
-  The toy | Its log says | What the gate should have done
+  The toy | Its log says | What the gate should do
   Talking bear, December 13 | Needs Review | {Stopped it until an elf answered the question}
   Singing snow globe, December 15 | Failed | {Stopped it until the problem was fixed}
   The first popular toy, December 21 | Passed | {Let it through}
