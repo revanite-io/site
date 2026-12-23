@@ -159,7 +159,7 @@ source of truth and lists what was made up. Eddie's rulings of 2026-12-15 that c
 | 23 (Wed) | Santa Reads the Audit | Every question Santa asks is answered one layer down. | questions to documents, `non-compliance` for the red toys, what a clean audit claims |
 | 24 (Thu) | Christmas Eve | Celebratory recap; the monitoring policy takes over; Santa's promise (Eddie's to write). | which document did which job (table), ending `choice` |
 
-The red count across the drafts (all made up): 225 (Day 15), 171, 96 (Friday, and still 96 on Monday: flat over the weekend, Eddie 2026-12-18), 4. Four kinds of toy stay off the sleigh.
+The red count across the drafts (all made up): 225 (Day 15), 171, 96 (Friday, and still 96 on Monday: flat over the weekend, Eddie 2026-12-18), 79. Seventy-nine kinds of toy stay off the sleigh (Eddie, 2026-12-22; it was 4): 96, less 12 that got their bills of materials, less the five popular ones.
 
 ### Days 22 to 24 reshaped (Eddie, 2026-12-19)
 
@@ -211,7 +211,7 @@ Not built yet. Eddie writes the prose.
   means a result whose evidence cites the fixed build's passing Evaluation Log; its result type is not ruled.
   Day 15's published line has Amka call 225 kinds "about 10% of the total Christmas delivery"; Day 20's catch
   is that she was counting kinds, not what each kind is worth to the delivery. The other four toys are unnamed.
-- The red count falls Monday to Wednesday (96 flat until Monday, 4 on the 24th); the numbers between are not
+- The red count falls Monday to Wednesday (96 flat until Monday, 79 on the 24th); the numbers between are not
   ruled and only need to stay high enough that it is not a win too early.
 - Not wanted (Eddie): a beat about the reader having helped write the artifacts now under review.
 

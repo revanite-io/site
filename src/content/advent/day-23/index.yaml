@@ -1,6 +1,6 @@
 # Story by Claude (2026-12-19), to `_plan/days-21-24-brief.md`. Exercises reworked 2026-12-22 into
 # audit work on the story's own evidence (Eddie: more simulated examples).
-# `draft: true` until Eddie releases it.
+# Released by Eddie for 2026-12-23.
 #
 # Goal: the operation review. The auditor reads the logs and runs against the policy and writes what they show
 # (a Finding, a Strength, an Observation), records the five toys' fix as a result of its own, writes the summary
@@ -28,7 +28,7 @@ title: "December 23: What the Evidence Shows"
 description: "The last four toys have until nine o’clock tonight. You have until then to finish the audit."
 summary: "Walks through the operation half of an audit with worked examples: writing down what a gate should have done before looking at what it did, counting logs against an independent list to find anything that was never checked, building a complete Finding with its criteria, evidence and required recommendation, recording a remediation as a result whose evidence cites the passing logs, choosing a summary a decision-maker can use, and keeping a finding that has since been fixed."
 date: 2026-12-23
-draft: true
+draft: false
 authors: [revanite]
 tags: [gemara]
 image: /images/advent-of-gemara-og-v2.png
