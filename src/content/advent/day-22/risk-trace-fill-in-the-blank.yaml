@@ -12,7 +12,7 @@ text: |
   Compliance work is so slow that the toys aren’t ready | {Sets a response deadline, and reviews the elves’ hours}
   Toys are held back at the gate and miss the delivery | {Nothing}
 decoys:
-  Asks for intake decisions within one day: Look at the last line of your notes. The policy excluded that on Friday, so it can’t count as an answer to anything.
+  Asks for intake decisions within one day: The policy used to ask for fast intake decisions, but Amka took that out on Friday. Look for what the policy still does about slow work.
   Lists it as mitigated: That’s the policy’s claim. You’re looking for whatever backs the claim up.
 correct: Auditors call this a trace. Four of the risks lead to something the policy really does. One leads nowhere, and you’d never have seen that by reading either document alone.
 hint: Some of these are in the wrong rows. For each risk, ask which line in your notes would make it less likely. If no line would, say so.
