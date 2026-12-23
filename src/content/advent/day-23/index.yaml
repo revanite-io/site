@@ -16,7 +16,8 @@
 # - The nine o'clock loading deadline and the six hours on the factory floor.
 # - One toy stopped at the gate at two, because the vulnerable code is in it twice. Tov spots the second copy.
 # - Oda moving the last builds into the pipeline (Friday's board had 12 kinds waiting for a bill of materials).
-# - 79 kinds stay behind: Friday's 84 waiting for software fixes, less the five popular ones. It was 4 before, which
+# - 79 kinds stay behind: Friday's 84 waiting for software fixes, less the five popular ones (the other 12 got their bills of
+#   materials). It was 4 before, which
 #   had the team fix about ninety unpopular toys in an evening. Day 24 uses the same number.
 # - The summary's wording, in `summary-for-santa` ("The North Pole met its requirements with one exception...").
 # - Which three logs the reader tests. The bear (Day 13), the snow globe (Day 15) and the first popular toy (Day 22) are
@@ -41,9 +42,9 @@ story: |
 
   “That’s when they finish loading the sleigh,” she tells you. “Any toy that isn’t through the gate by nine tonight stays here.”
 
-  She takes you through what’s left. Pell and Tov have patched two of the four toys, and those two just went back to the factory floor. The other two still need patches.
+  She takes you through what’s left. Last night, Pell and Tov patched two of the four toys, and those two just went down to the factory floor. The other two still need patches.
 
-  “The factory floor takes six hours,” she says. “So everything has to be on it by three o’clock.”
+  “The factory floor takes six hours,” she says. “So everything has to be on it by three this afternoon.”
 
   “We *know*,” Pell says, without looking up.
 
@@ -61,19 +62,17 @@ story: |
 
   Then you open the pipeline’s run history, where the gate’s decisions are kept. All three match what you wrote.
 
-  You do the same with every other log that didn’t pass. It takes most of the morning, and every one of them matches. The gate works, so you write a Strength into the audit.
+  You spend the morning checking every other toy that the gate should have stopped. It stopped all of them. The gate works, so you write a Strength into the audit.
 
   You add an Observation too. The team doesn’t keep an Enforcement Log, and the policy never asked for one. The next auditor will want to know that the gate’s decisions are in the run history.
 
   At noon, Pell shouts, and you nearly drop your tablet.
 
-  The last two patches are done. Tov is already running them down to the factory floor.
+  The other two patches are done. Tov is already running down to the factory floor with them.
 
-  Oda falls into the chair beside you. She has spent the week on the toys that had no bill of materials, moving their builds into the pipeline.
+  You go back to your logs. So far, you’ve only tested toys that have one. If a toy was never checked at all, there would be no log to tell you.
 
-  “That was the last one,” she says. “Every toy has a bill of materials now.”
-
-  You’re glad to hear it, because that’s the next thing you have to check. So far, you’ve only tested toys that have a log. If a toy was never checked at all, there would be no log to tell you.
+  You need a second list to count against. It has to have every toy on it, even one that the SD team forgot about.
 
   {% include "count-against-multiple-choice.yaml" %}
 
@@ -87,15 +86,19 @@ story: |
 
   The law asks for a bill of materials for every toy. On December 15, thirty-eight toys didn’t have one.
 
+  Oda falls into the chair beside you. She has spent the week on those toys, moving their builds into the pipeline.
+
+  “That was the last of them,” she says. “On Friday, twelve kinds were still waiting for a bill of materials. They all have one now, and they’re all through the gate.”
+
   {% include "finding-result-fill-in-the-blank.yaml" %}
 
-  At two o’clock, the first two toys come back from the factory floor.
+  At two o’clock, the two toys from last night come back from the factory floor.
 
   Everybody stops to watch the gate.
 
-  The first toy passes. Amka crosses it off so hard that the pen squeaks.
+  One of them passes. Amka crosses it off so hard that the pen squeaks.
 
-  The second toy is stopped.
+  The other one is stopped.
 
   “No,” Pell says. “No, no. I *fixed* that one.”
 
@@ -117,7 +120,7 @@ story: |
 
   After that, there’s nothing to do but wait.
 
-  At six o’clock, the two toys from noon come back. Both of them pass.
+  At six o’clock, the two toys that went down at noon come back. Both of them pass.
 
   There is one line left on the whiteboard.
 
@@ -131,7 +134,7 @@ story: |
 
   Amka crosses off the last line, and then she has to sit down.
 
-  Tov comes over to your table. He has hardly spoken to you since the day you met.
+  Tov comes over to your table. He hasn’t said a word to you since Friday.
 
   He hands you five Evaluation Logs, one for each of the five popular toys. You asked for these on Monday, as proof that the toys were fixed. He waits while you read them.
 
@@ -147,9 +150,11 @@ story: |
 
   “What about all the others?” you hear Lily ask.
 
-  “Seventy-nine kinds,” Amka says. “They still need fixes, and they’re staying here. Hardly anybody asked for those. We can live with it.”
+  “On Friday we were holding back ninety-six kinds,” Amka says. “Oda got twelve of them through, and Pell and Tov got five. That leaves seventy-nine, and they’re staying here. Hardly anybody asked for those. We can live with it.”
 
   You count them in the record store, and you get seventy-nine too.
+
+  Leaving them behind doesn’t break any rules. It’s what the policy says to do with a toy that isn’t fixed.
 
   There’s one thing left to write. The summary goes at the top of the audit, but you write it last, because everything in it has to come from your results.
 
