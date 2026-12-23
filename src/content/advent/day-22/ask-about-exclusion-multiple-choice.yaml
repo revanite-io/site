@@ -2,7 +2,7 @@
 # not a leading or an accusing one. Amka's answer in the story follows from the right question.
 # Options render in file order, so the answer is not first.
 type: multiple-choice
-question: "You want to find out what dropping that check did to the risk. What do you ask Amka?"
+question: "You want to find out what dropping that check did to the risk. What should you ask Amka?"
 options:
   - text: "“Slow compliance is still under control, isn’t it?”"
     hint: "She can say yes, and you’ve learned nothing. The question already told her which answer you wanted."
