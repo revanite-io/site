@@ -1,6 +1,6 @@
 # The whole #AuditLog, top to bottom, after four days of building it in pieces (Eddie, 2026-12-22: the last day that
-# really teaches audits, so readers should leave knowing its shape). Every blank is a field name they have already met:
-# references and criteria (Day 21), summary and results (Day 19), criteria-reference and evidence (Days 22 and 23).
+# really teaches audits, so readers should leave knowing its shape). Four blanks, the parts Day 19 named, each with a
+# plain clue above it. The other field names are printed: with seven blanks, Eddie was stumped (2026-12-22).
 # The one result shown is the gate's Strength, with the last toy's red run and passing log as its evidence.
 # Passes `cue vet` filled in (one result, stand-in references, no owner or stakeholders) against Gemara main (4a01285, 2026-12-22).
 # Made up, change freely: the ids, the time, the path, the wording. The summary is `summary-for-santa`'s, shortened.
@@ -11,27 +11,31 @@ text: |
     id: north-pole-audit-2026-12
     type: AuditLog
     # ...
-    {mapping-references}:
+    mapping-references:
       # ... every document this audit points to, with its version ...
   # ... owner and stakeholders: who did the audit, and who answers for it ...
-  {target}:
+  target:
     id: sd-team
     name: North Pole SD Team
     type: Group
+  # Your conclusion, which Santa reads first
   {summary}: The North Pole met its requirements. As of December 23, seventy-nine kinds of toy stay off the sleigh.
+  # What you measured the team against
   {criteria}:
     - reference-id: eu-cra
     - reference-id: north-pole-guidance
+  # Your judgments, one at a time
   {results}:
     # ... RES-01 to RES-03 ...
     - id: RES-04
       title: The gate stops every toy that isn’t ready
       type: Strength
       description: Every toy without a passing log was stopped. The five popular toys were held back until their code was fixed.
-      {criteria-reference}:
+      criteria-reference:
         reference-id: eu-cra
         entries:
           - reference-id: Annex I, Part I(2)(a)
+      # What shows that this judgment is true
       {evidence}:
         - id: last-popular-toy-red-run
           type: pipeline-run
@@ -49,4 +53,4 @@ decoys:
   remediation: An audit has no field for a fix. It says how things are now. A fix can only show up as evidence for one of your results.
   policy: The policy is one of the documents this audit points to. It doesn’t get a field of its own.
 correct: That’s a whole audit. The top says what you looked at and which documents you used. The summary is your conclusion. The criteria are what you measured against. Each result is one judgment, and it points back to the criteria and down to the evidence.
-hint: Some words are in the wrong blanks. Two of them sound alike. One is the list near the top, naming whole documents. The other sits inside a result, and points to one part of one document.
+hint: Some words are in the wrong blanks. Read the line just above each blank. It says what that part of the audit is for.
