@@ -112,7 +112,7 @@ story: |
 
   “Are we in trouble?” Pell asks.
 
-  You tell him no. Neither the law nor the team’s guidance says which risks a policy has to list, so nothing you’re checking against is broken. It still belongs in the audit, with two recommendations. What to do about them is up to the team.
+  You tell him no. Neither the law nor the team’s guidance says which risks a policy has to list, so nothing you’re checking against is broken. It still belongs in the audit, with two recommendations. The first is to have Lily’s policy check intake speed. The second is to add the missing risk to this policy. What to do about them is up to the team.
 
   {% include "risk-list-observation-fill-in-the-blank.yaml" %}
 
