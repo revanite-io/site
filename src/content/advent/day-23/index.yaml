@@ -94,61 +94,31 @@ story: |
 
   {% include "observation-result-fill-in-the-blank.yaml" %}
 
-  At two o’clock, the workshops call. The two toys from last night are updated and ready to load.
+  At two o’clock, the workshops call. The two toys from last night are ready to load, and Amka crosses them off.
 
-  Amka crosses them both off so hard that the pen squeaks.
+  Then Pell finishes the last patch and starts the pipeline run. Everybody crowds around his screen.
 
-  A few minutes later, Pell finishes the last patch. He starts the pipeline run, and everybody crowds around his screen.
+  It turns red.
 
-  The run turns red.
+  “No, no,” Pell says. “I *fixed* that one. Can’t we send it to the workshops anyway, just this once, and patch it later?”
 
-  “No,” Pell says. “No, no. I *fixed* that one.”
+  Amka looks at the policy in its frame on the wall. “No,” she says.
 
-  He opens the log. The vulnerability he just fixed is still there.
-
-  “We know what it is,” he says to Amka. “We know how to fix it. Can’t we send it to the workshops anyway, just this once, and patch it later?”
-
-  Amka looks at the clock, and then at the frame on the wall with the policy in it.
-
-  “No,” she says.
-
-  Nobody says anything. Then Tov leans over Pell’s shoulder and points at the screen.
-
-  “There are two copies of that code in there,” he says quietly. “You only patched one.”
-
-  Pell stares at it. Then they both start typing.
+  Tov leans over Pell’s shoulder. “There are two copies of that code in there,” he says quietly. “You only patched one.”
 
   At ten minutes to three, Pell starts the run again.
 
   It turns green.
 
-  Tov is already on the phone with the workshops.
+  After that, all anyone can do is wait for the workshops.
 
-  After that, there’s nothing to do but wait.
+  At ten minutes to nine, the last toy is ready. There are no lines left on the whiteboard.
 
-  At six o’clock, the third toy is ready. There is one line left on the whiteboard.
-
-  Nobody eats dinner. Sandabütz stops asking how it’s going, and sits down on the floor by the door.
-
-  At ten minutes to nine, the workshops call. The last toy is ready.
-
-  Pell puts his head down on his desk. Oda is hugging Lily. Sandabütz is already shouting down the stairs for somebody to load it.
-
-  Amka crosses off the last line, and then she has to sit down.
-
-  Tov comes over to your table. He hasn’t said a word to you since Friday.
-
-  He hands you five Evaluation Logs, one for each of the five popular toys. You asked for these on Monday, as proof that the toys were fixed. He waits while you read them.
-
-  All five say `Passed`.
-
-  You thank him. He nods, and goes to find his coat, which he’s still wearing.
+  Tov hands you five Evaluation Logs, one for each of the five popular toys. You asked for these on Monday, as proof that the toys were fixed. All five say `Passed`.
 
   Now the fix has to go into the audit. An Audit Log has no field for a fix, so you write it as one more result.
 
   It says that the gate held back five toys, that the team fixed their code, and that all five now pass. You list the five passing logs as its evidence, and you make it a Strength.
-
-  “What about all the others?” you hear Lily ask.
 
   “On Friday we were holding back ninety-six kinds,” Amka says. “Oda got twelve of them through, and Pell and Tov got five. That leaves seventy-nine, and they’re staying here. Hardly anybody asked for those. We can live with it.”
 
@@ -184,8 +154,6 @@ story: |
 
   “Then tell him what happened,” Amka says from her chair. “We found it ourselves, and we fixed it.”
 
-  He thinks about that for a long time.
-
-  Then he picks up the tablet with the audit on it.
+  He picks up the tablet with the audit on it.
 
   “Tomorrow, then,” he says. “Go to bed, all of you.”
