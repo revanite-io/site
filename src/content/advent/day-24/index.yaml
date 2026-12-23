@@ -8,11 +8,11 @@
 #
 # Made up, change freely:
 # - Santa's office (small, warm), the SD team waiting in the corridor, and the hour the questions take.
-# - Santa's lines, and Sandabütz's answer for the Finding ("I asked to have it taken out... I'm glad I was").
+# - Santa's lines, and Sandabütz's answer for the Observation about the 15th ("I asked to have it taken out... I'm glad I was").
 # - Santa asking about the advice on the list of risks, and whether any of the 79 red kinds is one of the five (none is).
 # - Lily arriving in the afternoon, already holding the intake recommendation, and her lines.
 # - The sleighs beat: a long row of them on the ice, and Pell's answer. No count is given.
-# - Santa quotes the summary as "with one exception", which is in Day 23's `summary-for-santa`. Change both together.
+# - Santa quotes the summary as "met its requirements", which is in Day 23's `summary-for-santa`. Change both together.
 title: "December 24: Christmas Eve"
 description: "Santa reads one page, and then asks questions until he reaches the law."
 summary: "Walks a decision-maker through a Gemara audit from the top down: each question answered by one artifact (Audit Log, Evaluation Log, Policy, Control Catalog, Threat Catalog, Guidance Catalog), how a policy's non-compliance rule answers for products that still fail, what a favourable audit does and does not claim, and the handover from a pre-release policy to a monitoring policy at the moment of release."
@@ -31,7 +31,7 @@ story: |
 
   Santa reads the summary and nothing else. Then he sets the tablet down.
 
-  “*With one exception*,” he says. “I’ll come back to that. First, tell me how you know any of this.”
+  “*The North Pole met its requirements*,” he says. “Tell me how you know that.”
 
   He starts at the top of the audit. Each answer he gets is one document, and each document sits one layer below the last.
 
@@ -41,11 +41,11 @@ story: |
 
   At the bottom of the stack is the regulation itself. Santa reads the clause that the first guideline points to, moving his lips.
 
-  “The finding,” he says at last.
+  “There’s an Observation in here about December 15,” he says at last.
 
   Sandabütz doesn’t look at you.
 
-  “Thirty-eight toys had no bill of materials,” he says. “Our own check found them on the fifteenth, in a day. All thirty-eight are fixed. I asked to have it taken out of that document, and I was told no. I’m glad I was.”
+  “Thirty-eight toys had no bill of materials,” he says. “Our own check caught them that same day, before any of them went out. All thirty-eight are fixed. I asked to have it taken out of that document, and I was told no. I’m glad I was.”
 
   Santa looks at him for a long moment.
 

@@ -3,8 +3,8 @@
 # Released by Eddie for 2026-12-23.
 #
 # Goal: the operation review. The auditor reads the logs and runs against the policy and writes what they show
-# (a Finding, a Strength, an Observation), records the five toys' fix as a result of its own, writes the summary
-# last, and keeps a Finding that has since been fixed.
+# (two Strengths and two Observations), records the five toys' fix as a result of its own, writes the summary
+# last, and keeps an Observation that Sandabütz wants out.
 #
 # STUB: the remediation result's type is not ruled. The story gives it `Strength` in one line ("You make it a
 # Strength."). No exercise depends on it. Change that line, or cut it, once it is ruled.
@@ -19,14 +19,14 @@
 # - 79 kinds stay behind: Friday's 84 waiting for software fixes, less the five popular ones (the other 12 got their bills of
 #   materials). It was 4 before, which
 #   had the team fix about ninety unpopular toys in an evening. Day 24 uses the same number.
-# - The summary's wording, in `summary-for-santa` ("The North Pole met its requirements with one exception...").
+# - The summary's wording, in `summary-for-santa` ("The North Pole met its requirements...").
 # - Which three logs the reader tests. The bear (Day 13), the snow globe (Day 15) and the first popular toy (Day 22) are
 #   all in the story already.
 # - Sandabütz carries the audit on a tablet (Day 19: Pell says to bring Santa a digital copy).
 # - In the exercises: see each file's comment.
 title: "December 23: What the Evidence Shows"
 description: "The last four toys have until nine o’clock tonight. You have until then to finish the audit."
-summary: "Walks through the operation half of an audit with worked examples: writing down what a gate should have done before looking at what it did, counting logs against an independent list to find anything that was never checked, building a complete Finding with its criteria, evidence and required recommendation, recording a remediation as a result whose evidence cites the passing logs, choosing a summary a decision-maker can use, and keeping a finding that has since been fixed."
+summary: "Walks through the operation half of an audit with worked examples: writing down what a gate should have done before looking at what it did, counting logs against an independent list to find anything that was never checked, building a complete Observation with its criteria, evidence and recommendation, recording a remediation as a result whose evidence cites the passing logs, choosing a summary a decision-maker can use, naming the parts of a whole Audit Log from top to bottom, and keeping a true result that the audited team would rather leave out."
 date: 2026-12-23
 draft: false
 authors: [revanite]
@@ -34,27 +34,25 @@ tags: [gemara]
 image: /images/advent-of-gemara-og-v2.png
 
 story: |
-  On Wednesday morning, nobody on the SD team has gone home.
+  On Wednesday morning, Amka comes over before you've even finished eating breakfast.
 
-  Pell and Tov have been writing patches all night. Pell’s desk is covered in cups. Tov is typing with his coat still on.
+  "I hope you got plenty of beauty sleep," Amka says with a weary look in her eyes. "Pell and Tov have been writing patches all night. Pell’s desk is covered in cups. Tov is typing with his coat still on from the last time he took a break."
 
-  There are four lines left on the whiteboard. Above them, Amka has written *NINE O’CLOCK* and underlined it three times.
+  When you enter the office, there are four lines left on the whiteboard. Above them, Amka has written *NINE O’CLOCK* and underlined it three times.
 
-  “That’s when they finish loading the sleigh,” she tells you. “Any toy that isn’t through the gate by nine tonight stays here.”
+  “That’s when they finish loading the sleigh,” she tells you. “The factory floor needs six hours to update a toy, so they need our patches by three. Any toy that isn’t through the gate by nine tonight stays here.”
 
   She takes you through what’s left. Last night, Pell and Tov patched two of the four toys, and those two just went down to the factory floor. The other two still need patches.
 
-  “The factory floor takes six hours,” she says. “So everything has to be on it by three this afternoon.”
+  Sandabütz stands in the doorway, watching helplessly.
 
-  “We *know*,” Pell says, without looking up.
+  You can help complete the final audit, though. Santa reads it tomorrow morning.
 
-  Sandabütz is in the doorway. He has already asked twice how it’s going.
+  Yesterday you read the team’s compliance definitions. Today you'll read the logs, and find out whether the team did what it planned.
 
-  You can’t help them with the patches. You have an audit to finish, and Santa reads it tomorrow morning.
+  You start with the gate, which is a step in the pipeline. The policy says that it stops every toy that isn’t ready, and you need to see for yourself whether it did.
 
-  You take the big table at the back. Yesterday you read the team’s plans. Today you read the logs, and find out whether the team did what it planned.
-
-  You start with the gate. The policy says that it stops every toy that isn’t ready, and you want to see for yourself whether it did.
+  {% include "which-layer-multiple-choice.yaml" %}
 
   You take three toys’ Evaluation Logs from the record store. Before you look at what the gate did, you write down what it *should* have done with each one. That way, you can’t talk yourself into agreeing with whatever you find.
 
@@ -62,15 +60,15 @@ story: |
 
   Then you open the pipeline’s run history, where the gate’s decisions are kept. All three match what you wrote.
 
-  You spend the morning checking every other toy that the gate should have stopped. It stopped all of them. The gate works, so you write a Strength into the audit.
+  You spend the morning checking every other toy that the gate should have stopped. It stopped all of them. The gate works, so you write a Strength into the audit to reflect your confidence in the results.
 
-  You add an Observation too. The team doesn’t keep an Enforcement Log, and the policy never asked for one. The next auditor will want to know that the gate’s decisions are in the run history.
+  You add an Observation too. The team doesn’t keep structured Enforcement Logs in the record store, and the policy never asked for one. The next auditor will need to know that the gate’s decisions are in the CI history.
 
-  At noon, Pell shouts, and you nearly drop your tablet.
+  At noon, Pell shouts in exultation, and you nearly drop your tablet.
 
-  The other two patches are done. Tov is already running down to the factory floor with them.
+  The other two patches are done. Tov is already calling down to the workshops to tell them they can start the tedious process of updating the software on the countless pallets of toys.
 
-  You go back to your logs. So far, you’ve only tested toys that have one. If a toy was never checked at all, there would be no log to tell you.
+  You go back to your audit. So far, you’ve only looked at toys that have a log. If a toy was never checked at all, there would be no log to tell you.
 
   You need a second list to count against. It has to have every toy on it, even one that the SD team forgot about.
 
@@ -78,27 +76,29 @@ story: |
 
   You count both. The assembly orders list 1,012 kinds of toy, and all 1,012 have an Evaluation Log. Nothing is missing today.
 
-  Then you look back through the older logs, and you find a day when something was.
+  Then you look back through the older logs, and you find a day when something was missing.
 
   On December 15, the first sweep only wrote logs for 974 toys. The other thirty-eight had no bill of materials, so the sweep never saw them.
 
   The team noticed that same day. They ran a second sweep, and it marked all thirty-eight as `Failed`.
 
-  The law asks for a bill of materials for every toy. On December 15, thirty-eight toys didn’t have one.
+  The law asks for a bill of materials for every toy. On December 15, thirty-eight toys didn’t have one and they were rejected, which means that part of the Evaluation and Enforcement activities are working.
 
-  Oda falls into the chair beside you. She has spent the week on those toys, moving their builds into the pipeline.
+  Amka interrupts your train of thought, dropping into the seat beside you.
 
   “That was the last of them,” she says. “On Friday, twelve kinds were still waiting for a bill of materials. They all have one now, and they’re all through the gate.”
 
-  {% include "finding-result-fill-in-the-blank.yaml" %}
+  None of the thirty-eight had gone out, so no requirement was broken. But they were nearly missed, and that’s worth noting for whoever does this next year. You add it to your Audit Log as a new result.
+
+  {% include "observation-result-fill-in-the-blank.yaml" %}
 
   At two o’clock, the two toys from last night come back from the factory floor.
 
-  Everybody stops to watch the gate.
+  Pell starts the pipeline run for both toys. Everybody crowds around his screen.
 
-  One of them passes. Amka crosses it off so hard that the pen squeaks.
+  The first run turns green. Amka crosses that toy off so hard that the pen squeaks.
 
-  The other one is stopped.
+  The second one turns red.
 
   “No,” Pell says. “No, no. I *fixed* that one.”
 
@@ -128,7 +128,7 @@ story: |
 
   At ten minutes to nine, the last toy comes back.
 
-  The gate lets it through.
+  The run turns green.
 
   Pell puts his head down on his desk. Oda is hugging Lily. Sandabütz is already shouting down the stairs for somebody to load it.
 
@@ -142,11 +142,9 @@ story: |
 
   You thank him. He nods, and goes to find his coat, which he’s still wearing.
 
-  Now the fix has to go into the audit. But an Audit Log has no field for a fix.
+  Now the fix has to go into the audit. An Audit Log has no field for a fix, so you write it as one more result.
 
-  {% include "remediation-result-multiple-choice.yaml" %}
-
-  You write that result. It says that the gate held back five toys, that the team fixed their code, and that all five now pass. You make it a Strength.
+  It says that the gate held back five toys, that the team fixed their code, and that all five now pass. You list the five passing logs as its evidence, and you make it a Strength.
 
   “What about all the others?” you hear Lily ask.
 
@@ -164,13 +162,17 @@ story: |
 
   Under it, you add a line about Tuesday’s advice on the policy’s list of risks.
 
+  The audit is finished. You read it through once more, from the top.
+
+  {% include "whole-audit-fill-in-the-blank.yaml" %}
+
   It’s after ten when Sandabütz sits down across from you and reads the whole audit, twice.
 
-  He puts a long finger on the Finding.
+  He puts a long finger on the Observation about December 15.
 
-  “Thirty-eight toys,” he says. “That’s fixed. Every one of them has a bill of materials now. Take it out.”
+  “Thirty-eight toys,” he says. “That’s fixed, and nothing went out. It only makes us look careless. Take it out.”
 
-  {% include "delete-finding-multiple-choice.yaml" %}
+  {% include "delete-observation-multiple-choice.yaml" %}
 
   “I’m accountable for this document,” he says. “I’m the one who has to stand in front of Santa.”
 

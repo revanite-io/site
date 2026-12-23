@@ -1,0 +1,46 @@
+# The whole #AuditLog, top to bottom, after four days of building it in pieces (Eddie, 2026-12-22: the last day that
+# really teaches audits, so readers should leave knowing its shape). Every blank is a field name they have already met:
+# references and criteria (Day 21), summary and results (Day 19), criteria-reference and evidence (Days 22 and 23).
+# The one result shown is the five popular toys' fix, so it also shows where a remediation goes.
+# Passes `cue vet` filled in (one result, stand-in references, no owner or stakeholders) against Gemara main (4a01285, 2026-12-22).
+# Made up, change freely: the ids, the time, the path, the wording. The summary is `summary-for-santa`'s, shortened.
+type: fill-in-the-blank
+layout: code
+text: |
+  metadata:
+    id: north-pole-audit-2026-12
+    type: AuditLog
+    # ...
+    {mapping-references}:
+      # ... every document this audit points to, with its version ...
+  # ... owner and stakeholders: who did the audit, and who answers for it ...
+  {target}:
+    id: sd-team
+    name: North Pole SD Team
+    type: Group
+  {summary}: The North Pole met its requirements. As of December 23, seventy-nine kinds of toy stay off the sleigh.
+  {criteria}:
+    - reference-id: eu-cra
+    - reference-id: north-pole-guidance
+  {results}:
+    # ... RES-01 to RES-06 ...
+    - id: RES-07
+      title: Five popular toys were held back, fixed, and now pass
+      type: Strength
+      description: The gate held back five toys with known vulnerabilities. The SD team fixed their code, and all five now pass.
+      {criteria-reference}:
+        reference-id: eu-cra
+        entries:
+          - reference-id: Annex I, Part I(2)(a)
+      {evidence}:
+        - id: last-popular-toy-log
+          type: EvaluationLog
+          collected-at: 2026-12-23T20:55:00Z
+          source:
+            reference-id: record-store
+        # ... and the other four ...
+decoys:
+  remediation: An audit has no field for a fix. The fix is written up as a result, with the passing logs under it.
+  policy: The policy is one of the documents this audit points to. It doesn’t get a field of its own.
+correct: That’s a whole audit. The top says what you looked at and which documents you used. The summary is your conclusion. The criteria are what you measured against. Each result is one judgment, and it points back to the criteria and down to the evidence.
+hint: Some words are in the wrong blanks. Two of them sound alike. One is the list near the top, naming whole documents. The other sits inside a result, and points to one part of one document.

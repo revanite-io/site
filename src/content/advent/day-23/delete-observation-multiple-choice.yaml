@@ -1,0 +1,16 @@
+# The calendar's beat: Sandabütz wants the thirty-eight toys taken out, and they stay. It was a Finding until 2026-12-22
+# (Eddie: nothing shipped and it was fixed, so no requirement was broken). Teaches that an auditor keeps a true and
+# useful result even when it is awkward for the people being audited.
+# Options render in file order, so the answer is not first.
+type: multiple-choice
+question: "Sandabütz asks you to take out the Observation about the thirty-eight toys before Santa sees it. What do you do?"
+options:
+  - text: Take it out, since no requirement was broken
+    hint: That’s why it’s an Observation and not a Finding. It’s still worth knowing, and the logs from the 15th are in the record store for anyone to read.
+  - text: Change it to a Strength, since the team caught it
+    hint: That would hide the part that matters. The next team needs to know how those toys were nearly missed.
+  - text: Keep it, and say in its description what was fixed
+    answer: true
+  - text: Keep it, but leave its evidence out so it reads more gently
+    hint: A judgment with nothing under it is the one kind Santa can’t check. The evidence is what makes the rest of the audit believable too.
+correct: The Observation stays, with the fix written beside it. It’s true, and it will help whoever does this next December. An audit is easier to trust when it doesn’t leave out the awkward parts.

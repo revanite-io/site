@@ -1,0 +1,15 @@
+# Asked for by Eddie, 2026-12-22. Teaches the line between Layer 5 (what a check found) and Layer 6 (what was done
+# about it), which the gate test just after it depends on. The run history is Layer 6 on Day 21's table too.
+# Options render in file order, so the answer is not first.
+type: multiple-choice
+question: "Which Gemara layer does the gate belong to, since its job is to reject or remediate bad findings? (Regardless of whether the activity publishes results in a Gemara specification)"
+options:
+  - text: "Layer 3, Policy"
+    hint: "The policy says that there has to be a gate, and what it should do. The gate itself is where that gets carried out."
+  - text: "Layer 5, Evaluation"
+    hint: "An Evaluation Log says what the check found in a toy. It doesn’t say whether the gate then stopped that toy or let it through."
+  - text: "Layer 6, Enforcement"
+    answer: true
+  - text: "Layer 7, Audit"
+    hint: "That’s the document you’re writing. It needs evidence from another layer to rest on."
+correct: "Evaluation finds out whether a toy is ready. Enforcement is what happens because of it, like the gate stopping that toy. To test the gate, you need both: Layer 5 tells you what it should have done, and Layer 6 tells you what it did."

@@ -214,6 +214,8 @@ Not built yet. Eddie writes the prose.
 - The red count falls Monday to Wednesday (96 flat until Monday, 79 on the 24th); the numbers between are not
   ruled and only need to stay high enough that it is not a win too early.
 - Not wanted (Eddie): a beat about the reader having helped write the artifacts now under review.
+- **The thirty-eight toys are an Observation, not a Finding** (Eddie, 2026-12-22): nothing had shipped and it was fixed, so
+  no requirement was broken. The audit has no Finding.
 
 ---
 
