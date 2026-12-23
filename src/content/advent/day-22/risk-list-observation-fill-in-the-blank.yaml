@@ -33,7 +33,7 @@ text: |
 decoys:
   Finding: A Finding says the criteria were not met. The law and the guidance don’t say which risks the policy has to list.
   Gap: A Gap says the evidence can’t settle the question. You can read the list, so there’s nothing left to settle.
-  "true": That would make the fix mandatory. You told Amka that this one is advice.
+  "true": That would make the fix mandatory. This one is advice, and the team decides what to do about it.
   eu-cra: Look at the entry right below it. NPG-03 is one of the team’s December guidelines, and it isn’t in the CRA.
 correct: The result points at the guidance it was compared with, and its evidence points at the policy you were reading. Nothing you’re checking against was broken, so it’s an Observation, and the team decides what to do with the advice.
-hint: Some words are in the wrong blanks. NPG-03 comes from the December guidance. The evidence is the document with the list in it. And you told Amka whether she has to fix this.
+hint: Some words are in the wrong blanks. NPG-03 comes from the December guidance. The evidence is the document with the list in it. And the team decides whether to fix this.

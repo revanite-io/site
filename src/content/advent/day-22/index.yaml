@@ -52,11 +52,11 @@ story: |
 
   “So the policy’s fine,” Oda says.
 
-  “It’s fine for Santa,” you say. “Yesterday I checked whether it would keep him from getting a fine. Today I want to know whether it’s any good for you.”
+  You tell her that it’s fine for Santa. Yesterday you checked whether it would keep him from getting a fine. Today you want to know whether it does anything for the elves.
 
   Pell looks up from his desk. “Don’t you need our logs for that?”
 
-  “Tomorrow,” you say. “The logs will tell me whether you did what you planned. Today I’m looking for holes in the plan.”
+  You tell him that’s for tomorrow. The logs will show whether the team did what it planned. Today you’re looking for holes in the plan.
 
   The Risk Catalog is where the elves wrote down what they’re afraid of. You’re going to take each risk in it, and follow it to whatever the policy does about it.
 
@@ -104,19 +104,15 @@ story: |
 
   “I was up half the night with that,” she says. “Then I remembered. It was never for Santa. It was for us. If intake gets slow, everything behind it gets slow, and the toys aren’t ready in time.”
 
-  “And the policy still lists that risk as mitigated,” you say.
+  She turns to the policy’s list of mitigated risks. Slow compliance is still on it.
 
-  She finds the line. “It does,” she says. “On Friday I took out one of the checks that handled it, and I never came back to this list.”
+  “On Friday I took out one of the checks that handled it,” she says, “and I never came back to this list.”
 
   So the list is wrong in two places. One risk is missing, and another isn’t handled as well as the policy says.
 
   “Are we in trouble?” Pell asks.
 
-  “No,” you say. “The law doesn’t care whether the elves get enough energy next year, and your guidance doesn’t say which risks to list. You haven’t broken anything that I’m checking you against. But I’d be a bad auditor if I saw this and didn’t write it down.”
-
-  “Do we have to fix it?” Amka asks.
-
-  “You don’t have to. I’m advising you to.”
+  You tell him no. Neither the law nor the team’s guidance says which risks a policy has to list, so nothing you’re checking against is broken. It still belongs in the audit, with two recommendations. What to do about them is up to the team.
 
   {% include "risk-list-observation-fill-in-the-blank.yaml" %}
 
