@@ -8,9 +8,9 @@ options:
   - text: Take it out, since no requirement was broken
     hint: That’s why it’s an Observation and not a Finding. It’s still worth knowing, and the logs from the 15th are in the record store for anyone to read.
   - text: Change it to a Strength, since the team caught it
-    hint: That would hide the part that matters. The next team needs to know how those toys were nearly missed.
-  - text: Keep it, and say in its description what was fixed
+    hint: That would hide the part that matters. It’s a warning about where the list of toys comes from, not a requirement being met.
+  - text: Keep it, since it’s true and the next team needs to know it
     answer: true
   - text: Keep it, but leave its evidence out so it reads more gently
     hint: A judgment with nothing under it is the one kind Santa can’t check. The evidence is what makes the rest of the audit believable too.
-correct: The Observation stays, with the fix written beside it. It’s true, and it will help whoever does this next December. An audit is easier to trust when it doesn’t leave out the awkward parts.
+correct: The Observation stays. The checks only work if that list has every toy on it, and December 15 is the evidence. An audit is easier to trust when it doesn’t leave out the awkward parts.

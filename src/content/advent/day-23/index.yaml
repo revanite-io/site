@@ -3,11 +3,11 @@
 # Released by Eddie for 2026-12-23.
 #
 # Goal: the operation review. The auditor reads the logs and runs against the policy and writes what they show
-# (two Strengths and two Observations), records the five toys' fix as a result of its own, writes the summary
+# (a Strength and two Observations), uses the five toys' fix as evidence for the Strength, writes the summary
 # last, and keeps an Observation that Sandabütz wants out.
 #
-# STUB: the remediation result's type is not ruled. The story gives it `Strength` in one line ("You make it a
-# Strength."). No exercise depends on it. Change that line, or cut it, once it is ruled.
+# The audit describes how things are on December 23 (Eddie, 2026-12-22). What happened before goes in only as evidence:
+# the five fixes sit under the gate's Strength, and December 15 sits under the Observation about the list of toys.
 #
 # Plot reworked by Claude 2026-12-22 at Eddie's request: the last day before the audit is read is a race, not a calm
 # day of reading. Pell and Tov work overtime on the patches (Eddie's idea).
@@ -28,7 +28,7 @@
 # - In the exercises: see each file's comment.
 title: "December 23: What the Evidence Shows"
 description: "The last four toys have until nine o’clock tonight. You have until then to finish the audit."
-summary: "Walks through the operation half of an audit with worked examples: writing down what a gate should have done before looking at what it did, counting logs against an independent list to find anything that was never checked, building a complete Observation with its criteria, evidence and recommendation, recording a remediation as a result whose evidence cites the passing logs, choosing a summary a decision-maker can use, naming the parts of a whole Audit Log from top to bottom, and keeping a true result that the audited team would rather leave out."
+summary: "Walks through the operation half of an audit with worked examples: writing down what a gate should have done before looking at what it did, counting logs against an independent list to find anything that was never checked, building a complete Observation with its criteria, evidence and recommendation, using a fix as evidence that a gate works, choosing a summary a decision-maker can use, naming the parts of a whole Audit Log from top to bottom, and keeping a true result that the audited team would rather leave out."
 date: 2026-12-23
 draft: false
 authors: [revanite]
@@ -90,7 +90,7 @@ story: |
 
   “That was the last of them,” she says. “On Friday, twelve kinds were still waiting for a bill of materials. They all have one now, and they’re all through the gate.”
 
-  None of the thirty-eight had gone out, so no requirement was broken. But they were nearly missed, and that’s worth noting for whoever does this next year. You add it to your Audit Log as a new result.
+  None of the thirty-eight had gone out, so no requirement was broken. But December 15 shows why the list of toys has to come from the assembly orders, and that’s worth noting. You add it to your Audit Log as a new result.
 
   {% include "observation-result-fill-in-the-blank.yaml" %}
 
@@ -116,9 +116,7 @@ story: |
 
   Tov hands you five Evaluation Logs, one for each of the five popular toys. You asked for these on Monday, as proof that the toys were fixed. All five say `Passed`.
 
-  Now the fix has to go into the audit. An Audit Log has no field for a fix, so you write it as one more result.
-
-  It says that the gate held back five toys, that the team fixed their code, and that all five now pass. You list the five passing logs as its evidence, and you make it a Strength.
+  You already have a Strength that says the gate works. These five toys are more evidence for it, because the gate held each one back until its code was fixed. You add today’s red run and the five passing logs to that result.
 
   “On Friday we were holding back ninety-six kinds,” Amka says. “Oda got twelve of them through, and Pell and Tov got five. That leaves seventy-nine, and they’re staying here. Hardly anybody asked for those. We can live with it.”
 

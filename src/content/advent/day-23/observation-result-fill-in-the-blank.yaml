@@ -21,9 +21,9 @@ text: |
   results:
     # ... the results you’ve already written ...
     - id: RES-06
-      title: Thirty-eight toys were almost never checked
+      title: The checks only cover the toys on the inventory’s list
       type: {Observation}
-      description: On December 15 the first sweep wrote no log for 38 of 1,012 toys, because their software was built outside the pipeline and had no bill of materials. The team caught it the same day, before any of them shipped. All 38 builds have since moved into the pipeline.
+      description: The list now comes from the workshops’ assembly orders, so it has every toy on it. On December 15 it came from the pipeline’s builds, and the first sweep missed 38 of 1,012 toys. The team caught it the same day, before any of them shipped.
       {criteria-reference}:
         reference-id: {eu-cra}
         entries:
@@ -44,7 +44,7 @@ text: |
 decoys:
   Finding: A Finding says a requirement was broken. The law is about toys that go out, and none of these did.
   Gap: A Gap is for when the evidence can’t show either way. These logs show clearly what happened.
-  Strength: Catching it was good work. But this result is about toys that nearly got missed, and that isn’t a requirement being met.
+  Strength: Catching it was good work. But this result is a warning about how toys can get missed, and that isn’t a requirement being met.
   criteria: That’s the list at the top of the audit, naming whole documents. A result points into one of them, down to the entry.
   north-pole-controls: The team wrote that catalog, so it’s one of the things you’re reviewing. The result points at the law behind it.
   pipeline-run: That label was for the run history. This item is a Gemara artifact, and `entry-id` only works when the type says so.
