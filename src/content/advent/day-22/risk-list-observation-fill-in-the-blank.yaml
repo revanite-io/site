@@ -28,7 +28,7 @@ text: |
           text: Name what checks intake speed in the monitoring policy.
           required: {false}
         - id: REC-02
-          text: Before next December, add held-back-toys to the gate policy's risks, and say how a held-back toy gets fixed in time.
+          text: Add held-back-toys to the gate policy's risks, and say which held-back toys must be fixed before the delivery.
           required: false
 decoys:
   Finding: A Finding says the criteria were not met. The law and the guidance don’t say which risks the policy has to list.
