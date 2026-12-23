@@ -92,7 +92,7 @@ story: |
 
   {% include "observation-result-fill-in-the-blank.yaml" %}
 
-  At two o’clock, the two toys from last night come back from the factory floor.
+  At two o’clock, the workshops call. They’ve finished updating the two toys that were patched last night.
 
   Pell starts the pipeline run for both toys. Everybody crowds around his screen.
 
@@ -116,19 +116,19 @@ story: |
 
   Pell stares at it. Then they both start typing.
 
-  At ten minutes to three, Tov runs down to the factory floor again.
+  At ten minutes to three, Tov calls the workshops again. They have to start that toy over.
 
   After that, there’s nothing to do but wait.
 
-  At six o’clock, the two toys that went down at noon come back. Both of them pass.
+  At six o’clock, the workshops call about the two toys that were patched at noon. Pell starts the runs, and both turn green.
 
   There is one line left on the whiteboard.
 
   Nobody eats dinner. Sandabütz stops asking how it’s going, and sits down on the floor by the door.
 
-  At ten minutes to nine, the last toy comes back.
+  At ten minutes to nine, the workshops call about the last toy. Pell starts the run.
 
-  The run turns green.
+  It turns green.
 
   Pell puts his head down on his desk. Oda is hugging Lily. Sandabütz is already shouting down the stairs for somebody to load it.
 
