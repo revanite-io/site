@@ -1,0 +1,12 @@
+# Santa's questions, 6 of 8 (Eddie, 2026-12-23). The story supplies what happened; the question is about Gemara.
+# Options render in file order, so vary where the answer sits.
+type: multiple-choice
+question: "“So how can you tell that this one is good to go?”"
+options:
+  - text: "The record store has logs for it"
+    hint: "Toys that fail have logs too. You have to read the results."
+  - text: "The audit showed that the gate works."
+    hint: "That’s a good sign, but Santa is asking about this one toy."
+  - text: "A recent Evaluation Log for this toy, from the relevant evaluator, says `Passed`"
+    answer: true
+correct: "The `target` tells you that the log is about this toy. The result tells you that it passed."

@@ -1,0 +1,15 @@
+# Santa's questions, 4 of 8 (Eddie, 2026-12-23). The story supplies what happened; the question is about Gemara.
+# Options render in file order, so vary where the answer sits.
+# Day 23's `which-layer` asks which layer the gate is in. This asks how that layer depends on the one before it.
+type: multiple-choice
+question: "“How does this gate of yours know which toys to stop?”"
+options:
+  - text: "Evaluation stops the toy, and Enforcement records why"
+    hint: "That’s the wrong way round. An evaluation only says what it found."
+  - text: "Audit tells Enforcement which toys to stop"
+    hint: "The audit came last. The gate had been stopping toys for days before you started it."
+  - text: "Evaluation checks the toy, and Enforcement acts on the result"
+    answer: true
+  - text: "Policy lists each toy that has to be stopped"
+    hint: "The policy sets the rule for every toy. It doesn’t know how any one toy did."
+correct: "The gate is Enforcement, Layer 6. It doesn’t check anything itself. It reads the results from Evaluation, Layer 5, and acts on them."

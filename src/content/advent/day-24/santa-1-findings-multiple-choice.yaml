@@ -1,0 +1,14 @@
+# Santa's questions, 1 of 8 (Eddie, 2026-12-23). The story supplies what happened; the question is about Gemara.
+# Options render in file order, so vary where the answer sits.
+type: multiple-choice
+question: "“Where can I read what you found?”"
+options:
+  - text: "The Evaluation Logs"
+    hint: "Those say what each check found. What you found is your opinion of the whole operation."
+  - text: "The policy"
+    hint: "The policy says what the team has to do. It was written before you had anything to conclude."
+  - text: "The Audit Log"
+    answer: true
+  - text: "An Enforcement Log"
+    hint: "That records what was done about a check’s result, like stopping a toy. The team doesn’t keep one, and it wouldn’t hold your opinion."
+correct: "The Audit Log holds your conclusions, with the evidence for each one."

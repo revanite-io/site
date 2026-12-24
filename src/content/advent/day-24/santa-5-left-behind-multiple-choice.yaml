@@ -1,0 +1,15 @@
+# Santa's questions, 5 of 8 (Eddie, 2026-12-23). The story supplies what happened; the question is about Gemara.
+# Options render in file order, so vary where the answer sits.
+# Replaces `red-toys`. Recalls Day 10's policy: "A toy that fails this gate stays off the sleigh until it's patched."
+type: multiple-choice
+question: "“Sandabütz tells me we are leaving seventy-nine kinds of toy behind. Where did you write down the rules for what stays behind?”"
+options:
+  - text: "In the audit, under `recommendations`"
+    hint: "Those say what should change after the audit. This rule was there two weeks before it."
+  - text: "In the policy, under `non-compliance`"
+    answer: true
+  - text: "In the toy’s Evaluation Log, under `recommendation`"
+    hint: "That says how to fix that one toy. It doesn’t say what happens to the toy until it’s fixed."
+  - text: "In the Control Catalog, under `objective`"
+    hint: "That says what a control is for. What happens when a toy fails is up to each organization."
+correct: "The team decided it two weeks ago, when there was time to think. Nobody has to make that call on Christmas Eve."

@@ -1,128 +1,201 @@
 # Story by Claude (2026-12-19), to `_plan/days-21-24-brief.md`. Exercises moved from the old Day 23.
-# `draft: true` until Eddie releases it. The choice and the two bracketed placeholder blocks are Eddie's, kept
-# exactly as they were.
+# Santa's explanation and the ending are Eddie's (2026-12-24). Released by Eddie for 2026-12-24.
 #
-# Goal: Santa reads the audit, and every question he asks is answered by one document a layer down, as far as the
-# law. The 79 red kinds are answered for by the policy's own line. A good audit doesn't claim nothing can go
-# wrong. Then Christmas Eve: Lily's monitoring policy takes over at midnight, and the sleigh leaves.
+# Goal: Santa's test (Eddie, 2026-12-23). Eight quick questions: the audit covers the team's process, the gate acts on
+# evaluation results, and one toy pulled from the sleigh is traced from its logs down to the law. The story supplies
+# what happened, and each question is about Gemara. Nobody promises that a toy is safe, only what its last check found.
+# Then Santa explains the delivery to readers who ask, and Lily's monitoring policy takes over at midnight. The sleighs
+# are teleported, so nobody sees them go: only readers who heard the explanation know what the fireworks mean.
 #
 # Made up, change freely:
-# - Santa's office (small, warm), the SD team waiting in the corridor, and the hour the questions take.
-# - Santa's lines, and Sandabütz's answer for the Observation about the 15th ("I asked to have it taken out... I'm glad I was").
-# - Santa asking about the advice on the list of risks, and whether any of the 79 red kinds is one of the five (none is).
-# - Lily arriving in the afternoon, already holding the intake recommendation, and her lines.
-# - The sleighs beat: a long row of them on the ice, and Pell's answer. No count is given.
-# - Santa quotes the summary as "met its requirements", which is in Day 23's `summary-for-santa`. Change both together.
+# - Santa's lines, and the lines between his questions.
+# - Santa asking what a Finding would have looked like (Eddie's idea, 2026-12-23), and the December 15 example.
+# - The room with the sleigh (Eddie's idea).
+# - The toy is not one the reader worked on, and it carries a magic label with a unique id (Eddie).
 title: "December 24: Christmas Eve"
-description: "Santa reads one page, and then asks questions until he reaches the law."
-summary: "Walks a decision-maker through a Gemara audit from the top down: each question answered by one artifact (Audit Log, Evaluation Log, Policy, Control Catalog, Threat Catalog, Guidance Catalog), how a policy's non-compliance rule answers for products that still fail, what a favourable audit does and does not claim, and the handover from a pre-release policy to a monitoring policy at the moment of release."
+description: "Santa has a few questions before the sleigh leaves."
+summary: "Tests what the series taught through a decision-maker’s questions: what an Audit Log covers and what an Evaluation Log covers, how the same facts can be a Finding on one date and an Observation on another, how enforcement acts on evaluation results, where a policy says what happens to a product that fails, how to prove that one product passed, tracing that result to a control and then to the law, and the handover from a pre-release policy to a monitoring policy at the moment of release."
 date: 2026-12-24
-draft: true
+draft: false
 authors: [revanite]
 tags: [gemara]
 image: /images/advent-of-gemara-og-v2.png
 
 story: |
-  On Thursday morning, seventy-nine kinds of toy are still held back, and nobody expects that to change.
+  You awake on Thursday morning to a clamoring sound outside of the lodge. Without any windows to see outside, the din of noise sounds indistinguishable from a distant sporting event or parade.
 
-  Santa’s office is smaller than you expected, and warmer.
+  Outside your room there is no food waiting. When you get to the main room of the lodge, you see the first clue. There isn't anyone in the lodge with you like on the weekends, but the large front windows are awash with colorful lights.
 
-  Sandabütz stands in front of the desk with the audit. You stand a step behind him. The SD team waits in the corridor, pretending not to listen.
+  You step out onto the front porch of the lodge to find a winter festival in full swing, complete with food stalls, games, and thematic bell-filled music erupting from speakers on the side of every building.
 
-  Santa reads the summary and nothing else. Then he sets the tablet down.
+  Thousands of elves are out celebrating and enjoying themselves. In spite of the loud Christmas music playing, the most consistent noise you hear is laughter and shouts of joy from elves packed shoulder to shoulder.
 
-  “*The North Pole met its requirements*,” he says. “Tell me how you know that.”
+  For the first time since you arrived, the Milky Way isn't the only awesome sight. The bright colorful lights tint every icy street while intermittent fireworks above make the night sky a magnificent but simple backdrop to an awe-inspiring festival.
 
-  He starts at the top of the audit. Each answer he gets is one document, and each document sits one layer below the last.
+  A deep voice rumbles from behind you, "The elves do know how to throw a party."
 
-  {% include "santa-questions-match-pairs.yaml" %}
+  You turn to find Santa standing behind you with his arms crossed in a burly stance, but a hint of pride peeking through on his bearded face.
 
-  The questions take most of an hour.
+  "Every team has done its job," Santa says. "The final day is reserved for emergencies only, and they assume everything is in proper order. So their annual winter festival is on as planned."
 
-  At the bottom of the stack is the regulation itself. Santa reads the clause that the first guideline points to, moving his lips.
+  "Now tell me," Santa looks down at you and narrows his eyes. "Have they made a safe assumption?"
 
-  “There’s an Observation in here about December 15,” he says at last.
+  Before you can articulate a response, Santa latches on to your slight subconscious nod. "Well then, I have some questions."
 
-  Sandabütz doesn’t look at you.
+  {% include "santa-1-findings-multiple-choice.yaml" %}
 
-  “Thirty-eight toys had no bill of materials,” he says. “Our own check caught them that same day, before any of them went out. All thirty-eight are fixed. I asked to have it taken out of that document, and I was told no. I’m glad I was.”
+  You hand him your tablet, with the audit open on it.
 
-  Santa looks at him for a long moment.
+  “What bad stuff did you find?” he asks.
 
-  “And this advice about the policy’s list of risks?” he asks.
+  You tell him there aren’t any problematic findings recorded on the final audit.
 
-  You tell him that one risk is missing from the list, and that another isn’t handled as well as the policy says. Neither one breaks the law. They matter to the elves, so you advised the team to fix both.
+  “Odd to not have anything negative in an audit. Did you leave anything out? What would the document look like if you did find something wrong?”
 
-  Santa nods, and picks the tablet up again.
+  You point out the Observation about the thirty-eight toys. An audit describes one point in time, and an audit on December 15, right after the first sweep, would have had a Finding.
 
-  “Your summary says seventy-nine kinds of toy are still red.”
+  You copy and paste some text around in the raw document to show Santa what it might have looked like.
 
-  {% include "red-toys-multiple-choice.yaml" %}
+  {% include "december-15-finding-fill-in-the-blank.yaml" %}
 
-  “Seventy-nine kinds, out of a thousand and twelve,” Santa says slowly. “Is any of them one of the five?”
+  "I don't see anything in this audit about specific toys, but that's what the CRA cares about. How can I see the state of each toy in this audit?"
 
-  “None,” Sandabütz says. “All five have been green since last night.”
+  You tell him it won’t show him those specific details. This year you audited the way the team works, and not each individual toy.
 
-  Santa weighs the tablet in his hand.
+  Santa's eyes flare for a moment, hinting at impatience or anger behind the jolly facade.
 
-  “So this tells me that nothing on my sleigh can hurt anyone.”
+  {% include "santa-3-target-multiple-choice.yaml" %}
 
-  {% include "clean-audit-true-false.yaml" %}
+  {% include "santa-2-one-toy-multiple-choice.yaml" %}
 
-  You tell him exactly what the audit says, and what it doesn’t.
+  “This is nice, but if you didn't audit the toys, what good is this database of logs?” Santa asks.
 
-  A good audit doesn’t claim that nothing can go wrong. This one says that the North Pole met its requirements, and it shows him where to check.
+  You tell him about the gate. It stops any toy that has no bill of materials, or that has a known vulnerability that can be exploited. Yesterday you looked up every toy that it should have stopped, and it had stopped all of them.
 
-  He listens to all of it.
+  {% include "santa-4-gate-multiple-choice.yaml" %}
 
-  “Then yes,” Santa says. He stands, and the room gets smaller. “They’ll get their delivery. All of it but those.”
+  {% include "santa-5-left-behind-multiple-choice.yaml" %}
 
-  Sandabütz lets out a long breath.
+  Santa hands the tablet back to you. Then he puts a heavy hand on your shoulder.
 
-  Out in the corridor somebody drops something. Pell says “Sorry!” and Oda says “Shh!”, and then Amka laughs.
+  The music stops, and your vision goes white.
 
-  “I believe I owe you something,” Santa says to you. “Find me tonight.”
+  You’re standing in a quiet room, next to a loaded sleigh.
 
-  The afternoon belongs to the elves.
+  "I promised you that I'd tell you how we get all these toys into homes in one night," Santa says as he reaches into the nearest bag to pull out a toy. "But I have more questions before I can be as happy as an elf on Christmas Eve."
 
-  Lily comes to the SD building with the monitoring policy under her arm. At midnight the December policy’s timelines end, and hers begin.
+  You look at the toy, not recognizing it from any specific work you did with the team. The only thing making it look similar to other toys is the magic label tagged to it with a unique identification number.
 
-  “The catalogs stay the same, and so does the record store,” she says. “Only the policy on top changes.”
+  You search for that number in the record store, and the toy’s logs come up on your tablet.
 
-  Under her policy the gate becomes a remediation, and the sweep runs every day over toys that are already under trees.
+  {% include "santa-6-good-to-go-multiple-choice.yaml" %}
 
-  Amka opens her notebook to Tuesday’s recommendation. Lily holds up a hand before she can read it out.
+  {% include "santa-7-requirements-multiple-choice.yaml" %}
 
-  “Intake speed,” Lily says. “It’s already in my draft for January.”
+  {% include "santa-8-the-law-multiple-choice.yaml" %}
 
-  At dusk, the whole of the North Pole is out on the ice.
+  “So this toy is safe,” Santa says.
 
-  You stop walking when you see it. There isn’t one sleigh on the ice. There is a long row of them, and every one is loaded.
+  You tell him what you can promise. When this toy was checked, it had no known vulnerability that anybody could exploit. If a new one turns up in January, the SD team will be watching for it.
 
-  “You’ve all said *the sleigh* for a month,” you say to Pell.
+  Santa turns the toy over in his hands. Then he puts it back in the bag.
 
-  “It’s a figure of speech,” Pell says. “We’ve always said it that way. Did you think it all fit on one?”
-
-  Seventy-nine kinds of toy are not on the sleigh, and nobody had to argue about which.
-
-  Santa finds you in the crowd.
-
-  “I made you a promise on your first night,” he says.
+  “Then their assumption is safe. They’ll get their delivery. So now,” Santa says. "Do you want to know how we make it all happen?"
 
   {% include "santa-secret-choice.yaml" %}
 
   {% if santa-secret-choice %}
 
-  **[Placeholder, Eddie’s to write: Santa keeps Day 1’s promise now, before the sleigh leaves. How the Christmas distribution really works.]**
+  He puts his hand on your shoulder again, and the music comes back. You're standing at the heart of the village, with the sounds of the festival all around.
+
+  "This building is where the magic happens," Santa says.
+
+  He points to the surrounding buildings, each one taller and broader than this central hub. 
+  
+  "Out there in the workshops, the magic is restricted to whatever magic the elves bring to the table. Simple tricks, mostly. But some clever elven inventors have made it into an extremely effective operation."
+
+  He turns to face the building you stand beside, wrapping a big arm around your shoulders like a father watching a sunset with his child.
+
+  "This is a different story entirely."
+
+  The door opens as if by itself, and Santa guides you inside.
+
+  You step inside an impossibly dark room, but Santa's voice continues.
+
+  "You know, different cultures remember me in very different ways." 
+  
+  His voice comes from inches away, and his arm still rests over your shoulders, but you see nothing in the darkness.
+
+  Then his touch is gone as well.
+
+  "In the North of Europe, they seem to remember me most clearly," Santa's voice comes from deeper in the darkness now. "Well, if you disregard the Christian scholars who studied my mortal life."
+  
+  A small slurry of white dots spins in the center of the room for a fleeting moment.
+
+  "But I don't need to be remembered," his voice sounds weak now, almost breathless. Then it returns stronger. "I need to make the world a better place."
+
+  Pinpoints of light, like stars, suddenly appear all around the otherwise inky black room. There is still no sign of Santa — or the walls and floor, for that matter.
+
+  "The God I worship blessed me with a unique set of powers, and very strict rules to live by."
+
+  A massive blue and green hologram of the planet materializes, rotating in front of you.
+
+  "I don't know what will happen if I'm not here every Christmas," Santa continues. "But I don't plan to find out."
+
+  The hologram begins to glow with lights.
+
+  "Here are the places where families live in a way that secret presents could appear and be attributed to Santa."
+
+  There are fewer lights than you'd expect, but it still covers much of the planet.
+
+  "The important part isn't belief in Santa," he chuckles. "It's accounting. If they keep a close tab on all of the gifts and who they came from, my magic doesn't register there."
+
+  "But many people, especially kids, lose track of the gifts they give and receive on December 25th."
+
+  The room lights up, with Santa standing just beyond where the globe was a moment prior.
+
+  "That's where I come in."
+
+  The walls in this room feel much closer and borderline claustrophobic, now that the lights are on.
+
+  "From that point, the rest is quite underwhelming, I assure you."
+
+  Santa projects a picture of a sleigh pulled by reindeer into the air. It looks like a very traditional Santa-sleigh from any children's book.
+
+  "Things were easier when the population was smaller," Santa says. "Once I graduated from hand-deliveries, the first thing I did was teleport groups of elves out. Each with their own sack of toys and a reindeer to ride home on. The former tricksters became gift-bringers."
+  
+  Santa sighs, "But the human population grew faster than the elf population. So we began to automate things."
+
+  He gestures at the hologram.
+
+  "I can't teleport inanimate objects, but I can teleport creatures and the objects they carry. So about a dozen reindeer carrying a sleigh gives us a lot to work with."
+
+  The single Santa-sleigh becomes several dozen sleighs floating in array.
+
+  "Obviously we need a lot of them, still. But every one of them is still quite magically fast, thanks to their elven training. All I do from here is coordinate the teleportations. With some electric cables and elven ingenuity, we can send out dozens of sleighs every minute from workshops around the village."
+
+  Santa nods, self-satisfied. "And that's the long and short of it. If you have more questions, come back next year and help with our next audit. I'm sure we'll need the help with the new requirements that are coming in."
+
+  Santa reaches over to give you a simple pat on the shoulder, then he excuses himself to make final preparations.
 
   {% else %}
 
-  **[Placeholder, Eddie’s to write: you wait. The sleigh leaves, midnight passes, Lily’s shift takes over, and Santa keeps Day 1’s promise when he’s back.]**
+  You head back above ground the old-fashioned way, no Santa magic this time.
 
   {% endif %}
 
-  The sleigh lifts.
+  Back on the ice, you join the festival and celebrate with food and reindeer games until midnight.
 
-  At exactly midnight, the December policy ends and Lily’s begins. The first sweep of the new one starts to run.
+  The intermittent fireworks that had been going off all day culminate in a massive, magical fireworks show.
 
-  Merry Christmas.
+  The elves around you cheer at the sky.
+
+  {% if santa-secret-choice %}
+
+  But you know what else is happening at midnight. Somewhere out of sight, the first sleighs have just vanished from the North Pole.
+
+  {% endif %}
+
+  And digitally, inside some automated software system running on hardware under the ice, the December policy ends and Lily’s policy begins.
+
+  Merry Christmas!

@@ -1,0 +1,14 @@
+# Santa's questions, 2 of 8 (Eddie, 2026-12-23). The story supplies what happened; the question is about Gemara.
+# Options render in file order, so vary where the answer sits.
+type: multiple-choice
+question: "“I'm sure you checked the toys somewhere, or you wouldn't be making such optimistic claims. Where can I find what I need to know?”"
+options:
+  - text: "Each toy’s Evaluation Log"
+    answer: true
+  - text: "Each toy’s bill of materials"
+    hint: "That lists the software inside the toy. It doesn’t say whether the toy passed anything."
+  - text: "The Control Catalog"
+    hint: "That says what every toy has to meet. It doesn’t say how this one did."
+  - text: "The Risk Catalog"
+    hint: "That says what the elves are worried about. It doesn’t say anything about one toy."
+correct: "An Evaluation Log holds the results for one toy. An Audit Log is an opinion that rests on many of them."

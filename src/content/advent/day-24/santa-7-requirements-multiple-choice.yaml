@@ -1,0 +1,14 @@
+# Santa's questions, 7 of 8 (Eddie, 2026-12-23). The story supplies what happened; the question is about Gemara.
+# Options render in file order, so vary where the answer sits.
+type: multiple-choice
+question: "“How do I know the evaluator checked for the right things?”"
+options:
+  - text: "The Control Catalog"
+    answer: true
+  - text: "The Threat Catalog"
+    hint: "That says what could go wrong. A check needs something that it can answer with a pass or a fail."
+  - text: "The policy"
+    hint: "The policy says which controls apply. It points to the requirements, but it doesn’t write them."
+  - text: "The Audit Log"
+    hint: "That’s your opinion. The toy’s logs never mention it."
+correct: "Each control has its own assessment requirements, and those are what a check tests. Every result in the log points back to one."

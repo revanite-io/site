@@ -1,0 +1,15 @@
+# Santa's questions, 3 of 8 (Eddie, 2026-12-23). The story supplies what happened; the question is about Gemara.
+# Options render in file order, so vary where the answer sits.
+# `target` (from #Log) was always printed in earlier audit exercises, never asked for.
+type: multiple-choice
+question: "“Which part of your audit says who or what you were auditing?”"
+options:
+  - text: "`criteria`"
+    hint: "Those are the documents you measured the team against: the law and the December guidance."
+  - text: "`owner`"
+    hint: "That says who is responsible for the audit, and who answers for it."
+  - text: "`results`"
+    hint: "Those are your judgments. They only make sense once the reader knows what you were judging."
+  - text: "`target`"
+    answer: true
+correct: "The `target` of this audit is the SD team. In an Evaluation Log, the same field names a toy."

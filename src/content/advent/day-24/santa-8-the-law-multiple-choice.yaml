@@ -1,0 +1,15 @@
+# Santa's questions, 8 of 8 (Eddie, 2026-12-23). The story supplies what happened; the question is about Gemara.
+# Options render in file order, so vary where the answer sits.
+# The Control Catalog is left out of the options: its controls cite CRA clauses, so it would be a fair answer.
+type: multiple-choice
+question: "“And which layer does the law itself belong to?”"
+options:
+  - text: "Layer 3, Policy"
+    hint: "A policy is the team’s own decision. The law was there before it, and it applies to more than the North Pole."
+  - text: "Layer 2, Threats and Controls"
+    hint: "Those are what the team wrote to answer the law. The law itself is one layer further down."
+  - text: "Layer 1, Guidance"
+    answer: true
+  - text: "Layer 7, Audit"
+    hint: "The law was one of the documents you audited against. It isn’t part of the audit."
+correct: "Laws and best practices are both guidance, and that’s as far down as it goes. The guidance led to the controls, the policy put them to work, the evaluation checked this toy, and the gate let it through. The audit says that you can trust all of that."

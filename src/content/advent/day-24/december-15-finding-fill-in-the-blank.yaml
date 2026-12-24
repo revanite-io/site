@@ -1,0 +1,37 @@
+# Santa asks for an example of a Finding (Eddie, 2026-12-23): what the thirty-eight toys would have been if the audit
+# had been done on December 15. Teaches that an audit describes one point in time, so the same toys can be a Finding
+# on one date and an Observation on another. After Day 19, no other blank has Finding or a true `required` as its answer.
+# Held to the December guidance (NPG-02, Day 9), not the CRA: Day 23 says the law wasn't broken, because none of the
+# toys had gone out, and that was true on the 15th too. NPG-02 says nothing about toys going out.
+# The description must say that the components were never looked up. If it only said there are no logs, Gap would fit.
+# Passes `cue vet` filled in (with stand-ins for the rest of the audit) against Gemara main (4a01285, 2026-12-24). Made up, change freely: the ids, the time, the wording.
+type: fill-in-the-blank
+layout: code
+text: |
+  # The audit, if you had done it on December 15
+  results:
+    - id: RES-01
+      title: Thirty-eight toys were never checked for vulnerabilities
+      type: {Finding}
+      description: The sweep covered 974 of 1,012 toys. Nobody has looked up the components in the other 38.
+      criteria-reference:
+        reference-id: {north-pole-guidance}
+        entries:
+          - reference-id: NPG-02
+      {evidence}:
+        - id: assembly-orders-1215
+          type: assembly-orders
+          collected-at: 2026-12-15T11:00:00Z
+          source:
+            reference-id: workshops
+        # ... and the sweep’s 974 logs ...
+      recommendations:
+        - id: REC-01
+          text: Load the list of toys from the assembly orders, and run the sweep again.
+          required: {true}
+decoys:
+  Observation: That’s what it is today, now that every toy has been checked. On December 15, something you were checking against was still broken.
+  eu-cra: The law is about toys that go out, and none of these had. Look at the entry right below this blank. NPG-02 is one of the team’s December guidelines.
+  "false": That would make it only advice. The team can’t meet its own guidance until these toys are checked, so this one has to be done.
+correct: On December 15, the team’s guidance said that every component is checked against a public vulnerability database, and thirty-eight toys hadn’t been. That’s a Finding, and fixing it is mandatory. By December 23 they had all been checked, so the same story is only an Observation.
+hint: Some words are in the wrong blanks. Santa asked for a result that says the criteria were not met. NPG-02 comes from the December guidance. The assembly orders and the logs are what show that it’s true. The last blank says whether the fix is mandatory.
