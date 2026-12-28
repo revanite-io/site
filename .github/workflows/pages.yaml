@@ -91,7 +91,7 @@ jobs:
         uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
 
   # Fails the run if the deployed site does not match the release rule (e.g. today's Advent day is
-  # missing, an unreleased day is live, or the homepage banner has the wrong wording).
+  # missing or an unreleased day is live).
   verify:
     runs-on: ubuntu-latest
     needs: [build, deploy]

@@ -86,7 +86,7 @@ jobs:
           cache: 'npm'
       - name: Install dependencies
         run: npm ci
-      - name: Build at each release edge and check pages and banner
+      - name: Build at each release edge and check pages
         env:
           NODE_ENV: production
         run: ./scripts/test-release.sh

@@ -4,11 +4,8 @@ import { PartnersSection } from '../components/PartnersSection';
 import { Icon } from 'astro-icon/components';
 import Layout from '../layouts/Layout.astro';
 import EntryList from '../components/EntryList.astro';
-import { getGuides, getPosts, isReleased } from '../lib/content';
-import { PURSER } from '../lib/product';
-
-// The Advent banner comes down at 05:00 UTC on January 2, a week after the series ends (release rule).
-const adventBanner = !isReleased(new Date('2027-01-02'));
+import { getGuides, getPosts } from '../lib/content';
+import { PURSER, SHAKEDOWN_URL } from '../lib/product';
 
 const projects = [
   {
@@ -123,19 +120,6 @@ const jsonLd = [
     >
     </div>
     <div class="container-page py-20 md:py-32">
-      {
-        adventBanner && (
-          <a
-            href="/guides/advent-of-gemara"
-            class="mb-10 inline-flex items-center gap-2 rounded-full border border-[var(--color-line-strong)] bg-[var(--color-surface)] px-4 py-1.5 text-sm text-[var(--color-muted)] hover:border-[var(--color-accent)] hover:text-[var(--color-fg)]"
-          >
-            <span class="font-semibold text-[var(--color-accent)]">Advent of Gemara</span>
-            <span aria-hidden="true">·</span>
-            24 days of workshops and puzzles, December 1 to 24
-            <Icon name="lucide:arrow-right" class="h-4 w-4" />
-          </a>
-        )
-      }
       <div class="max-w-3xl">
         <p class="eyebrow">Open source GRC engineering</p>
         <h1 class="mt-5 text-balance text-4xl font-semibold tracking-tight sm:text-5xl md:text-6xl">
@@ -197,10 +181,17 @@ const jsonLd = [
         }
       </ol>
       <p class="mt-6 text-sm text-[var(--color-muted)]">
-        Need the registry inside your own network?
+        Need the registry inside your own network?{" "}
         <a href="/purser" class="inline-flex items-center gap-1 font-medium text-[var(--color-accent)] hover:text-[var(--color-accent-hover)]">
           {PURSER} by Revanite, now in early access
           <Icon name="lucide:arrow-right" class="h-3.5 w-3.5" />
+        </a>
+      </p>
+      <p class="mt-2 text-sm text-[var(--color-muted)]">
+        Want the same checks for product quality?{" "}
+        <a href={SHAKEDOWN_URL} class="inline-flex items-center gap-1 font-medium text-[var(--color-accent)] hover:text-[var(--color-accent-hover)]">
+          Shakedown by Revanite
+          <Icon name="lucide:arrow-up-right" class="h-3.5 w-3.5" />
         </a>
       </p>
 

@@ -1,13 +1,14 @@
 ---
 import { Icon } from 'astro-icon/components';
 import Wordmark from './Wordmark.astro';
-import { PURSER } from '../lib/product';
+import { PURSER, SHAKEDOWN_URL } from '../lib/product';
 
 const nav = [
   { href: '/blog', label: 'Blog' },
   { href: '/guides', label: 'Guides' },
   { href: '/topics', label: 'Topics' },
   { href: '/purser', label: PURSER },
+  { href: SHAKEDOWN_URL, label: 'Shakedown' },
 ];
 
 const path = Astro.url.pathname;
@@ -25,11 +26,21 @@ const path = Astro.url.pathname;
       <Wordmark class="h-6 w-auto md:h-7" />
     </a>
 
-    <a href="https://grc.store" class="btn text-sm bg-[var(--color-ink-fg)] text-[var(--color-ink)] hover:bg-[var(--color-brand)] md:order-last">grc.store</a>
+    <!-- Beside the wordmark on phones: five links leave no room for it in the nav row. -->
+    <button
+      id="theme-toggle"
+      type="button"
+      aria-pressed="false"
+      class="ml-auto inline-flex h-9 w-9 items-center justify-center rounded-lg text-[var(--color-ink-muted)] transition-colors hover:bg-[var(--color-ink-line)] hover:text-[var(--color-ink-fg)] md:order-last md:ml-0"
+    >
+      <span class="sr-only">Dark mode</span>
+      <Icon name="lucide:moon" class="h-5 w-5 dark:hidden" aria-hidden="true" />
+      <Icon name="lucide:sun" class="hidden h-5 w-5 dark:block" aria-hidden="true" />
+    </button>
 
     <!-- Wraps to its own row below md so it stays reachable without a menu script. -->
     <nav class="w-full pt-2 md:w-auto md:flex-1 md:pt-0" aria-label="Primary">
-      <ul class="flex items-center gap-6 text-sm text-[var(--color-ink-muted)] md:gap-7">
+      <ul class="flex flex-wrap items-center gap-x-4 gap-y-1 text-sm text-[var(--color-ink-muted)] md:gap-7">
         {
           nav.map((item) => (
             <li>
@@ -46,19 +57,6 @@ const path = Astro.url.pathname;
             </li>
           ))
         }
-        <!-- ml-auto: at the right of the nav row on phones, beside grc.store on desktop. -->
-        <li class="ml-auto">
-          <button
-            id="theme-toggle"
-            type="button"
-            aria-pressed="false"
-            class="inline-flex h-9 w-9 items-center justify-center rounded-lg text-[var(--color-ink-muted)] transition-colors hover:bg-[var(--color-ink-line)] hover:text-[var(--color-ink-fg)]"
-          >
-            <span class="sr-only">Dark mode</span>
-            <Icon name="lucide:moon" class="h-5 w-5 dark:hidden" aria-hidden="true" />
-            <Icon name="lucide:sun" class="hidden h-5 w-5 dark:block" aria-hidden="true" />
-          </button>
-        </li>
       </ul>
     </nav>
   </div>
