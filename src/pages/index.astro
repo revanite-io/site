@@ -93,10 +93,12 @@ const jsonLd = [
   {
     '@context': 'https://schema.org',
     '@type': 'Organization',
+    // The same @id, name, url, logo and sameAs as shakedown.revanite.io (qa-web/src/lib/seo.ts), so both read as one company.
+    '@id': 'https://revanite.io/#organization',
     name: 'Revanite',
     url: 'https://revanite.io',
     logo: 'https://revanite.io/images/revanite-logo.png',
-    sameAs: ['https://github.com/revanite-io'],
+    sameAs: ['https://github.com/revanite-io', 'https://www.linkedin.com/company/revanite'],
     founder: founders.map((f) => ({ '@type': 'Person', name: f.name })),
     // What the site is a source for, in the terms an AI agent or search engine would be asked about.
     knowsAbout: [

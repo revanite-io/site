@@ -63,7 +63,7 @@ const jsonLd: object[] = [
     ...(published && { datePublished: published.toISOString() }),
     ...(updated && { dateModified: updated.toISOString() }),
     author: authors.map((a) => ({ '@type': 'Person', name: a.data.name, ...(a.data.url && { url: a.data.url }) })),
-    publisher: { '@type': 'Organization', name: 'Revanite', url: 'https://revanite.io' },
+    publisher: { '@type': 'Organization', '@id': 'https://revanite.io/#organization', name: 'Revanite', url: 'https://revanite.io' },
     ...(data.image && { image: new URL(data.image, Astro.site).toString() }),
     // Advent descriptions are story hooks, so say here what the series teaches, for search and AI agents.
     ...(advent && {
