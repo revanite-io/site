@@ -20,14 +20,14 @@ The [OpenSSF Best Practices Badge](https://www.bestpractices.dev) added support 
 
 Two [Security Slams](https://securityslam.com), run by CNCF’s TAG Security & Compliance, helped projects get there. In the spring, 14 projects took part and earned 28 Slam badges. In the fall, 30 projects took part and earned 98. ORBIT’s own projects joined in too, with Minder and Privateer taking part both times.
 
-[CloudNativePG](https://openssf.org/blog/2026/12/10/case-study-cloudnativepg-strengthens-security-with-osps-baseline-and-gemara/) shows what that can lead to. It took part in the spring and now reports meeting every level two requirement. It also published a Security Insights file and a threat assessment in Gemara format.
+[CloudNativePG](https://openssf.org/blog/2026/12/10/case-study-cloudnativepg-strengthens-security-with-osps-baseline-and-gemara/) shows what that can lead to. It took part in the spring and now reports meeting every level two requirement. Alongside dozens of other Slam participants, it also published a Security Insights file and a threat assessment in Gemara format.
 
-## What each project did
+## The ORBIT Projects
 
 * **Gemara** reached version 1.0, and the Baseline upgraded to it in April. Read [our year in review for Gemara](https://gemara.openssf.org/2026-debrief).
-* **Privateer** joined the OpenSSF Sandbox as part of ORBIT. It powers the Baseline scanner for GitHub repositories, which now has a check for every requirement, though some still need a person to confirm the result. Read [our year in review for Privateer](https://privateerproj.com/2026-debrief/).
-* [Security Insights](https://security-insights.openssf.org), a standard file for sharing a project’s security information, got an updated website with [a step-by-step editor](https://security-insights.openssf.org/editor/). It was also recommended in a [draft playbook from ENISA](https://www.enisa.europa.eu/sites/default/files/2026-03/ENISA_Secure_By_Design_and_Default_Playbook_v0.4_draft_for_consultation.pdf), the EU’s cybersecurity agency.
-* [Minder](https://mindersec.dev), which checks repositories against security policies and helps fix problems, became an official ORBIT initiative. It added early Baseline support for GitLab and gained two maintainers through its mentorship program.
+* **Privateer** joined the OpenSSF Sandbox as part of ORBIT. It powers the Baseline scanner for GitHub repositories, which now has a check for every requirement, though some are best when supplemented by the new Privateer LLM integration, or a human to confirm the result. Read [our year in review for Privateer](https://privateerproj.com/2026-debrief/).
+* [Security Insights](https://security-insights.openssf.org), a standard file for sharing a project’s security information, got an updated website with [a step-by-step editor](https://security-insights.openssf.org/editor/). It was also recommended in a [official playbook from ENISA](https://www.enisa.europa.eu/publications/enisa-secure-by-design-and-default-playbook), the EU’s cybersecurity agency.
+* [Minder](https://mindersec.dev), which checks repositories against security policies and helps fix problems, became an official ORBIT initiative. It added a myriad of new features, early Baseline support for GitLab, and gained two maintainers through its mentorship program. 
 
 ## Getting ready for the Cyber Resilience Act
 
