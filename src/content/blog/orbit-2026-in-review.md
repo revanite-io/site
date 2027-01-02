@@ -14,7 +14,7 @@ In 2026, the ORBIT projects started working as a set. A project can now describe
 
 ## The Baseline is catching on
 
-The [Open Source Project Security (OSPS) Baseline](https://baseline.openssf.org) sets out the minimum security practices for an open source project. It had two releases this year, in [February](https://baseline.openssf.org/versions/2026-02-19) and [August](https://baseline.openssf.org/versions/2026-08-28).
+The [Open Source Project Security (OSPS) Baseline](https://baseline.openssf.org) sets out the minimum security practices for an open source project. It had two releases in 2026, in [February](https://baseline.openssf.org/versions/2026-02-19) and [August](https://baseline.openssf.org/versions/2026-08-28).
 
 The [OpenSSF Best Practices Badge](https://www.bestpractices.dev) added support for all three Baseline levels, so projects can now earn a badge for meeting them. By mid-December, 676 projects had met level one, up from 352 at the end of September.
 
@@ -26,12 +26,12 @@ Two [Security Slams](https://securityslam.com), run by CNCF’s TAG Security & C
 
 * **Gemara** reached version 1.0, and the Baseline upgraded to it in April. Read [our year in review for Gemara](https://gemara.openssf.org/2026-debrief).
 * **Privateer** joined the OpenSSF Sandbox as part of ORBIT. It powers the Baseline scanner for GitHub repositories, which now has a check for every requirement, though some still need a person to confirm the result. Read [our year in review for Privateer](https://privateerproj.com/2026-debrief/).
-* [Security Insights](https://security-insights.openssf.org), a standard file for sharing a project’s security information, got an updated website with [a step-by-step editor](https://security-insights.openssf.org/editor/). It was also recommended in a [draft playbook from ENISA](https://openssf.org/newsletter/2026/04/21/openssf-newsletter-april-2026/), the EU’s cybersecurity agency.
+* [Security Insights](https://security-insights.openssf.org), a standard file for sharing a project’s security information, got an updated website with [a step-by-step editor](https://security-insights.openssf.org/editor/). It was also recommended in a [draft playbook from ENISA](https://www.enisa.europa.eu/sites/default/files/2026-03/ENISA_Secure_By_Design_and_Default_Playbook_v0.4_draft_for_consultation.pdf), the EU’s cybersecurity agency.
 * [Minder](https://mindersec.dev), which checks repositories against security policies and helps fix problems, became an official ORBIT initiative. It added early Baseline support for GitLab and gained two maintainers through its mentorship program.
 
 ## Getting ready for the Cyber Resilience Act
 
-The EU’s Cyber Resilience Act raises the bar for manufacturers who use open source. This year ORBIT started the Launchpad group to help them prepare. It has compared the Act with the Baseline and is drafting guidance on how to evaluate open source components before relying on them.
+The EU’s Cyber Resilience Act raises the bar for manufacturers who use open source. In 2026, ORBIT started the Launchpad group to help them prepare. It has compared the Act with the Baseline and is drafting guidance on how to evaluate open source components before relying on them.
 
 This work supports compliance, but it doesn’t replace the regulation or legal advice.
 
@@ -44,8 +44,8 @@ We also started a Definitions group to give new catalogs a home. A proposed base
 ## What’s next
 
 * **Security Insights 2.3** is out now, with new fields for data related to the Cyber Resilience Act.
-* **The first version of the due diligence guidance** is expected from Launchpad early in the year.
+* **The first version of the due diligence guidance** is expected from Launchpad early in 2027.
 * **Gemara’s maintainers** are proposing to stabilize more of its schemas.
 * **The Winter Security Slam** runs February 15 to March 12 and is open to any open source project. [Registration is open now](https://securityslam.com/slam26/register).
 
-Thank you to everyone who wrote, reviewed, tested, mentored and showed up this year. ORBIT meets every two weeks and is open to anyone, whether or not you’re an OpenSSF member. Say hello in [#wg-orbit on the OpenSSF Slack](https://openssf.slack.com/archives/C08NJTFAL74).
+Thank you to everyone who wrote, reviewed, tested, mentored and showed up in 2026. ORBIT meets every two weeks and is open to anyone, whether or not you’re an OpenSSF member. Say hello in [#wg-orbit on the OpenSSF Slack](https://openssf.slack.com/archives/C08NJTFAL74).
