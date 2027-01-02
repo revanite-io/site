@@ -38,7 +38,7 @@ Four new tech leads joined us in July 2026. Thank you to them for stepping up, a
 
 ## Working with our neighbors
 
-Much of this work connects to projects at OpenSSF. The controls catalog uses Gemara, and the Security Slams are built around the OSPS Baseline. You can read more in [our year in review for Gemara](https://gemara.openssf.org/2026-debrief).
+Much of this work connects to projects at OpenSSF. The controls catalog uses Gemara, and the Security Slams are built around the OSPS Baseline. You can read more in [our year in review for Gemara](https://gemara.openssf.org/2026-debrief). We worked with OpenSSF’s ORBIT Working Group on the Security Slams and the assessment guidance. Read more in [my look back at ORBIT’s 2026](/blog/orbit-2026-in-review).
 
 ## What’s next
 

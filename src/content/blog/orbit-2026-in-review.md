@@ -22,6 +22,8 @@ Two [Security Slams](https://securityslam.com), run by CNCF’s TAG Security & C
 
 [CloudNativePG](https://openssf.org/blog/2026/12/10/case-study-cloudnativepg-strengthens-security-with-osps-baseline-and-gemara/) shows what that can lead to. It took part in the spring and now reports meeting every level two requirement. Alongside dozens of other Slam participants, it also published a Security Insights file and a threat assessment in Gemara format.
 
+ORBIT also worked with the TAG on [security assessment guidance](https://security-assessments.openssf.org) that any open source project can use. Read more in [my look back at the TAG’s 2026](/blog/tag-security-compliance-2026).
+
 ## The ORBIT Projects
 
 * **Gemara** reached version 1.0, and the Baseline upgraded to it in April. Read [our year in review for Gemara](https://gemara.openssf.org/2026-debrief).
